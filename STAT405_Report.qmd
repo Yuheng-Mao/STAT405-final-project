@@ -1,35 +1,34 @@
 ---
 title: "Are Dissatisfied Customers More Verbose? Review Length Dynamics Across Amazon Product Categories"
 subtitle: "STAT 405/605 Final Project Report (Group 05)"
-author: "L. Shi, Y. Mao, Y. Jiang, C. Draves, A. C., Calvin, M. A."
-date: "2026-12-08"
+author: "Andy Chao, Calvin Draves, Liya Shi, Qianhui Ma, Yuheng Mao, Yuzhen Jiang"
+
+geometry:
+  - margin=1in
 format:
-  html:
-    toc: true
-    toc-depth: 3
-    code-fold: true
-    theme: cosmo
-    embed-resources: true
   pdf:
-    toc: true
-    number-sections: true
-    geometry: margin=1in
+    documentclass: article
+    pdf-engine: xelatex
+    include-in-header:
+      text: |
+        \usepackage{fvextra}
+        \DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,commandchars=\\\{\}}
 execute:
-  echo: true
   warning: false
   message: false
+  echo: false
 ---
 
-## 1. Executive Summary & Research Questions
+## Executive Summary & Research Questions
 
 Using a 22 GB subset of the Kaggle Amazon US Customer Reviews dataset across distributed CHTC HTCondor workflows, we investigate whether dissatisfied customers (1–2 stars) write significantly longer reviews than satisfied customers (4–5 stars), and how this verbosity gap interacts with product category heterogeneity, reviewer credibility (`Vine` and `Verified Purchase`), helpfulness voting (`Final Y`), and longitudinal structural breaks.
 
-## 2. Exploratory Data Analysis (EDA) Synthesis
+## Exploratory Data Analysis (EDA) Synthesis
 
-### 2.1 Global Star-Rating Verbosity Pattern
+### Global Star-Rating Verbosity Pattern
 Across the full cleaned dataset, mean review length exhibits a non-monotonic inverted-U relationship with star rating: **2-star (415.88 chars) > 3-star (413.73 chars) > 4-star (407.60 chars) > 1-star (344.78 chars) > 5-star (296.14 chars)**. While low-rated reviews (1–2 stars) are substantially longer than high-rated reviews (4–5 stars) overall, extreme 5-star reviews are dominated by brief positive endorsements.
 
-### 2.2 Cross-Category Distributions & Helpfulness GLM
+### Cross-Category Distributions & Helpfulness GLM
 Non-parametric Kruskal-Wallis tests confirm extreme heterogeneity across the Top 10 categories in both review length ($\chi^2 = 1,413,333, df = 9, p < 2.2 \times 10^{-16}$) and helpfulness ratio ($\chi^2 = 421,821, df = 9, p < 2.2 \times 10^{-16}$).
 
 ```{r}
@@ -50,3 +49,151 @@ top10_df <- data.frame(
 
 kable(top10_df, format.args = list(big.mark = ","))
 ```
+
+#### Helpfulness Ratio Binomial GLM ($N = 5,273,784$)
+
+To evaluate how review length drives perceived helpfulness (`helpful_votes / total_votes`) while controlling for star rating, reviewer credibility, and category-specific baselines, we fit a binomial generalized linear model (`link = "logit"`) on all reliable reviews with `total_votes >= 5` ($N = 5,273,784$, reducing deviance from $35,798,543$ to $24,531,247$):
+
+- **Main Effect of Review Length:** $\log_{10}(\text{body\_length})$ exerts a strong positive effect on helpfulness odds ($\hat{\beta} = 0.7738, z = 215.28, p < 2 \times 10^{-16}$ in the reference category `Apparel`), confirming that longer reviews are systematically rated as more helpful.
+- **Cross-Category Interaction Heterogeneity:** The marginal return of review length varies substantially across product types. Length boosts helpfulness most strongly in **`PC`** ($\hat{\beta}_{\text{total}} = 0.7738 + 0.4354 = 1.2091$), **`Toys`** ($1.1955$), and **`Digital_Ebook_Purchase`** ($1.1466$), whereas the slope attenuates sharply in **`Mobile_Apps`** ($0.7738 - 0.3274 = 0.4464$), where brief feedback already captures user utility.
+- **Star Rating & Reviewer Credibility:** Higher star ratings monotonically increase helpfulness ratios relative to 1-star reviews (from $\hat{\beta}_2 = 0.1149$ for 2-star up to $\hat{\beta}_5 = 1.1758$ for 5-star, all $p < 2 \times 10^{-16}$). Verified purchases significantly elevate perceived helpfulness ($\hat{\beta}_{\text{verified}} = +0.2431, z = 421.72$), whereas promotional `Vine` reviews exhibit a slight negative shift ($\hat{\beta}_{\text{vine}} = -0.1269, z = -31.78$) once length and rating are held constant.
+
+![Category-Level Summary, Length Distributions, and Helpfulness Trajectories](LS_data_exploration/LS_Full_Analysis_Plots.pdf){#fig-ls-plots width="100%"}
+
+### High-Volume Product Structure & Longitudinal Break Analysis (1995–2015)
+
+#### Structural Concentration in High-Volume Products
+Cross-tabulating review volume at the `product_id` and `product_parent` levels reveals sharp structural bifurcation:
+- **Short-Form High-Frequency Apps:** The highest-volume individual products are dominated by `Mobile_Apps` such as *Candy Crush Saga* ($49,456$ reviews, mean length $135.6$ chars, $98.6\%$ verified) and *The Secret Society* ($40,677$ reviews, mean $120.9$ chars).
+- **Long-Form Hardware & Media:** Conversely, high-volume `PC` hardware (*Kindle Fire*, $23,310$ reviews, mean $742.8$ chars) and `Video DVD` titles (category mean $591.6$ chars, median $370$ chars) elicit substantially longer, multi-paragraph evaluations.
+
+#### Mid-2014 Structural Break (`post_2014_07`)
+Longitudinal decomposition of $109,830,520$ reviews across 42 categories (1995–2015) identifies a sharp, simultaneous regime shift in **late June / July 2014**:
+- **Surge in Very-Short Reviews:** The share of very short reviews ($\le 20$ characters) jumped from near $0\%$ to $18\%$ within four weeks ($+17$ percentage points, Wald $p < 10^{-16}$), driving overall median $\log_{10}$ review length down by $-0.33$ ($p < 10^{-16}$).
+- **Helpfulness Contraction:** Mean helpfulness share dropped by $10$ percentage points ($p < 10^{-16}$) concurrently with the influx of brief mobile reviews, while `Verified Purchase` share experienced a temporary dip between June and November 2014.
+- **Modeling Implication:** Omitting this structural break conflates the post-2014 wave of brief mobile ratings with genuine cross-rating verbosity differences; therefore, all downstream models include a mandatory `post_2014_07` regime indicator (alongside a sensitivity check excluding the incomplete tail of 2015).
+
+![Longitudinal Coverage, Trend Overview, and Residual Diagnostics](YJ_timeseries/figures/q2_trend_overview.png){#fig-yj-trends width="100%"}
+
+---
+
+## Statistical Modeling & Inference Framework
+
+To formally test whether dissatisfied customers (1–2 stars) write longer reviews than satisfied customers (4–5 stars) while accounting for skewness, within-product clustering, reviewer selection bias, and product complexity, we specify four complementary models:
+
+### Product-Level Cluster Bootstrap (Skewness & Within-Product Correlation)
+
+Because multiple reviews under the same `product_id` share unobserved product attributes and review lengths are heavily right-skewed, standard i.i.d. confidence intervals underestimate variance. We resample `product_id` clusters with replacement ($B = 500$ iterations) within each category and regime (`Pre-2014.07` vs. `Post-2014.07`) to estimate median differences ($\Delta \text{Median} = \text{Med}_{1\text{–}2\star} - \text{Med}_{4\text{–}5\star}$) and mean ratios ($\mu_{1\text{–}2\star} / \mu_{4\text{–}5\star}$):
+
+```{r}
+#| label: model-cluster-bootstrap
+#| eval: false
+library(data.table)
+
+# Input: pre-aggregated product-level summary table from CHTC
+# Columns: product_id, product_category, post_2014, n_low, sum_len_low, n_high, sum_len_high
+prod_dt <- fread("/staging/groups/stat605_group05/cleaned_dataset/product_level_summary.tsv")
+
+cluster_boot_cat <- function(dt_cat, B = 500, seed = 405) {
+  set.seed(seed)
+  pids <- unique(dt_cat$product_id)
+  n_p  <- length(pids)
+  ratios <- numeric(B)
+  diffs  <- numeric(B)
+
+  for (b in seq_len(B)) {
+    sampled_pids <- sample(pids, n_p, replace = TRUE)
+    sub <- dt_cat[.(sampled_pids), on = "product_id", allow.cartesian = TRUE]
+    m_low  <- sum(sub$sum_len_low) / sum(sub$n_low)
+    m_high <- sum(sub$sum_len_high) / sum(sub$n_high)
+    ratios[b] <- m_low / m_high
+    diffs[b]  <- m_low - m_high
+  }
+
+  data.table(
+    diff_mean  = mean(diffs),
+    diff_ci_lo = quantile(diffs, 0.025),
+    diff_ci_hi = quantile(diffs, 0.975),
+    ratio_mean = mean(ratios),
+    ratio_ci_lo = quantile(ratios, 0.025),
+    ratio_ci_hi = quantile(ratios, 0.975)
+  )
+}
+```
+
+### Credibility-Weighted Regression (Vine & Verified Purchase)
+To isolate organic consumer behavior from incentivized Vine reviews and unverified ratings, we estimate weighted log-linear and Gamma GLMs comparing equal weighting against credibility-adjusted weights ($w_i$ up-weighting Verified Purchase organic buyers and down-weighting Vine promotional reviews):
+
+```{r}
+#| label: model-credibility-weighted
+#| eval: false
+library(data.table)
+
+# Construct credibility weights: organic verified buyers prioritized; Vine reviews down-weighted
+df[, cred_weight := fifelse(verified_purchase == "Y", 1.5, 0.5) * fifelse(vine == "Y", 0.5, 1.0)]
+df[, is_dissatisfied := as.integer(star_rating <= 2)]
+
+fit_weighted <- lm(
+  log10(body_length) ~ is_dissatisfied * product_category + post_2014 + verified_purchase + vine,
+  data = df[star_rating %in% c(1, 2, 4, 5)],
+  weights = cred_weight
+)
+summary(fit_weighted)
+```
+
+### Conditional Probability Model: $P(\text{High Star} \mid \text{Long Review})$
+
+Inverting the conditioning direction, we estimate the posterior probability that a review is favorable ($\text{Star} \ge 4$) given its length, category, credibility status, and time regime:
+
+$$
+\text{logit}\, P(\text{Star}_i \ge 4 \mid X_i) = \beta_0 + \beta_1 \log_{10}(\text{length}_i) + \gamma_{c(i)} + \delta_{c(i)} \log_{10}(\text{length}_i) + \theta_1 \text{Post2014}_i + \theta_2 \text{Verified}_i + \theta_3 \text{Vine}_i
+$$
+
+```{r}
+#| label: model-cond-prob
+#| eval: false
+fit_cond_prob <- glm(
+  I(star_rating >= 4) ~ log10(body_length) * product_category + post_2014 + verified_purchase + vine,
+  family = binomial(link = "logit"),
+  data = df[star_rating %in% c(1, 2, 4, 5)]
+)
+
+# Generate predicted P(High Star | Long Review) across length grid (50 to 5,000 chars)
+length_grid <- CJ(
+  body_length = c(50, 150, 500, 1500, 5000),
+  product_category = unique(df$product_category),
+  post_2014 = 1L,
+  verified_purchase = "Y",
+  vine = "N"
+)
+length_grid[, pred_prob_high := predict(fit_cond_prob, newdata = length_grid, type = "response")]
+
+```
+
+#### Within-Product Fixed-Effects Comparison
+Finally, to eliminate confounding from intrinsic product complexity (e.g., complex PCs naturally require longer explanations than simple apparel), we restrict the sample to products with at least 3 low-rated (1–2★) and 3 high-rated (4–5★) reviews and estimate a product_id fixed-effects specification:
+
+
+```{r}
+#| label: model-within-product
+#| eval: false
+library(fixest)
+
+# Within-product fixed effects comparing star ratings for the exact same product_id
+fit_within_prod <- feols(
+  log10(body_length) ~ factor(star_rating) + post_2014 + verified_purchase + vine | product_id,
+  cluster = ~product_id,
+  data = df_matched_products
+)
+etable(fit_within_prod)
+```
+
+## High-Throughput Computing Workflow & Limitations
+
+### CHTC Distributed Architecture
+
+Processing the 22 GB dataset ($109.8$ million records across 42 categories) was orchestrated on UW–Madison's Center for High Throughput Computing (CHTC) via HTCondor job arrays and DAGMan workflows (https://github.com/Yuheng-Mao/STAT405-final-project):Map-Reduce Aggregation (starMeans.dag): Category-level .tsv shards were processed in parallel via starSums.sh and aggregated into global exact star-rating moments via post.sh without exceeding node memory limits.Containerized Statistical Modeling: Large-scale R (data.table, fixest, ggplot2) and Python time-series jobs executed inside reproducible rocker/verse:4.4.0 containers with /staging file-transfer protocols.
+
+### Limitations & Future Extensions
+
+Right-Censoring of Recent Votes: Reviews posted in mid-to-late 2015 had less time to accumulate helpfulness votes (share with votes declined from $93\%$ in 2005 to $27\%$ in 2015); sensitivity checks trimming the final 3–6 months are recommended.Unexplained External Platform Events: While the June/July 2014 structural break in very-short reviews ($\le 20$ chars) is statistically unambiguous ($p < 10^{-16}$), Amazon's internal UI changes (e.g., one-tap mobile rating prompts) are not directly recorded in the metadata.Textual Semantic Content: Review character count measures verbosity rather than informational density; future work could pair length metrics with topic modeling or sentiment polarity scores.
