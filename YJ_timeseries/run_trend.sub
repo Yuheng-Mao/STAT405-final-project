@@ -1,0 +1,23 @@
+universe        = container
+container_image = docker://jiangyz0123/trend-env:v1
+
+executable      = run_trend.sh
+arguments       = 
+
+transfer_input_files    = time_trend_analysis.py, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_multilingual_US_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Apparel_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Automotive_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Baby_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Beauty_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Books_v1_02.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Camera_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Digital_Ebook_Purchase_v1_01.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Digital_Music_Purchase_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Digital_Software_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Digital_Video_Download_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Digital_Video_Games_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Electronics_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Furniture_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Gift_Card_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Grocery_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Health_Personal_Care_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Major_Appliances_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Mobile_Apps_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Mobile_Electronics_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Musical_Instruments_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Music_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Office_Products_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Outdoors_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_PC_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Personal_Care_Appliances_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Pet_Products_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Shoes_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Software_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Sports_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Tools_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Toys_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Video_DVD_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Video_Games_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Video_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Watches_v1_00.tsv, file:///staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_Wireless_v1_00.tsv
+transfer_output_files   = results.tar.gz
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+
+# only machines that can read /staging
+Requirements    = (Target.HasCHTCStaging == true)
+
+log    = trend.log
+output = trend.out
+error  = trend.err
+
+request_cpus   = 1
+request_memory = 8GB
+request_disk   = 25GB
+
+queue 1
