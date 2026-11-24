@@ -85,9 +85,9 @@ training).
 
 ### 4.1 Main effects (WLS)
 
-![Helpful ratio by star](figures/fig1_ratio_by_star.png)
+![Helpful ratio by star](fig1_ratio_by_star.png)
 
-![WLS coefficients](figures/fig3_wls_coefficients.png)
+![WLS coefficients](fig3_wls_coefficients.png)
 
 | Effect (main WLS) | Range across categories | Notes |
 |---|---|---|
@@ -99,9 +99,9 @@ training).
 
 ### 4.2 Time
 
-![Raw yearly trend](figures/fig2_time_trend.png)
+![Raw yearly trend](fig2_time_trend.png)
 
-![Year effects](figures/fig8_year_effects.png)
+![Year effects](fig8_year_effects.png)
 
 - **Raw trend.** The raw ratio falls over time in most categories, e.g. PC from 0.85 (1999) to 0.68 (2014).
 - **2004 to 2012.** After controlling for stars, length and credibility, years up to 2006 are still
@@ -113,7 +113,7 @@ training).
 - **2015.** The adjusted effect is highest in 2015 in most categories (+0.02 to +0.08). This is consistent with
   right-censoring: recent reviews that already have ≥ 5 votes are a selected, more-helpful group.
 
-![Changes after mid-2014](figures/fig7_time_interactions.png)
+![Changes after mid-2014](fig7_time_interactions.png)
 
 | Change after 2014-07 (interaction) | Result |
 |---|---|
@@ -126,14 +126,14 @@ voters. This is an association, not a causal estimate.
 
 ### 4.3 Robustness
 
-![Sensitivity](figures/fig6_sensitivity.png)
+![Sensitivity](fig6_sensitivity.png)
 
 Equal weights, or dropping reviews from 2015-03 on, change the length, 1-star and verified coefficients
 by at most 0.02 in any category (largest: Video Games 1-star, equal weights).
 
 ### 4.4 Model comparison
 
-![Model comparison](figures/fig4_model_comparison.png)
+![Model comparison](fig4_model_comparison.png)
 
 | Category | WLS | Binomial GLM | Gradient boosting |
 |---|---|---|---|
@@ -157,7 +157,7 @@ by at most 0.02 in any category (largest: Video Games 1-star, equal weights).
 - **The GLM** agrees with WLS in sign for star, length and verified in all categories. Vine is the
   exception: its sign flips in Video Games (WLS −0.04, not significant; GLM +0.15).
 
-![Permutation importance](figures/fig5_hgb_importance.png)
+![Permutation importance](fig5_hgb_importance.png)
 
 ## 5. Weaknesses
 
@@ -186,7 +186,7 @@ by at most 0.02 in any category (largest: Video Games 1-star, equal weights).
 
 ```bash
 git clone https://github.com/Yuheng-Mao/STAT405-final-project.git
-cd STAT405-final-project/modeling/code
+cd STAT405-final-project/AC_modeling
 chmod +x run_category.sh aggregate.sh && mkdir -p logs
 condor_submit_dag pipeline.dag          # on learn.chtc.wisc.edu
 tar xzf final_results.tar.gz            # tables + figures
@@ -204,12 +204,12 @@ node instead.
 
 | Path | Contents |
 |---|---|
-| `code/clean_fit.py` | per-category cleaning and all model fits |
-| `code/aggregate.py` | combines categories, draws figures (`--from-final` redraws from `results/`) |
-| `code/*.sub`, `code/*.sh`, `code/pipeline.dag`, `code/categories.txt` | HTCondor workflow |
-| `results/coefficients.csv` | every coefficient: model, spec, category, estimate, SE, 95% CI, p |
-| `results/model_metrics.csv` | held-out weighted R² and RMSE |
-| `results/hgb_importance.csv` | gradient boosting permutation importance |
-| `results/by_star.csv`, `results/by_year.csv` | descriptive summaries |
-| `results/job_stats.csv` | rows read/kept, run time and memory per job |
-| `figures/fig1`–`fig8` | figures shown above |
+| `clean_fit.py` | per-category cleaning and all model fits |
+| `aggregate.py` | combines categories, draws figures (`--from-final` redraws from the CSVs here) |
+| `*.sub`, `*.sh`, `pipeline.dag`, `categories.txt` | HTCondor workflow |
+| `coefficients.csv` | every coefficient: model, spec, category, estimate, SE, 95% CI, p |
+| `model_metrics.csv` | held-out weighted R² and RMSE |
+| `hgb_importance.csv` | gradient boosting permutation importance |
+| `by_star.csv`, `by_year.csv` | descriptive summaries |
+| `job_stats.csv` | rows read/kept, run time and memory per job |
+| `fig1`–`fig8` (`.png`) | figures shown above |
