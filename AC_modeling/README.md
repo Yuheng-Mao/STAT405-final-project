@@ -1,1 +1,215 @@
+# Modeling: What Makes an Amazon Review Helpful? (Top-10 Categories)
 
+STAT 405/605 Final Project, Group 05: modeling stage (task due 2026-11-28).
+All models were fit on UW–Madison CHTC with an HTCondor DAG (10 parallel jobs + 1 aggregation job).
+
+## 1. Summary
+
+**Question.** Within each of the 10 largest categories, how do star rating, review length, reviewer
+credibility (Verified Purchase, Vine) and time relate to the **helpfulness ratio**
+`Y = helpful_votes / total_votes`?
+
+**Answer, in short.**
+- **Star rating matters most.** Holding everything else fixed, a 1-star review's ratio is 0.15–0.36 lower
+  than a 5-star review's.
+- **Longer reviews are more helpful.** A review 10× longer has a ratio 0.07–0.24 higher.
+- **Verified purchases** are rated slightly more helpful (+0.02 to +0.07).
+- **Vine reviews** are rated less helpful (−0.04 to −0.15).
+- **After mid-2014 the length and verified effects grew** in most categories, while the low-star penalty
+  barely changed.
+- **Model fit.** A gradient-boosting model predicts held-out products best (weighted R² 0.26–0.43) in
+  9 of 10 categories. Mobile_Apps is hard for every model (R² ≤ 0.14).
+
+## 2. Data
+
+- **Source.** The group's cleaned Kaggle *Amazon US Customer Reviews* files on CHTC
+  (`/staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_<Category>_v1_00.tsv`, 4.7 GB for
+  these 10 categories). The 10 categories are the 10 largest by total review count from the group's
+  category ranking (YM).
+- **Sample.** 35.5 M reviews read. We keep reviews with **≥ 5 total votes** (the "reliable sample" used by
+  LS) and a valid star rating, date, length, Vine and Verified flag: **2.94 M reviews**.
+- **Length** is `review_length` in characters.
+- **Deduplication.** The cleaned files have no `review_id`, so no further de-duplication was done here.
+
+| Category | Reviews read | Kept (≥5 votes) | Products | Job time (s) | Peak memory (GB) |
+|---|---|---|---|---|---|
+| PC | 6,908,554 | 511,761 | 94,628 | 81 | 1.32 |
+| Mobile Apps | 5,033,376 | 504,841 | 39,909 | 49 | 1.23 |
+| Toys | 4,864,249 | 405,943 | 120,261 | 73 | 1.14 |
+| Shoes | 4,366,916 | 204,223 | 155,923 | 47 | 0.77 |
+| Digital Video Download | 4,057,147 | 193,683 | 46,364 | 38 | 0.59 |
+| Electronics | 3,093,869 | 291,276 | 52,391 | 35 | 0.87 |
+| Pet Products | 2,643,619 | 203,255 | 52,400 | 24 | 0.69 |
+| Camera | 1,801,974 | 250,725 | 44,372 | 37 | 0.75 |
+| Video Games | 1,785,997 | 306,343 | 31,664 | 43 | 0.82 |
+| Watches | 960,872 | 72,787 | 24,343 | 12 | 0.37 |
+
+## 3. Methods
+
+### How earlier group results shaped the model
+
+| Earlier result | Used in the model as |
+|---|---|
+| LS: votes are noisy below 5; log length drives helpfulness; binomial GLM | `total_votes ≥ 5`; `log10(length)`; weighted binomial GLM as a second model |
+| Report: credibility weights | weight `w = (verified ? 1.5 : 0.5) × (vine ? 0.5 : 1)`; equal weights as a check |
+| CD: review length is inverted-U in stars | star rating as a factor (5 stars = reference) |
+| YJ: mid-2014 break is mandatory; helpful share has no seasonality; 2015 is right-censored | `post2014` level + slope terms, linear trend, no month terms; refit without reviews from 2015-03 on |
+| YM: reviews concentrate in a few products | `log(product review count)`; SEs clustered by product; train/test split by product |
+
+### Models (fit separately in each category)
+
+1. **Weighted least squares (main model):**
+   `Y ~ star + log10(length) + log(total_votes) + verified + vine + trend + post2014 + post2014_slope + log(product count)`.
+   Standard errors are clustered by `product_id`. The model is refit in four variants:
+   - equal weights;
+   - without the right-censored 2015 tail;
+   - with `post2014` interactions (`log10 length`, 1–2 stars, verified);
+   - with year fixed effects (reference 2012, years ≤ 2004 pooled) in place of trend and break.
+2. **Weighted binomial GLM (logit)** for helpful out of total votes, with weights `total_votes × w`.
+   Its quasi-binomial SEs are *not* product-clustered.
+3. **Histogram gradient boosting** on the same predictors and weights, with permutation importance.
+
+All three models are compared by weighted R² on a held-out **20% of products** (products never seen in
+training).
+
+### Assumptions and checks
+
+- **Linear model and bounds.** WLS treats a bounded ratio as linear, so predictions can fall outside
+  [0, 1]. The GLM respects the bounds and gives the same signs (Section 4.4).
+- **Non-independent reviews.** Reviews of one product are not independent, so WLS SEs are clustered by
+  product.
+- **Weights.** The credibility weights are a design choice; equal weights change the key coefficients by
+  at most 0.02 (Figure 6).
+
+## 4. Results
+
+### 4.1 Main effects (WLS)
+
+![Helpful ratio by star](figures/fig1_ratio_by_star.png)
+
+![WLS coefficients](figures/fig3_wls_coefficients.png)
+
+| Effect (main WLS) | Range across categories | Notes |
+|---|---|---|
+| 1 star vs 5 stars | −0.15 (Mobile Apps) to −0.36 (Digital Video Download) | all p < 0.05 |
+| 2 stars vs 5 stars | −0.10 to −0.29 | all p < 0.05 |
+| log10(length), per 10× | +0.07 (Mobile Apps) to +0.24 (Video Games) | all p < 0.05 |
+| Verified purchase | +0.02 to +0.07 (largest: Mobile Apps) | Digital Video Download not significant |
+| Vine review | −0.04 to −0.15 (largest: Shoes) | none in Mobile Apps or Digital Video Download; Video Games not significant |
+
+### 4.2 Time
+
+![Raw yearly trend](figures/fig2_time_trend.png)
+
+![Year effects](figures/fig8_year_effects.png)
+
+- **Raw trend.** The raw ratio falls over time in most categories, e.g. PC from 0.85 (1999) to 0.68 (2014).
+- **2004 to 2012.** After controlling for stars, length and credibility, years up to 2006 are still
+  0.02–0.06 above 2012 in PC, Toys, Camera, Electronics and Watches. So this part of the decline is
+  **not** only a shift in review mix.
+- **After 2012.** The raw ratio keeps falling, but the adjusted year effects stay flat or **rise again**. The
+  post-2012 drop (and YJ's mid-2014 drop) is explained by the mix of reviews: shorter and lower-star
+  reviews became more common.
+- **2015.** The adjusted effect is highest in 2015 in most categories (+0.02 to +0.08). This is consistent with
+  right-censoring: recent reviews that already have ≥ 5 votes are a selected, more-helpful group.
+
+![Changes after mid-2014](figures/fig7_time_interactions.png)
+
+| Change after 2014-07 (interaction) | Result |
+|---|---|
+| log10(length) | larger in 8 of 10 categories (+0.03 to +0.12; Shoes largest); unchanged in Digital Video Download and Video Games |
+| Verified | larger in 7 categories (+0.02 to +0.06); smaller in Mobile Apps (−0.05) |
+| 1–2 stars | mostly unchanged (Shoes +0.04, Camera +0.02, Toys −0.01) |
+
+One reading: once very short reviews flooded in (mid-2014), long and verified reviews stood out more to
+voters. This is an association, not a causal estimate.
+
+### 4.3 Robustness
+
+![Sensitivity](figures/fig6_sensitivity.png)
+
+Equal weights, or dropping reviews from 2015-03 on, change the length, 1-star and verified coefficients
+by at most 0.02 in any category (largest: Video Games 1-star, equal weights).
+
+### 4.4 Model comparison
+
+![Model comparison](figures/fig4_model_comparison.png)
+
+| Category | WLS | Binomial GLM | Gradient boosting |
+|---|---|---|---|
+| PC | 0.32 | 0.33 | 0.38 |
+| Mobile Apps | 0.14 | 0.13 | 0.10 |
+| Toys | 0.21 | 0.22 | 0.26 |
+| Shoes | 0.19 | 0.21 | 0.28 |
+| Digital Video Download | 0.39 | 0.38 | 0.43 |
+| Electronics | 0.25 | 0.25 | 0.28 |
+| Pet Products | 0.22 | 0.23 | 0.27 |
+| Camera | 0.28 | 0.28 | 0.33 |
+| Video Games | 0.28 | 0.29 | 0.33 |
+| Watches | 0.24 | 0.26 | 0.30 |
+
+*Weighted R² on held-out products; a constant-mean baseline scores ≈ 0.*
+
+- **Gradient boosting** gains 0.03–0.06 R² over the better linear model. Most of the gain probably comes
+  from non-linear length and star effects.
+- **Most important variables.** By permutation importance, star rating and length are the top two
+  predictors everywhere (Figure 5). Length matters little in Mobile Apps.
+- **The GLM** agrees with WLS in sign for star, length and verified in all categories. Vine is the
+  exception: its sign flips in Video Games (WLS −0.04, not significant; GLM +0.15).
+
+![Permutation importance](figures/fig5_hgb_importance.png)
+
+## 5. Weaknesses
+
+- **Selection.** Only reviews with ≥ 5 votes are modeled, and the share of reviews receiving any vote fell
+  from 93% (2005) to 27% (2015; YJ). Results describe voted reviews, not all reviews.
+- **Uncertainty is understated in places.** GLM SEs are not product-clustered, and with ~0.5 M reviews
+  per category almost every effect is "significant". Effect sizes matter more than p-values here.
+- **Length measures verbosity, not content.** There is no text or sentiment information.
+- **No `review_id` in the cleaned files**, so duplicate reviews (if any remain) were not removed here.
+- **WLS can predict outside [0, 1].** The GLM is the bounded alternative.
+
+## 6. Computation (CHTC)
+
+- **Workflow.** HTCondor DAG `pipeline.dag`:
+  - `fit.sub` queues one job per category in `categories.txt`;
+  - each job receives its cleaned TSV directly from `/staging` (`file://` transfer, never through
+    `learn`), fits all models, and returns only a small `<Category>_results.tar.gz`;
+  - `aggregate.sub` then combines the tables and draws the figures.
+- **Jobs.** 11 jobs per run: 10 parallel fits and 1 aggregation.
+- **Container.** `quay.io/jupyter/scipy-notebook:python-3.11`, providing pandas, statsmodels,
+  scikit-learn and matplotlib.
+- **Resources.** Each fit took 12–81 s of compute, ≤ 1.32 GB memory and ≤ 1.1 GB disk. The requests are
+  4 CPUs, 4 GB memory and 4 GB disk.
+
+### Reproduce
+
+```bash
+git clone https://github.com/Yuheng-Mao/STAT405-final-project.git
+cd STAT405-final-project/modeling/code
+chmod +x run_category.sh aggregate.sh && mkdir -p logs
+condor_submit_dag pipeline.dag          # on learn.chtc.wisc.edu
+tar xzf final_results.tar.gz            # tables + figures
+```
+
+**Options.** Add these after `$(category)` in `fit.sub`:
+- `--min-votes N`;
+- `--w-verified Y,N`;
+- `--w-vine Y,N`.
+
+If a category's file is not in `/staging`, `clean_fit.py` downloads the raw Kaggle file on the execute
+node instead.
+
+## 7. Files
+
+| Path | Contents |
+|---|---|
+| `code/clean_fit.py` | per-category cleaning and all model fits |
+| `code/aggregate.py` | combines categories, draws figures (`--from-final` redraws from `results/`) |
+| `code/*.sub`, `code/*.sh`, `code/pipeline.dag`, `code/categories.txt` | HTCondor workflow |
+| `results/coefficients.csv` | every coefficient: model, spec, category, estimate, SE, 95% CI, p |
+| `results/model_metrics.csv` | held-out weighted R² and RMSE |
+| `results/hgb_importance.csv` | gradient boosting permutation importance |
+| `results/by_star.csv`, `results/by_year.csv` | descriptive summaries |
+| `results/job_stats.csv` | rows read/kept, run time and memory per job |
+| `figures/fig1`–`fig8` | figures shown above |
