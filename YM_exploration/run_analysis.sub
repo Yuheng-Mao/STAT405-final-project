@@ -1,0 +1,20 @@
+universe = vanilla
+executable = /usr/bin/python3
+arguments = analyze_single.py $(tsv_file)
+
+should_transfer_files = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files = analyze_single.py
+
+# 声明任务需要访问 /staging 目录的节点
+Requirements = (Target.HasCHTCStaging == true)
+
+output = logs/job_$(Cluster)_$(Process).out
+error  = logs/job_$(Cluster)_$(Process).err
+log    = logs/job_$(Cluster).log
+
+request_cpus = 1
+request_memory = 4GB
+request_disk = 4GB
+
+queue tsv_file from file_list.txt

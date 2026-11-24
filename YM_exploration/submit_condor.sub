@@ -1,0 +1,13 @@
+universe = vanilla
+executable = process_file.sh
+arguments = $(file)
+
+output = logs/$(file_base).out
+error  = logs/$(file_base).err
+log    = logs/condor.log
+
+request_cpus = 1
+request_memory = 2GB
+request_disk = 1GB
+
+queue file matching files ../amazon_dataset/amazon_reviews_*.tsv

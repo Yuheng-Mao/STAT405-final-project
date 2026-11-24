@@ -1,0 +1,27 @@
+# One job per category TSV listed in fileList.
+# Each job runs starSums.sh on one file and returns <file>.sums.
+
+log    =    log/starSums_$(Cluster)_$(Process).log
+error  =  error/starSums_$(Cluster)_$(Process).err
+output = output/starSums_$(Cluster)_$(Process).out
+
+universe = vanilla
+
+# Needed when fileList holds file:///staging/... paths (see pre.sh).
+requirements = (HasCHTCStaging == true)
+
+executable = ./starSums.sh
+arguments  = $(file)
+
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = $(file)
+
+# First run: generous guesses. Afterward, replace with the usage at the
+# bottom of the .log files plus a little (like HW4 3(b)).
+# request_disk must hold the largest TSV.
+request_cpus   = 1
+request_memory = 1GB
+request_disk   = 6GB
+
+queue file from fileList

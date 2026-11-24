@@ -1,0 +1,158 @@
+=== 1. TOP 10 CATEGORIES 100% FULL DATA SUMMARY ===
+         product_category total_reviews voted_reviews avg_star avg_length
+1                Wireless       9002021       2387804   3.8918     259.15
+2                      PC       6908554       2360322   4.0864     345.68
+3                 Apparel       5906333       1763047   4.1052     178.83
+4  Health & Personal Care       5331449       2560863   4.1618     266.50
+5                  Beauty       5115666       2219972   4.1872     253.17
+6  Digital_Ebook_Purchase       5101693       2583567   4.2409     472.28
+7               Video DVD       5069140       3225244   4.3020     591.58
+8             Mobile_Apps       5033376       1685926   3.9816     153.19
+9                    Toys       4864249       1852906   4.2117     254.55
+10                 Sports       4850360       1864674   4.2294     254.84
+   mean_help_ratio weighted_help_ratio
+1           0.6735              0.7692
+2           0.6769              0.7566
+3           0.7449              0.8356
+4           0.6789              0.7681
+5           0.7036              0.7899
+6           0.7056              0.7087
+7           0.5825              0.6496
+8           0.6514              0.7668
+9           0.7108              0.7903
+10          0.7049              0.7879
+
+=== 2. EXACT QUANTILES & IQR (100% VOTED SAMPLE) ===
+# A tibble: 10 × 7
+   product_category      n_voted_full median_len q25_len q75_len median_Y mean_Y
+   <chr>                        <int>      <dbl>   <dbl>   <dbl>    <dbl>  <dbl>
+ 1 Apparel                    1762438        181     106     338    1      0.745
+ 2 Beauty                     2219676        217     118     427    0.989  0.704
+ 3 Digital_Ebook_Purcha…      2583567        308     164     646    1      0.706
+ 4 Health & Personal Ca…      2560737        213     115     427    0.857  0.679
+ 5 Mobile_Apps                1685882        141     106     229    0.762  0.651
+ 6 PC                         2360185        300     143     646    0.946  0.677
+ 7 Sports                     1864442        224     121     450    1      0.705
+ 8 Toys                       1852634        229     124     450    1      0.711
+ 9 Video DVD                  3225226        370     154     885    0.667  0.583
+10 Wireless                   2387456        223     117     478    1      0.674
+
+=== 3. KRUSKAL-WALLIS NON-PARAMETRIC TESTS (100% VOTED SAMPLE) ===
+
+	Kruskal-Wallis rank sum test
+
+data:  body_length by product_category
+Kruskal-Wallis chi-squared = 1413333, df = 9, p-value < 2.2e-16
+
+
+	Kruskal-Wallis rank sum test
+
+data:  final_Y by product_category
+Kruskal-Wallis chi-squared = 421821, df = 9, p-value < 2.2e-16
+
+
+=== 4. BINOMIAL GLM FOR FINAL Y (total_votes >= 5, 100% RELIABLE SAMPLE) ===
+Reliable sample size (total_votes >= 5): 5273784 
+
+
+Call:
+glm(formula = cbind(helpful_votes, total_votes - helpful_votes) ~ 
+    log10(body_length) * product_category + factor(star_rating) + 
+        vine + verified_purchase, family = binomial(link = "logit"), 
+    data = df_reliable)
+
+Coefficients:
+                                                            Estimate Std. Error
+(Intercept)                                               -0.8234173  0.0090895
+log10(body_length)                                         0.7737662  0.0035942
+product_categoryBeauty                                    -0.3623903  0.0106432
+product_categoryDigital_Ebook_Purchase                    -2.1056893  0.0105467
+product_categoryHealth & Personal Care                    -1.1414941  0.0099469
+product_categoryMobile_Apps                                0.2178978  0.0099490
+product_categoryPC                                        -2.1624682  0.0100908
+product_categorySports                                    -1.5898728  0.0109939
+product_categoryToys                                      -1.5933037  0.0111797
+product_categoryVideo DVD                                 -2.3980762  0.0096660
+product_categoryWireless                                  -1.0301357  0.0104402
+factor(star_rating)2                                       0.1148901  0.0009485
+factor(star_rating)3                                       0.4361477  0.0009367
+factor(star_rating)4                                       1.0148204  0.0009140
+factor(star_rating)5                                       1.1758078  0.0006202
+vineY                                                     -0.1269361  0.0039944
+verified_purchaseY                                         0.2431214  0.0005765
+log10(body_length):product_categoryBeauty                 -0.0693211  0.0041492
+log10(body_length):product_categoryDigital_Ebook_Purchase  0.3728440  0.0040945
+log10(body_length):product_categoryHealth & Personal Care  0.1408124  0.0039084
+log10(body_length):product_categoryMobile_Apps            -0.3273508  0.0040133
+log10(body_length):product_categoryPC                      0.4353567  0.0039143
+log10(body_length):product_categorySports                  0.3587137  0.0042788
+log10(body_length):product_categoryToys                    0.4217563  0.0043716
+log10(body_length):product_categoryVideo DVD               0.3238027  0.0037726
+log10(body_length):product_categoryWireless                0.1454244  0.0040551
+                                                          z value Pr(>|z|)    
+(Intercept)                                                -90.59   <2e-16 ***
+log10(body_length)                                         215.28   <2e-16 ***
+product_categoryBeauty                                     -34.05   <2e-16 ***
+product_categoryDigital_Ebook_Purchase                    -199.65   <2e-16 ***
+product_categoryHealth & Personal Care                    -114.76   <2e-16 ***
+product_categoryMobile_Apps                                 21.90   <2e-16 ***
+product_categoryPC                                        -214.30   <2e-16 ***
+product_categorySports                                    -144.61   <2e-16 ***
+product_categoryToys                                      -142.52   <2e-16 ***
+product_categoryVideo DVD                                 -248.09   <2e-16 ***
+product_categoryWireless                                   -98.67   <2e-16 ***
+factor(star_rating)2                                       121.13   <2e-16 ***
+factor(star_rating)3                                       465.62   <2e-16 ***
+factor(star_rating)4                                      1110.35   <2e-16 ***
+factor(star_rating)5                                      1895.70   <2e-16 ***
+vineY                                                      -31.78   <2e-16 ***
+verified_purchaseY                                         421.72   <2e-16 ***
+log10(body_length):product_categoryBeauty                  -16.71   <2e-16 ***
+log10(body_length):product_categoryDigital_Ebook_Purchase   91.06   <2e-16 ***
+log10(body_length):product_categoryHealth & Personal Care   36.03   <2e-16 ***
+log10(body_length):product_categoryMobile_Apps             -81.57   <2e-16 ***
+log10(body_length):product_categoryPC                      111.22   <2e-16 ***
+log10(body_length):product_categorySports                   83.83   <2e-16 ***
+log10(body_length):product_categoryToys                     96.48   <2e-16 ***
+log10(body_length):product_categoryVideo DVD                85.83   <2e-16 ***
+log10(body_length):product_categoryWireless                 35.86   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 35798543  on 5273783  degrees of freedom
+Residual deviance: 24531247  on 5273758  degrees of freedom
+AIC: 34501252
+
+Number of Fisher Scoring iterations: 5
+
+
+--- ANOVA Type I Deviance Table ---
+Analysis of Deviance Table
+
+Model: binomial, link: logit
+
+Response: cbind(helpful_votes, total_votes - helpful_votes)
+
+Terms added sequentially (first to last)
+
+
+                                    Df Deviance Resid. Df Resid. Dev  Pr(>Chi)
+NULL                                              5273783   35798543          
+log10(body_length)                   1  2524200   5273782   33274342 < 2.2e-16
+product_category                     9  3821093   5273773   29453249 < 2.2e-16
+factor(star_rating)                  4  4581837   5273769   24871411 < 2.2e-16
+vine                                 1     3245   5273768   24868167 < 2.2e-16
+verified_purchase                    1   174601   5273767   24693565 < 2.2e-16
+log10(body_length):product_category  9   162318   5273758   24531247 < 2.2e-16
+                                       
+NULL                                   
+log10(body_length)                  ***
+product_category                    ***
+factor(star_rating)                 ***
+vine                                ***
+verified_purchase                   ***
+log10(body_length):product_category ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

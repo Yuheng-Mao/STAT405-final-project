@@ -1,0 +1,19 @@
+# starMeans.dag -- mean review_length for each star_rating, over all category TSVs.
+# Run with:  condor_submit_dag starMeans.dag
+#
+# (pre 1)  pre.sh
+#              |   lists the cleaned category TSVs in "fileList"
+#              V
+# (job 1)  starSums.sub
+#           / | ... | \
+#   one parallel run of starSums.sh per TSV, each writing
+#   <file>.sums with lines "star,sumOfLengths,count"
+#           \ | ... | /
+#              V
+# (post 1) post.sh
+#              adds up the sums and counts across files, divides
+#              -> starMeans  (lines "star,mean")
+
+job 1 starSums.sub
+script pre 1 pre.sh
+script post 1 post.sh
