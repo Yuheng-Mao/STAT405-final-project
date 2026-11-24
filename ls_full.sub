@@ -1,0 +1,18 @@
+universe                = container
+container_image         = file:///staging/groups/STAT_DSCP/R_tidyverse_FITSio.sif
+requirements            = (HasCHTCStaging == true)
+
+executable              = run_condor_r.sh
+transfer_input_files    = ls_full_analysis.R, full_category_metrics.tsv, full_voted_reviews.tsv
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+
+output                  = ls_full.out
+error                   = ls_full.err
+log                     = ls_full.log
+
+request_cpus            = 2
+request_memory          = 24GB
+request_disk            = 12GB
+
+queue 1

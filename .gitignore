@@ -1,0 +1,12 @@
+
+# 忽略大数据文件与日志
+*.tsv
+*.csv
+*.tar
+*.tar.gz
+*.zip
+*.rds
+*.RData
+*.log
+*.out
+*.err
