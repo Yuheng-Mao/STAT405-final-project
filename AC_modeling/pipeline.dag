@@ -1,0 +1,3 @@
+JOB fit fit.sub
+JOB agg aggregate.sub
+PARENT fit CHILD agg
