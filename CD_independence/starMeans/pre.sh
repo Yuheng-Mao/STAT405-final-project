@@ -5,7 +5,7 @@
 # each path gets a file:// prefix so HTCondor copies the file straight
 # from /staging to the compute node (as in HW4), not through learn.
 
-dataDir=/staging/groups/STAT_DSCP/CHANGE_ME/cleaned_dataset
+dataDir=/staging/groups/stat605_group05/cleaned_dataset
 
 case $dataDir in
   /staging/*) ls -1 $dataDir/*.tsv | sed 's|^|file://|' > fileList ;;
