@@ -1,7 +1,5 @@
 # Modeling: What Makes an Amazon Review Helpful? (Top-10 Categories)
 
-STAT 405/605 Final Project, Group 05: modeling stage (task due 2026-11-28).
-All models were fit on UW–Madison CHTC with an HTCondor DAG (10 parallel jobs + 1 aggregation job).
 
 ## 1. Summary
 
