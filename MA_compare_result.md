@@ -1,4 +1,6 @@
-# MA – Comparing reviews of the same product
+# MA_compare_result
+
+Comparing reviews of the same product (MA). Code and results are in [`MA_within_product/`](MA_within_product/); all file names below are relative to that folder.
 
 **Question.** Are low-rated reviews (1–2★) longer than high-rated reviews (4–5★) *when both describe the same product*, and does that hold across categories, over time, and for verified purchases?
 
@@ -21,7 +23,7 @@ Comparing the low and high reviews of each `product_id` removes the second effec
 
 ## Methods
 
-Data: `/staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_<Category>_v1_00.tsv` for the ten categories in `categories.txt`.
+Data: `/staging/groups/stat605_group05/cleaned_dataset/amazon_reviews_us_<Category>_v1_00.tsv` for the ten categories in `MA_within_product/categories.txt`.
 
 Rows are dropped if any of these hold:
 
@@ -82,7 +84,7 @@ tar xzf final_results.tar.gz && cat final_results/results_summary.md
 
 Only numpy, pandas and matplotlib are needed. The fixed-effects fits and clustered SEs are implemented directly, and all jobs use the same container as AC (`quay.io/jupyter/scipy-notebook:python-3.11`).
 
-## Outputs (`final_results/`)
+## Outputs (`MA_within_product/final_results/`)
 
 | File | Content |
 |---|---|
@@ -96,7 +98,7 @@ Only numpy, pandas and matplotlib are needed. The fixed-effects fits and cluster
 
 ## Results (CHTC run, 2026-11-24, B = 1000 per category)
 
-This run covered 35.5 M reviews in 10 categories. The same-product comparisons use 252,000 products that each have ≥3 low and ≥3 high reviews. All tables are in `final_results/results_summary.md`.
+This run covered 35.5 M reviews in 10 categories. The same-product comparisons use 252,000 products that each have ≥3 low and ≥3 high reviews. All tables are in [`MA_within_product/final_results/results_summary.md`](MA_within_product/final_results/results_summary.md).
 
 **1. Low-rated reviews are longer than high-rated reviews of the same product, in every category.**
 - Same-product geometric length ratio (1–2★ ÷ 4–5★): from 1.13 (Mobile Apps) to 1.49 (Toys). All 95% CIs exclude 1.
