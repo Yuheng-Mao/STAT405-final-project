@@ -1,0 +1,101 @@
+category,product_id,product_title,n_reviews,n_low,n_high,median_len_low,median_len_high,geo_ratio_low_high
+Camera,B006ZP8UOW,Foscam FI8910W Wireless/Wired Pan & Tilt IP/Network Camera w,4654,832,3507,383,265,1.2906
+Camera,B00007E7JU,Canon EF 50mm f/1.8 II Camera Lens,4399,172,4015,435,242,1.6938
+Camera,B0039BPG1A,Case Logic DCB-304 Compact System/Hybrid Camera Case (Black),3619,228,3117,148.5,137,1.1874
+Camera,B002VPE1WK,AmazonBasics Backpack for SLR/DSLR Cameras and Accessories -,3565,186,3131,233.5,195,1.1848
+Camera,B0050R67U0,MagicFiber Complete,3177,51,3063,184,155,1.3404
+Camera,B00AAIPT76,"Wasabi Power Battery (2-Pack) and Charger for GoPro HERO3+, ",2358,103,2148,208,138.5,1.683
+Camera,B00009R6TA,Canon Deluxe Backpack -water resistant back pack made-holds ,2317,117,2058,512,262,1.8522
+Camera,B00007EDZG,Nikon ML-L3 Wireless Remote Control,2269,188,1945,163.5,187,0.98557
+Camera,B00F9FCW7K,Dropcam Pro Wi-Fi Wireless Video Monitoring Security Camera,2244,457,1587,603,224,2.7028
+Camera,B004TJ6JH6,NEEWER 160 LED CN-160 Dimmable Ultra High Power Panel Digita,2234,115,1971,231,167,1.2092
+Digital_Video_Download,B00I3MQNWG,Bosch Season 1,33609,888,31238,90,69,1.2385
+Digital_Video_Download,B007SPQZMC,Downton Abbey Season 1,16338,248,15935,115.5,120,1.031
+Digital_Video_Download,B003AZCYCE,Justified Season 1,14234,289,13434,114,109,1.1441
+Digital_Video_Download,B009ZQC7MY,Downton Abbey Season 3,13556,135,13258,168,122,1.9086
+Digital_Video_Download,B00I3NHZPY,Bosch Season 1,13299,288,12425,83,70,1.2074
+Digital_Video_Download,B00I3MPZUW,Transparent Season 1,12737,1120,10939,97.5,62,1.398
+Digital_Video_Download,B00X8UKOUK,Catastrophe - Season 1,11517,788,10071,44,49,0.90764
+Digital_Video_Download,B00I3MNGCG,Mozart in the Jungle Season 1,9627,501,8624,93,67,1.2866
+Digital_Video_Download,B00DAHSY58,"Under The Dome, Season 1",9599,880,7495,165,126,1.5343
+Digital_Video_Download,B00BVYNSLC,Orphan Black Season 1,8947,204,8436,76.5,98,0.98971
+Electronics,B003L1ZYYM,AmazonBasics High-Speed HDMI Cable - 6.5 Feet (2 Meters) Sup,15348,513,14452,146,100,1.8619
+Electronics,B0002L5R78,High Speed HDMI Cable (1.5 Feet) With Ethernet - CL3 Certifi,11168,997,9690,229,152,1.6191
+Electronics,B003EM8008,Panasonic ErgoFit In-Ear Earbud Headphone,9780,888,8185,181,161,1.1934
+Electronics,B0012S4APK,"Cheetah APTMM2B TV Wall Mount for 20-75"" TVs up to VESA 600 ",9364,693,8054,318,175,1.7792
+Electronics,B0001FTVEK,Sennheiser On-Ear 926MHz Wireless RF Headphones with Chargin,8799,1432,6643,307,232,1.3157
+Electronics,B000WYVBR0,"VideoSecu ML531BE TV Wall Mount for most 22""-55"" LED LCD Pla",7845,378,7141,199.5,140,1.4174
+Electronics,B0019EHU8G,Mediabridge ULTRA Series HDMI Cable (3 Foot) - High-Speed Su,7586,253,7178,252,172,1.5949
+Electronics,B00F5NE2KG,"Bluetooth Speaker, DKnight Magicbox Ultra-Portable Wireless ",6704,614,5447,189,114,1.6831
+Electronics,B004QK7HI8,"Mohu Leaf 30 TV Antenna, Indoor, 30 Mile Range, Original Pap",6539,1001,4892,231,296.5,0.79156
+Electronics,B00D5Q75RC,Bose SoundLink Mini Bluetooth Speaker,6075,228,5673,253.5,144,1.7184
+Mobile_Apps,B00FAPF5U0,Candy Crush Saga,50053,3216,43182,142,119,1.3413
+Mobile_Apps,B00E8KLWB4,The Secret Society® - Hidden Mystery,41255,2442,33629,109,110,1.0765
+Mobile_Apps,B00992CF6W,Minecraft,35134,2261,31158,139,132,1.0876
+Mobile_Apps,B009UX2YAC,Subway Surfers,32329,1046,30003,128,119,1.1435
+Mobile_Apps,B00QW8TYWO,Crossy Road,28111,577,26908,68,66,0.94799
+Mobile_Apps,B00AREIAI8,My Horse,26931,395,25327,135,119,1.2386
+Mobile_Apps,B00G5LQ5MU,Escape The Titanic,25931,1437,20319,120,112,1.1227
+Mobile_Apps,B00DJFIMW6,Minion Rush: Despicable Me Official Game,25668,2095,22356,133,121,1.073
+Mobile_Apps,B0054JZC6E,101-in-1 Games,25555,826,21814,131,119,1.1501
+Mobile_Apps,B00N28818A,Amazon Prime Video,23733,8819,12326,124,42,3.0296
+PC,B0051VVOB2,Kindle Fire (Previous Generation - 1st),23313,3993,17005,534,363,1.3443
+PC,B00JG8GOWU,"Kindle Paperwhite, 6"" High-Resolution Display (212 ppi) with",18314,992,16441,214,100,2.2633
+PC,B00BWYQ9YE,"Kindle Fire HDX 7"", HDX Display (Previous Generation - 3rd)",16805,1560,13940,308.5,134,2.3808
+PC,B006GWO5WK,Amazon Kindle 9W PowerFast Adapter for Accelerated Charging,15680,1707,12837,185,130,1.5776
+PC,B002Y27P3M,"Kindle Keyboard, Wi-Fi, 6"" E Ink Display",14870,1217,12888,508,389,1.2539
+PC,B0083PWAPW,"Kindle Fire HD 7"", Dolby Audio, Dual-Band Wi-Fi",14644,1849,11501,442,199,1.8247
+PC,B00IKPYKWG,"Fire HD 7, 7"" HD Display, Wi-Fi, 8 GB",12168,1376,9877,226,65,3.3742
+PC,B00AWH595M,"Kindle Paperwhite, 6"" High Resolution Display with Next-Gen ",11169,666,9948,366,203,1.6521
+PC,B00I15SB16,"Kindle, 6"" Glare-Free Touchscreen Display",10248,1269,8131,156,90,1.774
+PC,B0015T963C,"Kindle Wireless Reading Device, Free 3G, 6"" Display, White -",10022,813,8649,555,429,1.2626
+Pet_Products,B0009X29WK,Precious Cat Ultra Premium Clumping Cat Litter,5277,588,4364,317.5,200,1.5209
+Pet_Products,B000L3XYZ4,PetSafe Drinkwell Platinum Pet Fountain,4562,503,3755,341,282,1.2096
+Pet_Products,B005E2S77C,"Omega Paw Self-Cleaning Litter Box, Pewter",3925,874,2663,363,285,1.3037
+Pet_Products,B00CD0H1ZC,"DakPets Dog Brush & Cat Brush For Small, Medium & Large Dogs",3802,92,3598,171,161,1.142
+Pet_Products,B000634MH8,Pioneer Pet SmartCat The Ultimate Scratching Post,3658,166,3338,261.5,252,1.0096
+Pet_Products,B00063446M,Drinkwell Original Pet Fountain,3499,718,2356,285,238.5,1.2504
+Pet_Products,B0002DHV16,Cat Dancer - Cat Charmer Wand Teaser Toy,3008,130,2727,209.5,167,1.3894
+Pet_Products,B000MD57OO,Solvit PupSTEP Plus Pet Stairs,2999,344,2376,174.5,191,0.95367
+Pet_Products,B0002D31QU,"PetSafe Gentle Spray Bark Collar for Dogs, Citronella, Anti-",2996,884,1796,287.5,368.5,0.79321
+Pet_Products,B000FSN0A4,FURminator Large Yellow deShedding Tool with 4-Inch Edge,2732,101,2561,304,248,1.1666
+Shoes,B00H9RZDRM,"Shacke Metal Shoe Horn 7.5"" inches – Double Sided Stainless ",1250,28,1195,152,67,2.0476
+Shoes,B002L9AL84,"Shoe Goo Repair Adhesive for Fixing Worn Shoes or Boots, Cle",1113,93,948,162,138,1.4434
+Shoes,B004M6W4FW,Alpine Swiss Men's Genuine Leather Trifold Wallet,891,62,778,156.5,121,1.2121
+Shoes,B004RR0N8Q,"Magpul Gen 2 MBUS Rear Flip Sight, Black",801,12,764,261,137,1.8351
+Shoes,B001UQ71G4,Ray-Ban RB2132 New Wayfarer Non Polarized Sunglasses,786,80,666,212.5,149,1.7073
+Shoes,B00G6MWNBK,Buxton RFID Wizard Wallet - Exclusive,721,55,575,101,81,1.1223
+Shoes,B0033BPBD4,Superfeet GREEN Full Length Insole,680,61,571,187,172,1.2049
+Shoes,B003KGTDGI,Ray-Ban RB2132 New Wayfarer Sunglasses Unisex,627,32,566,151.5,110.5,1.3104
+Shoes,B00080FK2U,Ray-Ban 3025 Aviator Large Metal Non-Mirrored Non-Polarized ,596,36,538,135.5,112,1.845
+Shoes,B002T0072U,Superfeet GREEN Full Length Insole,587,54,474,156,167,1.0756
+Toys,B004S8F7QM,Cards Against Humanity,24281,336,23627,171,119,1.7075
+Toys,B005JFNE8G,Cards Against Humanity: First Expansion,6060,108,5821,102.5,102,1.2666
+Toys,B008JNPBYK,Cards Against Humanity: Second Expansion,3963,48,3848,139,110.5,1.8064
+Toys,B0053X62GK,VTech Sit-to-Stand Learning Walker,3950,139,3658,350,158,2.2904
+Toys,8499000606,Syma S107/S107G R/C Helicopter *Colors Vary,3647,495,2906,265,260,1.0601
+Toys,B00B3YT030,Cards Against Humanity: Third Expansion,2741,20,2667,99,117,0.99017
+Toys,B0039S7NO6,Spot It!,2530,41,2427,120,151,0.81661
+Toys,B003G4IM4S,Accoutrements Horse Head Mask,2463,156,2178,212.5,159,1.3044
+Toys,B00D3IN11Q,UDI U818A 2.4GHz 4 CH 6 Axis Gyro RC Quadcopter with Camera ,2457,474,1742,147.5,131,1.2211
+Toys,B004A8ZRB0,Syma S107/S107G  R/C Helicopter with Gyro,2424,341,1932,297,284.5,0.98474
+Video_Games,B00BGA9WK2,PlayStation 4 500GB Console [Old Model],10361,1793,8190,294,185,1.6433
+Video_Games,B007FTE2VW,SimCity - Limited Edition,3972,3464,371,357.5,402,0.96653
+Video_Games,B00178630A,Diablo III - PC/Mac,3721,2293,1182,593,333,1.7656
+Video_Games,B0050SYILE,Grand Theft Auto V,3564,303,3104,168,116,1.9544
+Video_Games,B005CPGHAA,E-3lue Cobra EMS109BK High Precision Gaming Mouse with Side ,3404,689,2354,284,211,1.397
+Video_Games,B003ZSP0WW,Microsoft Xbox360 Wireless Controller Microsoft,3400,257,3020,177,116,2.175
+Video_Games,B000FKBCX4,Spore,3306,2729,486,436,489.5,1.1102
+Video_Games,B0015AARJI,PlayStation 3 Dualshock 3 Wireless Controller (Black),3183,511,2496,202,117,2.5817
+Video_Games,B0050SXKU4,Grand Theft Auto V,3133,197,2813,167,115,2.2634
+Video_Games,B007CM0K86,The Last of Us,3072,109,2850,447,197,1.8622
+Watches,B000T9VK56,SE JT6216 21-Piece Watch Repair Kit,4391,936,2747,170,149,1.2679
+Watches,B004YM2FV2,Bling Jewelry Plated Classic Round CZ Ladies Watch,3049,1335,1284,119,122,1.059
+Watches,B005JVP0LE,Casio Men's Sport Analog Dive Watch,2047,168,1714,160.5,139.5,1.5676
+Watches,B002SSUQFG,Seiko Men's SNK809 Seiko 5 Automatic Stainless Steel Watch w,1946,295,1502,235,204.5,1.1331
+Watches,B008D902Q2,U.S. Polo Assn. Sport Men's US9061 Watch with Black Rubber S,1885,312,1413,126.5,66,2.3908
+Watches,B000AR7S3A,G-Shock G100-1BV Men's Black Resin Sport Watch,1517,107,1281,194,121,2.0949
+Watches,B000JQJS6M,Invicta Men's 8928OB Pro Diver Gold Stainless Steel Two-Tone,1467,172,1233,225,160,1.5787
+Watches,B00791QYMQ,Casio Women's LRW-200H-2BVCF Stainless Steel Watch Resin Ban,1423,86,1205,136.5,90,2.2424
+Watches,B000EQS1JW,Citizen Men's BM8180-03E Eco-Drive Stainless Steel Watch wit,1412,64,1279,375.5,295,1.2446
+Watches,B000GAWSHM,Casio Men's MQ24-1E Black Resin Watch,1310,197,959,109,132,0.84034
