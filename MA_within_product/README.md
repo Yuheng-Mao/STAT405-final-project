@@ -79,14 +79,8 @@ tar xzf final_results.tar.gz && cat final_results/results_summary.md
 | `bootstrap.py` / `run_bootstrap.sh` / `bootstrap.sub` | Stage 2: product-level bootstrap shards |
 | `aggregate.py` / `run_aggregate.sh` / `aggregate.sub` | Stage 3: CIs, figures, `results_summary.md` |
 | `pipeline.dag`, `prepare.sh` | DAG and its PRE script (creates folders and `boot_jobs.txt`) |
-| `test/` | Fake data with a known answer plus a local end-to-end test (`bash test/run_local_test.sh`) |
 
 Only numpy, pandas and matplotlib are needed. The fixed-effects fits and clustered SEs are implemented directly, and all jobs use the same container as AC (`quay.io/jupyter/scipy-notebook:python-3.11`).
-
-**Check on fake data with a known answer.** The fake data is built so that complex products get both longer reviews and more low ratings. On it:
-
-- The product fixed-effects estimates recover the planted within-product effects (+0.05 / +0.12 / +0.10 / +0.08 on log10 length for 1–4★ vs 5★).
-- The pooled estimates are inflated 3–6× by product mix.
 
 ## Outputs (`final_results/`)
 
