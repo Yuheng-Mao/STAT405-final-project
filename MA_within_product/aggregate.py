@@ -64,7 +64,7 @@ def get(bs, cat, stratum, stat):
 
 def fig_pooled_vs_within(bs, cats, path):
     order = sorted(cats, key=lambda c: get(bs, c, "all", "within_geo_ratio").estimate)
-    fig, ax = plt.subplots(figsize=(10, 0.55 * len(order) + 2))
+    fig, ax = plt.subplots(figsize=(11, 0.55 * len(order) + 2))
     y = np.arange(len(order))
     for stat, col, mk, lab, off in (("pooled_geo_ratio", ORANGE, "s", "All reviews pooled", 0.17),
                                     ("within_geo_ratio", BLUE, "o", "Same product (within)", -0.17)):
@@ -80,8 +80,8 @@ def fig_pooled_vs_within(bs, cats, path):
     ax.axvline(1, color=INK2, lw=1.2, ls="--")
     ax.set_yticks(y, [nice(c) for c in order])
     ax.set_xlabel("Typical length of 1–2★ reviews ÷ 4–5★ reviews (geometric mean, 95% CI)")
-    ax.set_title("Unhappy reviews are longer – but much less so within the same product",
-                 loc="left", fontweight="bold", pad=34)
+    ax.set_title("Length of 1–2★ vs 4–5★ reviews: all reviews pooled vs within the same product",
+                 loc="left", fontweight="bold", pad=34, fontsize=13)
     ax.legend(loc="lower left", bbox_to_anchor=(0, 1.0), ncol=2, borderaxespad=0.2)
     ax.set_ylim(-0.7, len(order) - 0.4)
     fig.tight_layout()

@@ -19,9 +19,9 @@ output = logs/summarize_$(category).out
 error  = logs/summarize_$(category).err
 
 # keeps every review (not only voted ones), so more memory than AC's fits;
-# adjust after the first run using the usage table at the end of the .log files
+# first run: peak 0.75-5.1 GB (PC largest), 16-161 s per category
 request_cpus   = 1
-request_memory = 10GB
+request_memory = 7GB
 request_disk   = 5GB
 
 max_retries = 1

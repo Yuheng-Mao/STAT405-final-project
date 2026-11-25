@@ -100,6 +100,34 @@ Only numpy, pandas and matplotlib are needed. The fixed-effects fits and cluster
 | `fig5_helpful_fe.png` | Helpfulness coefficients, pooled vs product FE |
 | `bootstrap_summary.csv`, `fe_coefficients.csv`, `star_profile.csv`, `example_products.csv`, `job_stats.csv` | Full tables; `job_stats.csv` holds runtime and memory per job |
 
-## Results
+## Results (CHTC run, 2026-11-24, B = 1000 per category)
 
-See `final_results/results_summary.md` (filled in after the CHTC run).
+This run covered 35.5 M reviews in 10 categories. The same-product comparisons use 252,000 products that each have ≥3 low and ≥3 high reviews. All tables are in `final_results/results_summary.md`.
+
+**1. Low-rated reviews are longer than high-rated reviews of the same product, in every category.**
+- Same-product geometric length ratio (1–2★ ÷ 4–5★): from 1.13 (Mobile Apps) to 1.49 (Toys). All 95% CIs exclude 1.
+- Share of products whose low reviews are longer: 60% (Mobile Apps) to 76% (PC, Toys).
+- Median per-product gap: +8 characters (Mobile Apps) to +74 characters (Video Games).
+
+**2. Product mix explains only a small part of the gap.** Comparing within products shrinks the pooled ratio by 10–38%. In Watches the within-product gap is even slightly larger than the pooled one. The product fixed-effects star coefficients are almost identical to the pooled ones (Fig. 2), and merging product variants (`product_parent`) does not change them. So the length gap is mainly a within-product behaviour, not a consequence of some products attracting both complaints and long reviews.
+
+**3. The shape is an inverted U, not a straight line.**
+- 2★ reviews are the longest in every category: +29% (Pet Products) to +95% (Video Games) longer than 5★ reviews of the same product.
+- 1★ reviews are shorter than 2★ reviews.
+- Even 4★ reviews are 12–47% longer than 5★ reviews.
+
+This matches CD's finding of an inverted U.
+
+**4. The gap grew sharply after mid-2014** (consistent with YJ's structural break). The same-product ratio was 1.02–1.21 before July 2014 and 1.29–2.23 after, and it rose in every category. It is also larger for verified than for unverified purchases in 9 of 10 categories; Mobile Apps is the exception.
+
+**5. Helpfulness effects survive the product fixed effects.**
+- A 1★ review has a helpful ratio 0.17–0.34 lower than a 5★ review of the same product, about the same as AC's pooled estimates.
+- Longer reviews are rated more helpful in every category: +0.06 to +0.26 per 10× length, again close to the pooled values.
+- So AC's star and length effects are not an artefact of comparing different products.
+
+**Caveats**
+- Length is in characters, taken from the cleaned files.
+- The arithmetic-mean ratio (1.12–1.44) is smaller than the geometric ratio because long 5★ reviews form a heavy right tail. That is why the geometric ratio and medians are the main measures.
+- The ≥3/≥3 product sample covers 52–93% of reviews in most categories but only 13% in Shoes, where most products have few reviews.
+
+**Resources.** Each summary job read one 0.14–1.1 GB file and used 16–161 s and 0.75–5.1 GB peak memory, so the request was lowered from 10 GB to 7 GB after this run. The 50 bootstrap jobs each took under a minute. The whole DAG finished about 16 minutes after submission (21:39 to 21:55), including queueing.
