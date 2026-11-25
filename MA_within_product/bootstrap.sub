@@ -1,0 +1,24 @@
+# Stage 2: 50 parallel jobs = 10 categories x 5 shards x 200 replicates (B = 1000 per category).
+# Input is only the small product-level table from stage 1.
+universe        = container
+container_image = docker://quay.io/jupyter/scipy-notebook:python-3.11
+
+executable      = run_bootstrap.sh
+arguments       = $(category) $(shard) $(reps)
+transfer_input_files    = bootstrap.py, products/$(category)_products.csv.gz
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_output_files   = $(category)_boot_$(shard).csv
+transfer_output_remaps  = "$(category)_boot_$(shard).csv = results/$(category)_boot_$(shard).csv"
+
+log    = logs/boot_$(category)_$(shard).log
+output = logs/boot_$(category)_$(shard).out
+error  = logs/boot_$(category)_$(shard).err
+
+request_cpus   = 1
+request_memory = 2GB
+request_disk   = 1GB
+
+max_retries = 1
+reps = 200
+queue category, shard from boot_jobs.txt
