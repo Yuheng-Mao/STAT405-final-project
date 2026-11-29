@@ -1,0 +1,141 @@
+---
+title: "Are Dissatisfied Customers More Verbose? Review Length Dynamics Across Amazon Product Categories"
+subtitle: "Group 05"
+author: "Andy Chao, Calvin Draves, Liya Shi, Qianhui Ma, Yuheng Mao, Yuzhen Jiang"
+
+geometry:
+  - margin=1in
+format:
+  pdf:
+    documentclass: article
+    pdf-engine: xelatex
+    include-in-header:
+      text: |
+        \usepackage{fvextra}
+        \DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,commandchars=\\\{\}}
+execute:
+  warning: false
+  message: false
+  echo: false
+---
+
+```{r}
+#| label: setup
+#| include: false
+library(knitr)
+
+# Include a figure only if the file exists, so the report still renders
+# when a figure has not been generated yet.
+fig_if <- function(path) {
+  if (file.exists(path)) knitr::include_graphics(path) else invisible(NULL)
+}
+```
+
+## 1. Introduction
+
+We analyze the Kaggle *Amazon US Customer Reviews* dataset (109.8 million reviews, 42 product categories, 51 GB). Our research questions are: do dissatisfied customers write longer reviews than satisfied customers? Does the gap survive within products, and hold across categories, time and verified purchases? How do star rating, length and reviewer credibility (`Verified Purchase`, `Vine`) relate to the helpfulness ratio $Y = \text{helpful votes} / \text{total votes}$?
+
+Cleaning, modeling and a product-cluster bootstrap ran on CHTC via HTCondor DAGs (72 jobs).
+
+The conclusions are: low-star reviews are longer in every category, even within the same product, and longer reviews are rated more helpful.
+
+Section 2 covers data, computation, methods and results.
+
+## 2. Data, Computation, and Results
+
+**Variables**
+
+- `star_rating` (a scale from 1 to 5)
+- `review_length` (by characters)
+- `helpful_votes`, `total_votes`, from which $Y = \text{helpful votes} / \text{total votes}$
+- `verified_purchase` and `vine` (Y/N flags)
+- review date
+- `product_id`, `product_parent`
+- product category
+
+**Data Cleaning** 
+
+Modeling uses ten categories (35.5 M reviews). Rows with invalid star rating, length, date, votes are dropped. Same-product comparisons use 252,000 products with at least 3 low and 3 high reviews; helpfulness analysis keeps reviews with at least 5 votes.
+
+**Computation** 
+
+| Pipeline | Jobs | Time | Memory | Disk |
+|---|---|---|---|---|
+| Helpfulness | 11 | 12–81 s | $\le 1.32$ GB | $\le 1.1$ GB |
+| Within-product comparison | 61 | 16–161 s | $\le 5.1$ GB | not recorded |
+
+
+**Credibility weights**
+
+In some of our models we weighted the variables: $w_i = (1.5 \text{ if verified, else } 0.5) \times (0.5 \text{ if Vine, else } 1)$. They up-weight verified buyers and down-weight promotional Vine reviews.
+
+**Methods and assumptions** 
+
+Per product, we difference the mean $\log_{10}$ length of 1–2 and 4–5 star reviews, average over products and report the geometric ratio, with 95% product-level cluster-bootstrap intervals ($B = 1000$). Credibility weights are 1.5 (verified), 0.5 (unverified) and $\times 0.5$ (Vine). 
+
+Helpfulness models (fitted per category), are weighted least squares, a weighted binomial GLM and gradient boosting, compared by weighted $R^2$ on held-out products; WLS is also refit with product fixed effects. WLS can predict outside $[0, 1]$, while the GLM respects the bounds and agrees in sign. Star rating is treated as a factor. We also added a post-2014 terms to handle a shift in the proportion of very short reviews(@fig-yj-trends).
+
+```{r}
+#| label: fig-yj-trends
+#| fig-cap: "Monthly trends; mid-2014 break."
+#| out-width: "50%"
+fig_if("YJ_timeseries/figures/q2_trend_overview.png")
+```
+
+**Results** 
+
+Mean length of reviews shows an inverted U shape in star rating, with 2-star reviews having a mean length of 416 characters and 5-star review have an average of 296. Within the same product, low-rated reviews are longer in every category: the ratio of typical length, 1–2 star over 4–5 star, is 1.13–1.49 (@fig-ma-pooled), and low-rated reviews are longer in 60–76% of products. Pooling all reviews regardless of product gives a larger typical length ratio in most categories; within-product comparison shrinks them by only 10–38%. The ratio rose from 1.02–1.21 before July 2014 to 1.29–2.23 after, and is larger for verified purchases in 9 of 10 categories (@fig-ma-strata).
+
+
+```{r}
+#| label: fig-ma-pooled
+#| fig-cap: "Length ratio, pooled vs. same product."
+#| out-width: "100%"
+fig_if("MA_within_product/final_results/fig1_pooled_vs_same_product.png")
+```
+
+```{r}
+#| label: fig-ma-strata
+#| fig-cap: "Same-product ratio by period and verification."
+#| out-width: "100%"
+fig_if("MA_within_product/final_results/fig4_strata.png")
+```
+
+Within a category, a 1-star review's helpful ratio (helpful ÷ total votes) is 0.17–0.34 below a 5-star review's, and a helpful ratio of a review that is ten times longer (e.g. 1,000 vs. 100 characters) is 0.06–0.26 higher (@fig-ma-helpful-fe). The raw helpful ratio falls over time, but adjusted year effects are flat after 2012. 
+
+Comparing the three helpfulness models, gradient boosting predicts held-out products best in 9 of 10 categories ($R^2$ 0.26–0.43; see @fig-ac-models).
+
+```{r}
+#| label: fig-ma-helpful-fe
+#| fig-cap: "Helpfulness coefficients, pooled vs. product fixed effects."
+#| out-width: "100%"
+fig_if("MA_within_product/final_results/fig5_helpful_fe.png")
+```
+
+```{r}
+#| label: fig-ac-models
+#| fig-cap: "Held-out weighted $R^2$ by model."
+#| out-width: "100%"
+fig_if("AC_modeling/fig4_model_comparison.png")
+```
+
+**Limitations.** 
+
+Only reviews with at least 5 votes are modeled, but the share of reviews with vote fell from 93% (2005) to 27% (2015). Late-2015 reviews had less time to gather votes due to the right-censoring of out data set, dropping them changes coefficients by at most 0.02. The data do not record what caused the mid-2014 shift, so we cannot tell whether it reflects a change in reviewer behavior or in how reviews were collected. In addition, the credibility weights are our own design choice rather than something estimated from the data.
+
+## 3. Conclusion
+
+Dissatisfied customers write longer reviews: in all ten categories, 1–2 star reviews are 13–49% longer than 4–5 star reviews of the same product, and the gap widened after mid-2014. Longer reviews are rated more helpful, but low-star reviews are rated less helpful. Future work could add topic or sentiment scores.
+
+## Contributions
+
+1 = full contribution, 0.1–0.9 = partial, 0 = none
+
+| Member | Proposal | Coding | Presentation | Report |
+|---|---|---|---|---|
+| Andy Chao | 1 | 1 | 1 | 1 |
+| Calvin Draves | 1 | 1 | 1 | 1 |
+| Liya Shi | 1 | 1 | 1 | 1 |
+| Qianhui Ma | 1 | 1 | 1 | 1 |
+| Yuheng Mao | 1 | 1 | 1 | 1 |
+| Yuzhen Jiang | 1 | 1 | 1 | 1 |

@@ -1,0 +1,204 @@
+---
+title: "Are Dissatisfied Customers More Verbose? Review Length Dynamics Across Amazon Product Categories"
+subtitle: "STAT 405/605 Final Project Report (Group 05)"
+author: "Andy Chao, Calvin Draves, Liya Shi, Qianhui Ma, Yuheng Mao, Yuzhen Jiang"
+
+geometry:
+  - margin=1in
+format:
+  pdf:
+    documentclass: article
+    pdf-engine: xelatex
+    include-in-header:
+      text: |
+        \usepackage{fvextra}
+        \DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,commandchars=\\\{\}}
+execute:
+  warning: false
+  message: false
+  echo: false
+---
+
+```{r}
+#| label: setup
+#| include: false
+library(knitr)
+
+# Include a figure only if the file exists, so the report still renders
+# when a figure has not been generated yet.
+fig_if <- function(path) {
+  if (file.exists(path)) knitr::include_graphics(path) else invisible(NULL)
+}
+```
+
+## 1. Introduction
+
+We analyze a subset of the Kaggle *Amazon US Customer Reviews* dataset with 109.8 million reviews in 42 product categories (22 GB). Our major question is: do dissatisfied customers (1–2 stars) write longer reviews than satisfied customers (4–5 stars)? Specifically: Does the gap survive when each product is compared only with itself, and does it hold across categories, and for verified purchases? How do star rating, length and reviewer credibility (`Verified Purchase`, `Vine`) relate to the helpfulness ratio $Y = \text{helpful votes} / \text{total votes}$, and do these relationships also survive product fixed effects?
+
+Cleaning, modeling, and product-cluster bootstrap ran on CHTC via HTCondor DAGs (72 modeling jobs total: 20 per-category fit/summary jobs, 50 bootstrap jobs, plus aggregation).
+
+Low-star reviews are longer in every category, even within the same product (geometric length ratio 1.13–1.49). Longer reviews are rated more helpful. These relationships persist within products.
+
+## 2. Data, Computation, and Results
+
+The dataset is the Kaggle *Amazon US Customer Reviews* data, split into one file per category. The group's cleaned version sits on CHTC `/staging` (`/staging/groups/stat605_group05/cleaned_dataset/`).
+
+**Variables.**
+
+- `star_rating` (1–5)
+- `review_length` (characters)
+- `helpful_votes`, `total_votes`, from which $Y = \text{helpful votes} / \text{total votes}$
+- `verified_purchase` and `vine` (Y/N flags)
+- review date
+- `product_id`, `product_parent`
+- product category
+
+**Cleaning**
+
+Rows are dropped if the star rating is not 1–5 and length is $\le 0$, the date is invalid, helpful votes exceed total votes, or a Y/N flag is invalid. In Same-product comparisons we use the 252,000 products with at least 3 low (1–2 star) and 3 high (4–5 star) reviews. And for helpfulness analysis we only keep reviews with at least 5 total votes and valid star, date, length, Vine and Verified flags, leaving 2.94 M reviews. 
+
+**Statistical Computation**
+
+All pipelines run on CHTC with HTCondor and DAGMan. Each job downloads or receives only the file it needs from `/staging`, and only small result files return to `learn.chtc.wisc.edu`.
+
+| Pipeline | Jobs | Typical job time | Memory | Disk |
+|---|---|---|---|---|
+| Helpfulness modeling | 11: 10 category fits and 1 aggregation | 12–81 s per fit | $\le 1.32$ GB (request 4 GB) | $\le 1.1$ GB (request 4 GB) |
+| Within-product comparison | 61: 10 `summarize`, 50 `boot` (10 categories $\times$ 5 shards $\times$ 200 resamples), 1 `agg` | summarize 16–161 s; boot under 1 min each; whole DAG about 16 min including queueing | summarize 0.75–5.1 GB (request lowered from 10 to 7 GB) | not recorded |
+
+**Credibility weights**
+
+$w_i = (1.5 \text{ if verified, else } 0.5) \times (0.5 \text{ if Vine, else } 1)$. They up-weight verified buyers and down-weight promotional Vine reviews.
+
+#### Length models
+
+ **Product fixed-effects regression.** $\log_{10}(\text{length}) \sim \text{star (1–4 vs. 5)} + \text{verified} + \text{Vine} + \text{post-2014}$, fitted pooled and with product fixed effects (within transformation), weighted and unweighted, SEs clustered by product. Sensitivity checks use `product_parent` fixed effects and the $\ge 3/\ge 3$ matched sample.
+
+#### Helpfulness models
+
+All models are fit separately in each category.
+
+1. **Weighted least squares (main model)**
+   $$Y \sim \text{star} + \log_{10}(\text{length}) + \log(\text{total votes}) + \text{verified} + \text{Vine} + \text{trend} + \text{post2014} + \text{post2014 slope} + \log(\text{product count})$$
+2. **Weighted binomial GLM (logit)** for helpful out of total votes, with weights $\text{total votes} \times w$.
+3. **Histogram gradient boosting** on the same predictors and weights, with permutation importance.
+4. **Product fixed effects** The WLS specification is refit with product fixed effects.
+
+WLS, GLM and boosting are compared by weighted $R^2$ on a held-out **20% of products**.
+
+### Results
+
+Across the full cleaned dataset, mean review length is an inverted U in star rating: **2-star (416 chars) > 3-star (414) > 4-star (408) > 1-star (345) > 5-star (296)**. Low-rated reviews are substantially longer than high-rated ones.
+
+Kruskal-Wallis tests show strong heterogeneity across the top-10 categories in review length and helpfulness ratio.
+
+```{r}
+#| label: tbl-top10-summary
+#| tbl-cap: "Top 10 Product Categories by Volume: Star Rating, Length, and Helpfulness Ratio"
+
+top10_df <- data.frame(
+  Category = c("Wireless", "PC", "Apparel", "Health & Personal Care", "Beauty",
+               "Digital_Ebook_Purchase", "Video DVD", "Mobile_Apps", "Toys", "Sports"),
+  Total_Reviews = c(9002021, 6908554, 5906333, 5331449, 5115666,
+                    5101693, 5069140, 5033376, 4864249, 4850360),
+  Avg_Star = c(3.89, 4.09, 4.11, 4.16, 4.19, 4.24, 4.30, 3.98, 4.21, 4.23),
+  Mean_Length = c(259.15, 345.68, 178.83, 266.50, 253.17, 472.28, 591.58, 153.19, 254.55, 254.84),
+  Median_Length = c(223, 300, 181, 213, 217, 308, 370, 141, 229, 224),
+  Weighted_Help_Ratio = c(0.769, 0.757, 0.836, 0.768, 0.790, 0.709, 0.650, 0.767, 0.790, 0.788)
+)
+
+kable(top10_df, format.args = list(big.mark = ","))
+```
+
+**Binomial GLM for helpfulness (LS; $N = 5,273,784$ reviews with $\ge 5$ votes).**
+
+$\log_{10}(\text{length})$ has a strong positive effect on helpfulness odds ($\hat{\beta} = 0.77$, $p < 2 \times 10^{-16}$ in the reference category `Apparel`).Helpfulness rises monotonically with stars relative to 1-star reviews ($\hat{\beta}_2 = 0.11$ up to $\hat{\beta}_5 = 1.18$). Verified purchases raise helpfulness ($\hat{\beta} = +0.24$); `Vine` reviews show a slight negative shift ($\hat{\beta} = -0.13$) once length and rating are held constant.
+
+![Category-Level Summary, Length Distributions, and Helpfulness Trajectories](LS_data_exploration/LS_Full_Analysis_Plots.pdf){#fig-ls-plots width="100%"}
+
+In 109,830,520 reviews across 42 categories, a sharp shift occurs in late June / July 2014: the share of reviews with $\le 20$ characters jumped from about 0% to 18% within four weeks (Wald $p < 10^{-16}$), lowering the median $\log_{10}$ length by 0.33, and mean helpfulness dropped by 10 percentage points. Ignoring the break would conflate this wave of brief mobile reviews with genuine differences between star ratings.
+
+![Longitudinal Coverage, Trend Overview, and Residual Diagnostics](YJ_timeseries/figures/q2_trend_overview.png){#fig-yj-trends width="100%"}
+
+Low-rated reviews are longer, even within the same product. The share of products whose low reviews are longer is 60% (Mobile Apps) to 76% (PC, Toys); the median per-product gap is $+8$ characters (Mobile Apps) to $+74$ characters (Video Games). 2-star reviews are the longest in every category (29% longer than 5-star in Pet Products to 95% in Video Games); 1-star reviews are shorter than 2-star; even 4-star reviews are 12–47% longer than 5-star. The same-product ratio was 1.02–1.21 before July 2014 and 1.29–2.23 after, and it rose in every category. It is larger for verified than for unverified purchases in 9 of 10 categories (Mobile Apps is the exception).
+
+```{r}
+#| label: fig-ma-pooled
+#| fig-cap: "Low/high length ratio, pooled vs. same product, by category"
+#| out-width: "100%"
+fig_if("MA_within_product/final_results/fig1_pooled_vs_same_product.png")
+```
+
+```{r}
+#| label: fig-ma-star-profile
+#| fig-cap: "Percent longer than 5-star reviews by star rating, pooled vs. product fixed effects (MA)."
+#| out-width: "100%"
+fig_if("MA_within_product/final_results/fig2_star_profile_fe.png")
+```
+
+```{r}
+#| label: fig-ma-per-product
+#| fig-cap: "Distribution of the per-product length gap and share of products where low-rated reviews are longer"
+#| out-width: "100%"
+fig_if("MA_within_product/final_results/fig3_per_product_gap.png")
+```
+
+
+```{r}
+#| label: fig-ma-strata
+#| fig-cap: "Same-product length ratio before/after 2014-07 and for verified/unverified reviews (MA)."
+#| out-width: "100%"
+fig_if("MA_within_product/final_results/fig4_strata.png")
+```
+
+
+
+The raw helpful ratio falls over time in most categories, e.g. PC from 0.85 (1999) to 0.68 (2014). After adjusting for stars, length and credibility, years up to 2006 are still 0.02–0.06 above 2012 in PC, Toys, Camera, Electronics and Watches. Adjusted effects are highest in 2015 in most categories ($+0.02$ to $+0.08$).
+
+**Model comparison**
+
+| Category | WLS | Binomial GLM | Gradient boosting |
+|---|---|---|---|
+| PC | 0.32 | 0.33 | 0.38 |
+| Mobile Apps | 0.14 | 0.13 | 0.10 |
+| Toys | 0.21 | 0.22 | 0.26 |
+| Shoes | 0.19 | 0.21 | 0.28 |
+| Digital Video Download | 0.39 | 0.38 | 0.43 |
+| Electronics | 0.25 | 0.25 | 0.28 |
+| Pet Products | 0.22 | 0.23 | 0.27 |
+| Camera | 0.28 | 0.28 | 0.33 |
+| Video Games | 0.28 | 0.29 | 0.33 |
+| Watches | 0.24 | 0.26 | 0.30 |
+
+: Weighted $R^2$ on held-out products (a constant-mean baseline scores $\approx 0$). {#tbl-r2}
+
+Gradient boosting gains 0.03–0.06 $R^2$ over the better linear model in nine categories, probably from non-linear length and star effects. Star rating and length are the top two predictors by permutation importance everywhere; length matters little in Mobile Apps, the only category where boosting does not win.
+
+```{r}
+#| label: fig-ac-models
+#| fig-cap: "Held-out weighted R^2 by category and model (AC)."
+#| out-width: "100%"
+fig_if("AC_modeling/fig4_model_comparison.png")
+```
+
+**Limitations**
+
+We applied right-censoring because we believe reviews from mid-to-late 2015 had less time to accumulate votes. Dropping some reviews changes key coefficients by at most 0.02. Amazon's mid-2014 changes (e.g. one-tap mobile rating prompts) are not recorded in the metadata, so the cause of the break cannot be identified. The credibility weights are a design choice.We used character count to represent length. Character count carries no information about topic or sentiment.
+
+## Conclusion
+
+Dissatisfied customers write longer reviews. In every one of ten categories, 1–2 star reviews are 13–49% longer than 4–5 star reviews of the same product. Longer reviews are rated more helpful, but low-star reviews are rated less helpful. Future work may include pairing length with topic modeling or using sentiment scores to separate verbosity from content.
+
+## Contributions
+
+TODO: fill in the table (1 = full contribution, 0.1–0.9 = partial, 0 = none) and notes.
+
+| Member | Proposal | Coding | Presentation | Report |
+|---|---|---|---|---|
+| Andy Chao | TODO | TODO | TODO | TODO |
+| Calvin Draves | TODO | TODO | TODO | TODO |
+| Liya Shi | TODO | TODO | TODO | TODO |
+| Qianhui Ma | TODO | TODO | TODO | TODO |
+| Yuheng Mao | TODO | TODO | TODO | TODO |
+| Yuzhen Jiang | TODO | TODO | TODO | TODO |
+
