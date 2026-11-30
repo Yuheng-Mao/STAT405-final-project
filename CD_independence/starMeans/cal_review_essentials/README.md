@@ -1,6 +1,7 @@
 # Cal: review length, helpfulness, and buyer/reviewer/seller analysis
 
 These files back Cal's slides, "Amazon reviews: what buyers, reviewers and sellers should know" (Dec 2, 2026).
+We won't end up using all of these, but i think these are good ideas for how we can turn the presentation into more of a "so what" and connect it to real life people
 
 - **Data:** the group's cleaned Kaggle Amazon US Customer Reviews TSVs, read from `/staging/groups/stat605_group05/cleaned_dataset/` on CHTC. The data itself is not included.
 - **Jobs:** each job is an HTCondor DAG that runs one job per category. A POST script then combines the per-category results.
