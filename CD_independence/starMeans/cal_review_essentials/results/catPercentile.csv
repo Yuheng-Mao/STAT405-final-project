@@ -1,0 +1,778 @@
+category,rating,pct_products_below
+ALL,3.0,0.0457
+ALL,3.1,0.0575
+ALL,3.2,0.0699
+ALL,3.3,0.0853
+ALL,3.4,0.1032
+ALL,3.5,0.1240
+ALL,3.6,0.1511
+ALL,3.7,0.1830
+ALL,3.8,0.2194
+ALL,3.9,0.2628
+ALL,4.0,0.3088
+ALL,4.1,0.3755
+ALL,4.2,0.4442
+ALL,4.3,0.5241
+ALL,4.4,0.6090
+ALL,4.5,0.6972
+ALL,4.6,0.7923
+ALL,4.7,0.8784
+ALL,4.8,0.9434
+ALL,4.9,0.9832
+ALL,5.0,0.9977
+Apparel,3.0,0.0407
+Apparel,3.1,0.0518
+Apparel,3.2,0.0634
+Apparel,3.3,0.0789
+Apparel,3.4,0.0978
+Apparel,3.5,0.1186
+Apparel,3.6,0.1486
+Apparel,3.7,0.1838
+Apparel,3.8,0.2248
+Apparel,3.9,0.2772
+Apparel,4.0,0.3349
+Apparel,4.1,0.4151
+Apparel,4.2,0.4968
+Apparel,4.3,0.5934
+Apparel,4.4,0.6877
+Apparel,4.5,0.7795
+Apparel,4.6,0.8650
+Apparel,4.7,0.9320
+Apparel,4.8,0.9738
+Apparel,4.9,0.9936
+Apparel,5.0,0.9993
+Automotive,3.0,0.0251
+Automotive,3.1,0.0321
+Automotive,3.2,0.0400
+Automotive,3.3,0.0506
+Automotive,3.4,0.0637
+Automotive,3.5,0.0784
+Automotive,3.6,0.0969
+Automotive,3.7,0.1214
+Automotive,3.8,0.1487
+Automotive,3.9,0.1834
+Automotive,4.0,0.2195
+Automotive,4.1,0.2753
+Automotive,4.2,0.3324
+Automotive,4.3,0.4011
+Automotive,4.4,0.4818
+Automotive,4.5,0.5763
+Automotive,4.6,0.6878
+Automotive,4.7,0.8029
+Automotive,4.8,0.9030
+Automotive,4.9,0.9711
+Automotive,5.0,0.9968
+Baby,3.0,0.0453
+Baby,3.1,0.0574
+Baby,3.2,0.0695
+Baby,3.3,0.0858
+Baby,3.4,0.1040
+Baby,3.5,0.1265
+Baby,3.6,0.1535
+Baby,3.7,0.1877
+Baby,3.8,0.2267
+Baby,3.9,0.2684
+Baby,4.0,0.3165
+Baby,4.1,0.3827
+Baby,4.2,0.4529
+Baby,4.3,0.5345
+Baby,4.4,0.6217
+Baby,4.5,0.7143
+Baby,4.6,0.8084
+Baby,4.7,0.8930
+Baby,4.8,0.9524
+Baby,4.9,0.9853
+Baby,5.0,0.9984
+Beauty,3.0,0.0284
+Beauty,3.1,0.0370
+Beauty,3.2,0.0466
+Beauty,3.3,0.0591
+Beauty,3.4,0.0738
+Beauty,3.5,0.0919
+Beauty,3.6,0.1158
+Beauty,3.7,0.1447
+Beauty,3.8,0.1798
+Beauty,3.9,0.2232
+Beauty,4.0,0.2714
+Beauty,4.1,0.3455
+Beauty,4.2,0.4236
+Beauty,4.3,0.5192
+Beauty,4.4,0.6193
+Beauty,4.5,0.7179
+Beauty,4.6,0.8186
+Beauty,4.7,0.9033
+Beauty,4.8,0.9590
+Beauty,4.9,0.9880
+Beauty,5.0,0.9979
+Books,3.0,0.0524
+Books,3.1,0.0674
+Books,3.2,0.0840
+Books,3.3,0.1024
+Books,3.4,0.1256
+Books,3.5,0.1506
+Books,3.6,0.1831
+Books,3.7,0.2198
+Books,3.8,0.2624
+Books,3.9,0.3119
+Books,4.0,0.3587
+Books,4.1,0.4277
+Books,4.2,0.4902
+Books,4.3,0.5637
+Books,4.4,0.6346
+Books,4.5,0.7098
+Books,4.6,0.7897
+Books,4.7,0.8629
+Books,4.8,0.9196
+Books,4.9,0.9664
+Books,5.0,0.9909
+Camera,3.0,0.0438
+Camera,3.1,0.0549
+Camera,3.2,0.0679
+Camera,3.3,0.0836
+Camera,3.4,0.1028
+Camera,3.5,0.1276
+Camera,3.6,0.1582
+Camera,3.7,0.1962
+Camera,3.8,0.2370
+Camera,3.9,0.2859
+Camera,4.0,0.3374
+Camera,4.1,0.4127
+Camera,4.2,0.4871
+Camera,4.3,0.5732
+Camera,4.4,0.6579
+Camera,4.5,0.7452
+Camera,4.6,0.8374
+Camera,4.7,0.9130
+Camera,4.8,0.9638
+Camera,4.9,0.9906
+Camera,5.0,0.9989
+Digital_Ebook_Purchase,3.0,0.0195
+Digital_Ebook_Purchase,3.1,0.0254
+Digital_Ebook_Purchase,3.2,0.0319
+Digital_Ebook_Purchase,3.3,0.0408
+Digital_Ebook_Purchase,3.4,0.0514
+Digital_Ebook_Purchase,3.5,0.0648
+Digital_Ebook_Purchase,3.6,0.0841
+Digital_Ebook_Purchase,3.7,0.1077
+Digital_Ebook_Purchase,3.8,0.1388
+Digital_Ebook_Purchase,3.9,0.1768
+Digital_Ebook_Purchase,4.0,0.2222
+Digital_Ebook_Purchase,4.1,0.2941
+Digital_Ebook_Purchase,4.2,0.3728
+Digital_Ebook_Purchase,4.3,0.4657
+Digital_Ebook_Purchase,4.4,0.5642
+Digital_Ebook_Purchase,4.5,0.6663
+Digital_Ebook_Purchase,4.6,0.7742
+Digital_Ebook_Purchase,4.7,0.8674
+Digital_Ebook_Purchase,4.8,0.9360
+Digital_Ebook_Purchase,4.9,0.9801
+Digital_Ebook_Purchase,5.0,0.9971
+Digital_Music_Purchase,3.0,0.0061
+Digital_Music_Purchase,3.1,0.0070
+Digital_Music_Purchase,3.2,0.0084
+Digital_Music_Purchase,3.3,0.0101
+Digital_Music_Purchase,3.4,0.0121
+Digital_Music_Purchase,3.5,0.0146
+Digital_Music_Purchase,3.6,0.0182
+Digital_Music_Purchase,3.7,0.0222
+Digital_Music_Purchase,3.8,0.0264
+Digital_Music_Purchase,3.9,0.0342
+Digital_Music_Purchase,4.0,0.0431
+Digital_Music_Purchase,4.1,0.0611
+Digital_Music_Purchase,4.2,0.0784
+Digital_Music_Purchase,4.3,0.1043
+Digital_Music_Purchase,4.4,0.1418
+Digital_Music_Purchase,4.5,0.1943
+Digital_Music_Purchase,4.6,0.2857
+Digital_Music_Purchase,4.7,0.4271
+Digital_Music_Purchase,4.8,0.6162
+Digital_Music_Purchase,4.9,0.8386
+Digital_Music_Purchase,5.0,0.9756
+Digital_Software,3.0,0.2712
+Digital_Software,3.1,0.2938
+Digital_Software,3.2,0.3446
+Digital_Software,3.3,0.3917
+Digital_Software,3.4,0.4482
+Digital_Software,3.5,0.4991
+Digital_Software,3.6,0.5518
+Digital_Software,3.7,0.5989
+Digital_Software,3.8,0.6610
+Digital_Software,3.9,0.7194
+Digital_Software,4.0,0.7646
+Digital_Software,4.1,0.8305
+Digital_Software,4.2,0.8814
+Digital_Software,4.3,0.9134
+Digital_Software,4.4,0.9397
+Digital_Software,4.5,0.9586
+Digital_Software,4.6,0.9831
+Digital_Software,4.7,0.9925
+Digital_Software,4.8,0.9944
+Digital_Software,4.9,0.9962
+Digital_Software,5.0,1.0000
+Digital_Video_Download,3.0,0.1018
+Digital_Video_Download,3.1,0.1183
+Digital_Video_Download,3.2,0.1343
+Digital_Video_Download,3.3,0.1549
+Digital_Video_Download,3.4,0.1769
+Digital_Video_Download,3.5,0.2013
+Digital_Video_Download,3.6,0.2314
+Digital_Video_Download,3.7,0.2622
+Digital_Video_Download,3.8,0.2929
+Digital_Video_Download,3.9,0.3311
+Digital_Video_Download,4.0,0.3702
+Digital_Video_Download,4.1,0.4235
+Digital_Video_Download,4.2,0.4774
+Digital_Video_Download,4.3,0.5391
+Digital_Video_Download,4.4,0.6086
+Digital_Video_Download,4.5,0.6844
+Digital_Video_Download,4.6,0.7711
+Digital_Video_Download,4.7,0.8637
+Digital_Video_Download,4.8,0.9403
+Digital_Video_Download,4.9,0.9857
+Digital_Video_Download,5.0,0.9987
+Digital_Video_Games,3.0,0.1441
+Digital_Video_Games,3.1,0.1702
+Digital_Video_Games,3.2,0.1988
+Digital_Video_Games,3.3,0.2359
+Digital_Video_Games,3.4,0.2721
+Digital_Video_Games,3.5,0.3134
+Digital_Video_Games,3.6,0.3774
+Digital_Video_Games,3.7,0.4414
+Digital_Video_Games,3.8,0.5055
+Digital_Video_Games,3.9,0.5552
+Digital_Video_Games,4.0,0.6217
+Digital_Video_Games,4.1,0.6908
+Digital_Video_Games,4.2,0.7607
+Digital_Video_Games,4.3,0.8147
+Digital_Video_Games,4.4,0.8602
+Digital_Video_Games,4.5,0.8837
+Digital_Video_Games,4.6,0.9301
+Digital_Video_Games,4.7,0.9629
+Digital_Video_Games,4.8,0.9815
+Digital_Video_Games,4.9,0.9975
+Digital_Video_Games,5.0,1.0000
+Electronics,3.0,0.0743
+Electronics,3.1,0.0956
+Electronics,3.2,0.1169
+Electronics,3.3,0.1433
+Electronics,3.4,0.1711
+Electronics,3.5,0.2047
+Electronics,3.6,0.2468
+Electronics,3.7,0.2943
+Electronics,3.8,0.3454
+Electronics,3.9,0.4015
+Electronics,4.0,0.4581
+Electronics,4.1,0.5270
+Electronics,4.2,0.5970
+Electronics,4.3,0.6736
+Electronics,4.4,0.7425
+Electronics,4.5,0.8121
+Electronics,4.6,0.8792
+Electronics,4.7,0.9342
+Electronics,4.8,0.9726
+Electronics,4.9,0.9930
+Electronics,5.0,0.9993
+Furniture,3.0,0.0402
+Furniture,3.1,0.0531
+Furniture,3.2,0.0691
+Furniture,3.3,0.0840
+Furniture,3.4,0.1042
+Furniture,3.5,0.1278
+Furniture,3.6,0.1581
+Furniture,3.7,0.1959
+Furniture,3.8,0.2393
+Furniture,3.9,0.2895
+Furniture,4.0,0.3434
+Furniture,4.1,0.4237
+Furniture,4.2,0.5095
+Furniture,4.3,0.5944
+Furniture,4.4,0.6901
+Furniture,4.5,0.7733
+Furniture,4.6,0.8658
+Furniture,4.7,0.9344
+Furniture,4.8,0.9742
+Furniture,4.9,0.9923
+Furniture,5.0,0.9995
+Gift Card,3.0,0.0000
+Gift Card,3.1,0.0000
+Gift Card,3.2,0.0000
+Gift Card,3.3,0.0000
+Gift Card,3.4,0.0021
+Gift Card,3.5,0.0021
+Gift Card,3.6,0.0021
+Gift Card,3.7,0.0021
+Gift Card,3.8,0.0063
+Gift Card,3.9,0.0084
+Gift Card,4.0,0.0084
+Gift Card,4.1,0.0105
+Gift Card,4.2,0.0210
+Gift Card,4.3,0.0336
+Gift Card,4.4,0.0462
+Gift Card,4.5,0.0777
+Gift Card,4.6,0.1681
+Gift Card,4.7,0.3214
+Gift Card,4.8,0.6408
+Gift Card,4.9,0.9034
+Gift Card,5.0,0.9937
+Grocery,3.0,0.0187
+Grocery,3.1,0.0237
+Grocery,3.2,0.0297
+Grocery,3.3,0.0368
+Grocery,3.4,0.0467
+Grocery,3.5,0.0583
+Grocery,3.6,0.0739
+Grocery,3.7,0.0952
+Grocery,3.8,0.1192
+Grocery,3.9,0.1512
+Grocery,4.0,0.1881
+Grocery,4.1,0.2464
+Grocery,4.2,0.3118
+Grocery,4.3,0.3973
+Grocery,4.4,0.4900
+Grocery,4.5,0.5916
+Grocery,4.6,0.7094
+Grocery,4.7,0.8253
+Grocery,4.8,0.9179
+Grocery,4.9,0.9728
+Grocery,5.0,0.9954
+Health & Personal Care,3.0,0.0424
+Health & Personal Care,3.1,0.0545
+Health & Personal Care,3.2,0.0667
+Health & Personal Care,3.3,0.0824
+Health & Personal Care,3.4,0.1014
+Health & Personal Care,3.5,0.1231
+Health & Personal Care,3.6,0.1511
+Health & Personal Care,3.7,0.1845
+Health & Personal Care,3.8,0.2227
+Health & Personal Care,3.9,0.2648
+Health & Personal Care,4.0,0.3114
+Health & Personal Care,4.1,0.3781
+Health & Personal Care,4.2,0.4483
+Health & Personal Care,4.3,0.5318
+Health & Personal Care,4.4,0.6199
+Health & Personal Care,4.5,0.7126
+Health & Personal Care,4.6,0.8113
+Health & Personal Care,4.7,0.8972
+Health & Personal Care,4.8,0.9559
+Health & Personal Care,4.9,0.9868
+Health & Personal Care,5.0,0.9982
+Major Appliances,3.0,0.2533
+Major Appliances,3.1,0.2741
+Major Appliances,3.2,0.2895
+Major Appliances,3.3,0.3048
+Major Appliances,3.4,0.3257
+Major Appliances,3.5,0.3399
+Major Appliances,3.6,0.3673
+Major Appliances,3.7,0.3980
+Major Appliances,3.8,0.4342
+Major Appliances,3.9,0.4803
+Major Appliances,4.0,0.5230
+Major Appliances,4.1,0.5746
+Major Appliances,4.2,0.6294
+Major Appliances,4.3,0.6787
+Major Appliances,4.4,0.7445
+Major Appliances,4.5,0.8191
+Major Appliances,4.6,0.8695
+Major Appliances,4.7,0.9200
+Major Appliances,4.8,0.9627
+Major Appliances,4.9,0.9912
+Major Appliances,5.0,0.9989
+Mobile_Apps,3.0,0.2045
+Mobile_Apps,3.1,0.2354
+Mobile_Apps,3.2,0.2683
+Mobile_Apps,3.3,0.3073
+Mobile_Apps,3.4,0.3464
+Mobile_Apps,3.5,0.3873
+Mobile_Apps,3.6,0.4363
+Mobile_Apps,3.7,0.4878
+Mobile_Apps,3.8,0.5391
+Mobile_Apps,3.9,0.5990
+Mobile_Apps,4.0,0.6514
+Mobile_Apps,4.1,0.7162
+Mobile_Apps,4.2,0.7759
+Mobile_Apps,4.3,0.8343
+Mobile_Apps,4.4,0.8829
+Mobile_Apps,4.5,0.9256
+Mobile_Apps,4.6,0.9586
+Mobile_Apps,4.7,0.9809
+Mobile_Apps,4.8,0.9929
+Mobile_Apps,4.9,0.9979
+Mobile_Apps,5.0,0.9995
+Mobile_Electronics,3.0,0.1264
+Mobile_Electronics,3.1,0.1494
+Mobile_Electronics,3.2,0.1814
+Mobile_Electronics,3.3,0.2209
+Mobile_Electronics,3.4,0.2618
+Mobile_Electronics,3.5,0.3001
+Mobile_Electronics,3.6,0.3308
+Mobile_Electronics,3.7,0.3704
+Mobile_Electronics,3.8,0.4112
+Mobile_Electronics,3.9,0.4649
+Mobile_Electronics,4.0,0.5326
+Mobile_Electronics,4.1,0.5824
+Mobile_Electronics,4.2,0.6475
+Mobile_Electronics,4.3,0.7088
+Mobile_Electronics,4.4,0.7676
+Mobile_Electronics,4.5,0.8123
+Mobile_Electronics,4.6,0.8876
+Mobile_Electronics,4.7,0.9361
+Mobile_Electronics,4.8,0.9706
+Mobile_Electronics,4.9,0.9936
+Mobile_Electronics,5.0,1.0000
+Music,3.0,0.0077
+Music,3.1,0.0103
+Music,3.2,0.0128
+Music,3.3,0.0158
+Music,3.4,0.0205
+Music,3.5,0.0267
+Music,3.6,0.0362
+Music,3.7,0.0475
+Music,3.8,0.0619
+Music,3.9,0.0820
+Music,4.0,0.1055
+Music,4.1,0.1471
+Music,4.2,0.1944
+Music,4.3,0.2591
+Music,4.4,0.3429
+Music,4.5,0.4442
+Music,4.6,0.5809
+Music,4.7,0.7329
+Music,4.8,0.8698
+Music,4.9,0.9617
+Music,5.0,0.9953
+Musical Instruments,3.0,0.0227
+Musical Instruments,3.1,0.0295
+Musical Instruments,3.2,0.0387
+Musical Instruments,3.3,0.0489
+Musical Instruments,3.4,0.0619
+Musical Instruments,3.5,0.0793
+Musical Instruments,3.6,0.0997
+Musical Instruments,3.7,0.1238
+Musical Instruments,3.8,0.1577
+Musical Instruments,3.9,0.1947
+Musical Instruments,4.0,0.2369
+Musical Instruments,4.1,0.3003
+Musical Instruments,4.2,0.3653
+Musical Instruments,4.3,0.4449
+Musical Instruments,4.4,0.5417
+Musical Instruments,4.5,0.6418
+Musical Instruments,4.6,0.7509
+Musical Instruments,4.7,0.8588
+Musical Instruments,4.8,0.9390
+Musical Instruments,4.9,0.9850
+Musical Instruments,5.0,0.9990
+Office Products,3.0,0.0741
+Office Products,3.1,0.0907
+Office Products,3.2,0.1084
+Office Products,3.3,0.1293
+Office Products,3.4,0.1511
+Office Products,3.5,0.1747
+Office Products,3.6,0.2055
+Office Products,3.7,0.2382
+Office Products,3.8,0.2807
+Office Products,3.9,0.3245
+Office Products,4.0,0.3684
+Office Products,4.1,0.4297
+Office Products,4.2,0.4966
+Office Products,4.3,0.5684
+Office Products,4.4,0.6430
+Office Products,4.5,0.7235
+Office Products,4.6,0.8136
+Office Products,4.7,0.8937
+Office Products,4.8,0.9540
+Office Products,4.9,0.9874
+Office Products,5.0,0.9982
+Outdoors,3.0,0.0229
+Outdoors,3.1,0.0305
+Outdoors,3.2,0.0391
+Outdoors,3.3,0.0499
+Outdoors,3.4,0.0624
+Outdoors,3.5,0.0773
+Outdoors,3.6,0.0988
+Outdoors,3.7,0.1248
+Outdoors,3.8,0.1571
+Outdoors,3.9,0.1969
+Outdoors,4.0,0.2384
+Outdoors,4.1,0.3097
+Outdoors,4.2,0.3801
+Outdoors,4.3,0.4630
+Outdoors,4.4,0.5610
+Outdoors,4.5,0.6638
+Outdoors,4.6,0.7767
+Outdoors,4.7,0.8768
+Outdoors,4.8,0.9502
+Outdoors,4.9,0.9877
+Outdoors,5.0,0.9984
+PC,3.0,0.0544
+PC,3.1,0.0711
+PC,3.2,0.0891
+PC,3.3,0.1118
+PC,3.4,0.1377
+PC,3.5,0.1664
+PC,3.6,0.2053
+PC,3.7,0.2504
+PC,3.8,0.3017
+PC,3.9,0.3580
+PC,4.0,0.4165
+PC,4.1,0.4948
+PC,4.2,0.5689
+PC,4.3,0.6509
+PC,4.4,0.7325
+PC,4.5,0.8107
+PC,4.6,0.8862
+PC,4.7,0.9427
+PC,4.8,0.9778
+PC,4.9,0.9950
+PC,5.0,0.9994
+Personal_Care_Appliances,3.0,0.0850
+Personal_Care_Appliances,3.1,0.0997
+Personal_Care_Appliances,3.2,0.1144
+Personal_Care_Appliances,3.3,0.1291
+Personal_Care_Appliances,3.4,0.1487
+Personal_Care_Appliances,3.5,0.1944
+Personal_Care_Appliances,3.6,0.2353
+Personal_Care_Appliances,3.7,0.2794
+Personal_Care_Appliances,3.8,0.3154
+Personal_Care_Appliances,3.9,0.3660
+Personal_Care_Appliances,4.0,0.4232
+Personal_Care_Appliances,4.1,0.4771
+Personal_Care_Appliances,4.2,0.5621
+Personal_Care_Appliances,4.3,0.6275
+Personal_Care_Appliances,4.4,0.6993
+Personal_Care_Appliances,4.5,0.7614
+Personal_Care_Appliances,4.6,0.8578
+Personal_Care_Appliances,4.7,0.9395
+Personal_Care_Appliances,4.8,0.9690
+Personal_Care_Appliances,4.9,0.9951
+Personal_Care_Appliances,5.0,1.0000
+Pet Products,3.0,0.0447
+Pet Products,3.1,0.0578
+Pet Products,3.2,0.0690
+Pet Products,3.3,0.0857
+Pet Products,3.4,0.1037
+Pet Products,3.5,0.1265
+Pet Products,3.6,0.1552
+Pet Products,3.7,0.1914
+Pet Products,3.8,0.2308
+Pet Products,3.9,0.2775
+Pet Products,4.0,0.3258
+Pet Products,4.1,0.3936
+Pet Products,4.2,0.4653
+Pet Products,4.3,0.5500
+Pet Products,4.4,0.6388
+Pet Products,4.5,0.7244
+Pet Products,4.6,0.8215
+Pet Products,4.7,0.9045
+Pet Products,4.8,0.9598
+Pet Products,4.9,0.9893
+Pet Products,5.0,0.9987
+Shoes,3.0,0.0073
+Shoes,3.1,0.0102
+Shoes,3.2,0.0138
+Shoes,3.3,0.0199
+Shoes,3.4,0.0274
+Shoes,3.5,0.0386
+Shoes,3.6,0.0567
+Shoes,3.7,0.0814
+Shoes,3.8,0.1133
+Shoes,3.9,0.1587
+Shoes,4.0,0.2113
+Shoes,4.1,0.2980
+Shoes,4.2,0.3931
+Shoes,4.3,0.5085
+Shoes,4.4,0.6345
+Shoes,4.5,0.7548
+Shoes,4.6,0.8680
+Shoes,4.7,0.9428
+Shoes,4.8,0.9803
+Shoes,4.9,0.9963
+Shoes,5.0,0.9997
+Software,3.0,0.2467
+Software,3.1,0.2879
+Software,3.2,0.3223
+Software,3.3,0.3661
+Software,3.4,0.4066
+Software,3.5,0.4514
+Software,3.6,0.5066
+Software,3.7,0.5647
+Software,3.8,0.6174
+Software,3.9,0.6712
+Software,4.0,0.7246
+Software,4.1,0.7795
+Software,4.2,0.8315
+Software,4.3,0.8745
+Software,4.4,0.9122
+Software,4.5,0.9448
+Software,4.6,0.9681
+Software,4.7,0.9842
+Software,4.8,0.9939
+Software,4.9,0.9975
+Software,5.0,0.9996
+Sports,3.0,0.0253
+Sports,3.1,0.0344
+Sports,3.2,0.0440
+Sports,3.3,0.0548
+Sports,3.4,0.0682
+Sports,3.5,0.0850
+Sports,3.6,0.1061
+Sports,3.7,0.1329
+Sports,3.8,0.1650
+Sports,3.9,0.2035
+Sports,4.0,0.2453
+Sports,4.1,0.3118
+Sports,4.2,0.3797
+Sports,4.3,0.4595
+Sports,4.4,0.5488
+Sports,4.5,0.6475
+Sports,4.6,0.7581
+Sports,4.7,0.8621
+Sports,4.8,0.9367
+Sports,4.9,0.9829
+Sports,5.0,0.9977
+Tools,3.0,0.0206
+Tools,3.1,0.0278
+Tools,3.2,0.0350
+Tools,3.3,0.0443
+Tools,3.4,0.0562
+Tools,3.5,0.0702
+Tools,3.6,0.0900
+Tools,3.7,0.1138
+Tools,3.8,0.1425
+Tools,3.9,0.1779
+Tools,4.0,0.2207
+Tools,4.1,0.2800
+Tools,4.2,0.3476
+Tools,4.3,0.4279
+Tools,4.4,0.5193
+Tools,4.5,0.6240
+Tools,4.6,0.7430
+Tools,4.7,0.8561
+Tools,4.8,0.9348
+Tools,4.9,0.9827
+Tools,5.0,0.9987
+Toys,3.0,0.0523
+Toys,3.1,0.0652
+Toys,3.2,0.0778
+Toys,3.3,0.0916
+Toys,3.4,0.1074
+Toys,3.5,0.1250
+Toys,3.6,0.1480
+Toys,3.7,0.1741
+Toys,3.8,0.2046
+Toys,3.9,0.2395
+Toys,4.0,0.2778
+Toys,4.1,0.3301
+Toys,4.2,0.3866
+Toys,4.3,0.4535
+Toys,4.4,0.5266
+Toys,4.5,0.6110
+Toys,4.6,0.7149
+Toys,4.7,0.8217
+Toys,4.8,0.9173
+Toys,4.9,0.9770
+Toys,5.0,0.9976
+Video,3.0,0.0349
+Video,3.1,0.0437
+Video,3.2,0.0540
+Video,3.3,0.0661
+Video,3.4,0.0808
+Video,3.5,0.1014
+Video,3.6,0.1216
+Video,3.7,0.1456
+Video,3.8,0.1751
+Video,3.9,0.2151
+Video,4.0,0.2507
+Video,4.1,0.3102
+Video,4.2,0.3674
+Video,4.3,0.4317
+Video,4.4,0.5088
+Video,4.5,0.6002
+Video,4.6,0.7080
+Video,4.7,0.8030
+Video,4.8,0.8988
+Video,4.9,0.9683
+Video,5.0,0.9944
+Video DVD,3.0,0.0239
+Video DVD,3.1,0.0313
+Video DVD,3.2,0.0388
+Video DVD,3.3,0.0492
+Video DVD,3.4,0.0620
+Video DVD,3.5,0.0780
+Video DVD,3.6,0.0979
+Video DVD,3.7,0.1218
+Video DVD,3.8,0.1489
+Video DVD,3.9,0.1847
+Video DVD,4.0,0.2227
+Video DVD,4.1,0.2786
+Video DVD,4.2,0.3389
+Video DVD,4.3,0.4144
+Video DVD,4.4,0.4994
+Video DVD,4.5,0.5960
+Video DVD,4.6,0.7068
+Video DVD,4.7,0.8235
+Video DVD,4.8,0.9211
+Video DVD,4.9,0.9794
+Video DVD,5.0,0.9972
+Video Games,3.0,0.0609
+Video Games,3.1,0.0776
+Video Games,3.2,0.0959
+Video Games,3.3,0.1176
+Video Games,3.4,0.1431
+Video Games,3.5,0.1739
+Video Games,3.6,0.2116
+Video Games,3.7,0.2561
+Video Games,3.8,0.3019
+Video Games,3.9,0.3586
+Video Games,4.0,0.4145
+Video Games,4.1,0.4957
+Video Games,4.2,0.5722
+Video Games,4.3,0.6560
+Video Games,4.4,0.7403
+Video Games,4.5,0.8213
+Video Games,4.6,0.8935
+Video Games,4.7,0.9483
+Video Games,4.8,0.9822
+Video Games,4.9,0.9960
+Video Games,5.0,0.9996
+Watches,3.0,0.0164
+Watches,3.1,0.0245
+Watches,3.2,0.0331
+Watches,3.3,0.0444
+Watches,3.4,0.0598
+Watches,3.5,0.0774
+Watches,3.6,0.1031
+Watches,3.7,0.1318
+Watches,3.8,0.1710
+Watches,3.9,0.2190
+Watches,4.0,0.2656
+Watches,4.1,0.3463
+Watches,4.2,0.4335
+Watches,4.3,0.5364
+Watches,4.4,0.6463
+Watches,4.5,0.7500
+Watches,4.6,0.8502
+Watches,4.7,0.9288
+Watches,4.8,0.9731
+Watches,4.9,0.9938
+Watches,5.0,0.9996
+Wireless,3.0,0.0922
+Wireless,3.1,0.1169
+Wireless,3.2,0.1429
+Wireless,3.3,0.1726
+Wireless,3.4,0.2078
+Wireless,3.5,0.2468
+Wireless,3.6,0.2951
+Wireless,3.7,0.3498
+Wireless,3.8,0.4064
+Wireless,3.9,0.4695
+Wireless,4.0,0.5296
+Wireless,4.1,0.6075
+Wireless,4.2,0.6797
+Wireless,4.3,0.7515
+Wireless,4.4,0.8193
+Wireless,4.5,0.8785
+Wireless,4.6,0.9309
+Wireless,4.7,0.9666
+Wireless,4.8,0.9867
+Wireless,4.9,0.9964
+Wireless,5.0,0.9993

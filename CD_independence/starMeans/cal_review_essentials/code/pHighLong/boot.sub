@@ -1,0 +1,24 @@
+# One job per TSV in fileList: bootCounts.sh -> <file>.boot
+# Needs "medians" (written by medians.sh after the hist jobs).
+
+log    =    log/boot_$(Cluster)_$(Process).log
+error  =  error/boot_$(Cluster)_$(Process).err
+output = output/boot_$(Cluster)_$(Process).out
+
+universe = vanilla
+requirements = (HasCHTCStaging == true)
+
+executable = ./bootCounts.sh
+arguments  = $(file)
+
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = $(file), medians
+
+# Holds one set of counters per product_parent in memory, so more than hist.
+# After the first run, set these from the bottom of the boot_*.log files.
+request_cpus   = 1
+request_memory = 4GB
+request_disk   = 6GB
+
+queue file from fileList
