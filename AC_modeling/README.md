@@ -184,8 +184,12 @@ by at most 0.02 in any category (largest: Video Games 1-star, equal weights).
 
 ![Permutation importance](fig5_hgb_importance.png)
 
-## 5. Weaknesses
+## 5.Conclusion and Weaknesses
+**Concusion**
+Star rating has the greatest impact. When other conditions are held constant, the helpfulness ratio for 1-star reviews is 0.15–0.36 lower than that for 5-star reviews, and for 2-star   reviews it is 0.10–0.29 lower. Readers tend to favor positive reviews. Longer comments are more helpful. For every tenfold increase in length, the helpfulness ratio rises by 0.07–0.24. The effect is strongest in Video Games and Camera categories, and weakest in Mobile Apps. Credibility has an influence, but it is relatively small. Verified reviews show a 0.02–0.07 increase, while Vine reviews show a 0.04–0.15 decrease. Time itself plays a minor role. The decline in the helpfulness ratio after 2012 mainly stems from changes in the composition of reviews (an increase in short and low-star reviews). After mid-2014, length and verification status became more important. Model performance: Gradient boosting performed best in 9 out of 10 categories (R² = 0.26–0.43), indicating that the effects of length and star rating are not simply linear. Mobile Apps were difficult to predict across all models (R² ≤ 0.14) because reviews there are generally very short, making length unable to distinguish quality effectively.
 
+
+**Weakness**
 - **Selection.** Only reviews with ≥ 5 votes are modeled, and the share of reviews receiving any vote fell
   from 93% (2005) to 27% (2015; YJ). Results describe voted reviews, not all reviews.
 - **Uncertainty is understated in places.** GLM SEs are not product-clustered, and with ~0.5 M reviews
@@ -238,5 +242,3 @@ node instead.
 | `by_star.csv`, `by_year.csv` | descriptive summaries |
 | `job_stats.csv` | rows read/kept, run time and memory per job |
 | `fig1`–`fig8` (`.png`) | figures shown above |
-## 8. Conclusion
-Star rating has the greatest impact. When other conditions are held constant, the helpfulness ratio for 1-star reviews is 0.15–0.36 lower than that for 5-star reviews, and for 2-star reviews it is 0.10–0.29 lower. Readers tend to favor positive reviews. Longer comments are more helpful. For every tenfold increase in length, the helpfulness ratio rises by 0.07–0.24. The effect is strongest in Video Games and Camera categories, and weakest in Mobile Apps. Credibility has an influence, but it is relatively small. Verified reviews show a 0.02–0.07 increase, while Vine reviews show a 0.04–0.15 decrease. Time itself plays a minor role. The decline in the helpfulness ratio after 2012 mainly stems from changes in the composition of reviews (an increase in short and low-star reviews). After mid-2014, length and verification status became more important. Model performance: Gradient boosting performed best in 9 out of 10 categories (R² = 0.26–0.43), indicating that the effects of length and star rating are not simply linear. Mobile Apps were difficult to predict across all models (R² ≤ 0.14) because reviews there are generally very short, making length unable to distinguish quality effectively.
