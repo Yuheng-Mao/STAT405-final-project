@@ -94,6 +94,9 @@ training).
 | log10(length), per 10× | +0.07 (Mobile Apps) to +0.24 (Video Games) | all p < 0.05 |
 | Verified purchase | +0.02 to +0.07 (largest: Mobile Apps) | Digital Video Download not significant |
 | Vine review | −0.04 to −0.15 (largest: Shoes) | none in Mobile Apps or Digital Video Download; Video Games not significant |
+
+
+
 **How Figure 1 is computed.** This figure is *descriptive*: it is not adjusted for length, time or any
 other variable. Within each category it uses the same sample as the models (reviews with ≥ 5 total
 votes). Each review *i* gets two numbers:
