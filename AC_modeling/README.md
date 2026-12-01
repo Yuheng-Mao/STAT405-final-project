@@ -94,6 +94,30 @@ training).
 | log10(length), per 10× | +0.07 (Mobile Apps) to +0.24 (Video Games) | all p < 0.05 |
 | Verified purchase | +0.02 to +0.07 (largest: Mobile Apps) | Digital Video Download not significant |
 | Vine review | −0.04 to −0.15 (largest: Shoes) | none in Mobile Apps or Digital Video Download; Video Games not significant |
+**How Figure 1 is computed.** This figure is *descriptive*: it is not adjusted for length, time or any
+other variable. Within each category it uses the same sample as the models (reviews with ≥ 5 total
+votes). Each review *i* gets two numbers:
+
+- its helpfulness ratio `y_i = helpful_votes / total_votes`;
+- its credibility weight `w_i = (1.5 if verified else 0.5) × (0.5 if Vine else 1)`.
+
+Each bar is the weighted mean for one star rating: `Σ w_i·y_i / Σ w_i` over the reviews with that star
+rating. In `clean_fit.py` this is
+`(df.y * df.w).groupby(df.star).sum() / g.w.sum()`.
+
+*Example.* Three 1-star reviews:
+- 8/10 helpful, verified (w = 1.5);
+- 2/10, unverified (w = 0.5);
+- 5/10, verified Vine (w = 0.75).
+
+They give (1.5·0.8 + 0.5·0.2 + 0.75·0.5) / (1.5 + 0.5 + 0.75) ≈ 0.61. The unweighted mean would be 0.50.
+
+Two points to keep in mind:
+- Each review counts by its weight, not by its number of votes, so this is not
+  Σ helpful votes / Σ total votes.
+- For PC, the bars are 0.55 for 1 star (145,850 reviews) and 0.84 for 5 stars (197,703 reviews).
+  The effect of stars *after* controlling for length, credibility and time is the regression
+  coefficient in the WLS coefficient plot below (PC: 1 star is 0.25 below 5 stars).
 
 ### 4.2 Time
 
@@ -211,3 +235,5 @@ node instead.
 | `by_star.csv`, `by_year.csv` | descriptive summaries |
 | `job_stats.csv` | rows read/kept, run time and memory per job |
 | `fig1`–`fig8` (`.png`) | figures shown above |
+## 8. Conclusion
+Star rating has the greatest impact. When other conditions are held constant, the helpfulness ratio for 1-star reviews is 0.15–0.36 lower than that for 5-star reviews, and for 2-star reviews it is 0.10–0.29 lower. Readers tend to favor positive reviews. Longer comments are more helpful. For every tenfold increase in length, the helpfulness ratio rises by 0.07–0.24. The effect is strongest in Video Games and Camera categories, and weakest in Mobile Apps. Credibility has an influence, but it is relatively small. Verified reviews show a 0.02–0.07 increase, while Vine reviews show a 0.04–0.15 decrease. Time itself plays a minor role. The decline in the helpfulness ratio after 2012 mainly stems from changes in the composition of reviews (an increase in short and low-star reviews). After mid-2014, length and verification status became more important. Model performance: Gradient boosting performed best in 9 out of 10 categories (R² = 0.26–0.43), indicating that the effects of length and star rating are not simply linear. Mobile Apps were difficult to predict across all models (R² ≤ 0.14) because reviews there are generally very short, making length unable to distinguish quality effectively.
