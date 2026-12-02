@@ -256,6 +256,78 @@ by at most 0.02 in any category (largest: Video Games 1-star, equal weights).
 
 ![Permutation importance](fig5_hgb_importance.png)
 
+
+
+### 4.5 Is review length related to star rating?
+
+Computed per review (unweighted) on **all 35.5 M reviews**, plus the ≥ 5-vote sample for comparison
+(10 parallel CHTC jobs, 5–39 s each, ≤ 1.4 GB memory).
+
+![Length by star](fig9_length_by_star_all.png)
+
+![R2 of length on star](fig10_length_star_r2.png)
+
+| Category | Pearson r (star, log10 length) | Spearman ρ | R² straight line | R² quadratic | R² star as 5 categories | Within-product r |
+|---|---|---|---|---|---|---|
+| PC | −0.17 | −0.19 | 0.028 | 0.037 | 0.037 | −0.16 |
+| Mobile Apps | −0.09 | −0.11 | 0.007 | 0.009 | 0.009 | −0.08 |
+| Toys | −0.17 | −0.20 | 0.030 | 0.039 | 0.040 | −0.15 |
+| Shoes | −0.13 | −0.14 | 0.017 | 0.020 | 0.020 | −0.12 |
+| Digital Video Download | −0.10 | −0.11 | 0.009 | 0.011 | 0.012 | −0.09 |
+| Electronics | −0.13 | −0.16 | 0.017 | 0.028 | 0.028 | −0.12 |
+| Pet Products | −0.10 | −0.11 | 0.010 | 0.014 | 0.014 | −0.08 |
+| Camera | −0.14 | −0.17 | 0.021 | 0.030 | 0.030 | −0.14 |
+| Video Games | −0.19 | −0.23 | 0.035 | 0.058 | 0.059 | −0.17 |
+| Watches | −0.13 | −0.15 | 0.017 | 0.024 | 0.024 | −0.15 |
+
+- **There is a relationship, but it is weak and not linear.** Higher-star reviews are shorter on average
+  (r = −0.09 to −0.19; all significant with millions of reviews), yet star explains only 1–6% of the
+  variation in length.
+- **The shape is an inverted U.** Two-star reviews are longest, five-star reviews shortest, and one-star
+  reviews in between. A quadratic curve explains 14–65% more than a straight line and almost reaches the
+  maximum any function of star can explain (star as 5 categories). The fitted peak is at 1.8–2.5 stars.
+- **It holds within the same product** (within-product r = −0.08 to −0.17), so it is not driven by
+  differences between products.
+- **The ≥ 5-vote sample reverses the sign.** There r is positive (+0.06 to +0.24) in 9 categories and
+  −0.02 in Mobile Apps: reviews that collect many votes tend to be long and detailed regardless of stars.
+  Conclusions about length and stars should therefore use all reviews. This is also why star is treated
+  as a categorical variable in every model.
+
+### 4.6 Adding category to a pooled model
+
+All 10 categories pooled into one model (2.94 M reviews, same variables and weights; 1 CHTC job,
+256 s, 6.1 GB memory, 4.5 GB disk). Models are compared on held-out products (20%).
+
+| Model | Parameters | Held-out weighted R² |
+|---|---|---|
+| WLS, no category (M0) | 13 | 0.249 |
+| WLS + category (M1) | 22 | 0.316 |
+| WLS + category + category × length + category × low star (M2) | 41 | 0.324 |
+| Gradient boosting, no category | – | 0.280 |
+| Gradient boosting + category | – | **0.379** |
+
+![Category R2](fig12_category_r2.png)
+
+![Category effects](fig11_category_effects.png)
+
+- **Category matters a lot.** Adding it raises held-out R² by 0.07 in WLS and by 0.10 in gradient
+  boosting. Its terms are highly significant (Wald χ² = 19,750, df = 9, p < 0.001 in M1).
+- **Category baselines** (M1, vs. PC, holding stars, length, credibility and time fixed):
+  - higher in Pet Products (+0.11), Mobile Apps (+0.11), Shoes (+0.09), Toys (+0.07), Watches (+0.06),
+    Electronics (+0.02) and Camera (+0.01);
+  - lower in Video Games (−0.12) and Digital Video Download (−0.14).
+- **Effects also differ by category.** Category × length is significant (χ² = 2,325, df = 9,
+  p < 0.001), matching the per-category models. The category × low-star test (df = 10) is only
+  indicative, because one of those terms overlaps with the star dummies.
+- **Ignoring category biases other coefficients.**
+  - Verified purchase drops from 0.059 (M0) to 0.032 (M1), so about half of the pooled "verified" effect
+    reflects which categories have more verified reviews.
+  - Length rises from 0.141 to 0.165, and Vine from −0.051 to −0.074.
+- **This supports fitting each category separately** (Sections 4.1–4.4), which lets every effect
+  differ by category.
+
+
+
 ## 5.Conclusion and Weaknesses
 **Concusion**
 - Star rating has the greatest impact. When other conditions are held constant, the helpfulness ratio for 1-star reviews is 0.15–0.36 lower than that for 5-star reviews, and for 2-star   reviews it is 0.10–0.29 lower. Readers tend to favor positive reviews. Longer comments are more helpful. For every tenfold increase in length, the helpfulness ratio rises by 0.07–0.24. The effect is strongest in Video Games and Camera categories, and weakest in Mobile Apps. Credibility has an influence, but it is relatively small. Verified reviews show a 0.02–0.07 increase, while Vine reviews show a 0.04–0.15 decrease. Time itself plays a minor role. The decline in the helpfulness ratio after 2012 mainly stems from changes in the composition of reviews (an increase in short and low-star reviews). After mid-2014, length and verification status became more important. Model performance: Gradient boosting performed best in 9 out of 10 categories (R² = 0.26–0.43), indicating that the effects of length and star rating are not simply linear. Mobile Apps were difficult to predict across all models (R² ≤ 0.14) because reviews there are generally very short, making length unable to distinguish quality effectively.
