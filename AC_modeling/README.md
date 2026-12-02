@@ -63,6 +63,45 @@ credibility (Verified Purchase, Vine) and time relate to the **helpfulness ratio
    - without the right-censored 2015 tail;
    - with `post2014` interactions (`log10 length`, 1–2 stars, verified);
    - with year fixed effects (reference 2012, years ≤ 2004 pooled) in place of trend and break.
+  
+   - #### Variables in the main model
+
+Each row is one review with at least 5 total votes; the model is fit separately in each category.
+
+**Outcome.** `Y = helpful_votes / total_votes`, the share of voters who found the review helpful (0 to 1).
+
+| Variable | How it is computed | What its coefficient means |
+|---|---|---|
+| `star` | star rating 1–5, entered as a **categorical** variable with 5 stars as reference | four coefficients: how much higher/lower Y is for 1, 2, 3, 4 stars than for 5 stars |
+| `log10(length)` | log base 10 of review length in characters | change in Y when a review is 10× longer |
+| `log(total_votes)` | natural log of total votes | whether more-voted (more visible) reviews differ in Y; mainly a control |
+| `verified` | 1 if Verified Purchase, else 0 | difference in Y for verified vs. unverified reviews |
+| `vine` | 1 if Vine review, else 0 | difference in Y for Vine vs. other reviews |
+| `trend` | years since 2010-01-01, from the review date (e.g. July 2012 ≈ 2.5, 2008 ≈ −2) | long-run change in Y per year |
+| `post2014` | 1 if the review date is on or after 2014-07-01, else 0 | **level shift**: jump in Y at July 2014 |
+| `post2014_slope` | years since 2014-07-01 for reviews on or after that date, else 0 | **slope change**: how much faster or slower Y changes per year after July 2014 |
+| `log(product count)` | natural log of the number of reviews the product has in the category (all reviews, not only voted ones) | whether reviews of popular vs. niche products differ in Y |
+
+**Reading the three time terms together.** `trend`, `post2014` and `post2014_slope` form one straight
+line with a bend at July 2014:
+
+- before July 2014, Y changes by the `trend` coefficient per year;
+- at July 2014, Y jumps by the `post2014` coefficient;
+- after July 2014, Y changes by `trend + post2014_slope` per year.
+
+This follows the time-trend analysis (YJ), which found the mid-2014 break must be modeled.
+
+*Example (PC).* `trend` = −0.002, `post2014` = +0.009 (not significant), `post2014_slope` ≈ 0
+(not significant). Once stars, length and credibility are held fixed, time barely changes
+helpfulness in PC.
+
+**Reading any coefficient.** Each coefficient is the effect of that variable *holding the others fixed*.
+For example, in PC the `log10(length)` coefficient is 0.185. Two reviews with the same star rating,
+verification status, Vine status, date and product popularity, one 10× longer than the other, differ
+in Y by 0.185 on average.
+
+
+
 2. **Weighted binomial GLM (logit)** for helpful out of total votes, with weights `total_votes × w`.
    Its quasi-binomial SEs are *not* product-clustered.
 3. **Histogram gradient boosting** on the same predictors and weights, with permutation importance.
