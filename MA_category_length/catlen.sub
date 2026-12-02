@@ -1,0 +1,23 @@
+# one job per category: variance sums of log10(review_length), read from /staging
+universe        = container
+container_image = docker://quay.io/jupyter/scipy-notebook:python-3.11
+requirements    = (Target.HasCHTCStaging == true)
+
+data_dir        = /staging/groups/stat605_group05/cleaned_dataset
+executable      = run_catlen.sh
+arguments       = $(category)
+transfer_input_files    = cat_length.py, file://$(data_dir)/amazon_reviews_us_$(category)_v1_00.tsv
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_output_files   = $(category)_catlen.json
+transfer_output_remaps  = "$(category)_catlen.json = results/$(category)_catlen.json"
+
+log    = logs/catlen_$(category).log
+output = logs/catlen_$(category).out
+error  = logs/catlen_$(category).err
+
+request_cpus   = 1
+request_memory = 6GB
+request_disk   = 5GB
+max_retries    = 1
+queue category from categories.txt
