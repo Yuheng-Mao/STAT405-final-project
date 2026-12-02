@@ -1,0 +1,15 @@
+# combine the 10 categories: eta-squared table, figures, summary
+universe        = container
+container_image = docker://quay.io/jupyter/scipy-notebook:python-3.11
+executable      = run_agg_cat.sh
+transfer_input_files    = aggregate_cat.py, results/
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_output_files   = catlen_results.tar.gz
+log    = logs/agg_cat.log
+output = logs/agg_cat.out
+error  = logs/agg_cat.err
+request_cpus   = 1
+request_memory = 2GB
+request_disk   = 1GB
+queue

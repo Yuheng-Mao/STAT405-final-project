@@ -1,0 +1,5 @@
+# category vs review length:  condor_submit_dag catlen.dag
+JOB catlen catlen.sub
+JOB agg    agg_cat.sub
+SCRIPT PRE catlen prep_catlen.sh
+PARENT catlen CHILD agg
