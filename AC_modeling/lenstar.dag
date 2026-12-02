@@ -1,0 +1,3 @@
+JOB ls lenstar.sub
+JOB agg lenstar_agg.sub
+PARENT ls CHILD agg

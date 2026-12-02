@@ -1,0 +1,5 @@
+model,term,statistic,pvalue,df_constraint
+M1_category,"C(category, Treatment('PC'))",19750.096705210286,0.0,9
+M2_category_interactions,"C(category, Treatment('PC'))",3601.673312864484,0.0,9
+M2_category_interactions,"C(category, Treatment('PC')):log10_len",2324.996698971544,0.0,9
+M2_category_interactions,"C(category, Treatment('PC')):low_star",33044.817742888255,0.0,10

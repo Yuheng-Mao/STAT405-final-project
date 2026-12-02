@@ -1,0 +1,23 @@
+# 10 parallel jobs: length vs star rating, one per category (all reviews, not only voted)
+universe        = container
+container_image = docker://quay.io/jupyter/scipy-notebook:python-3.11
+requirements    = (Target.HasCHTCStaging == true)
+
+data_dir        = /staging/groups/stat605_group05/cleaned_dataset
+executable      = lenstar_run.sh
+arguments       = $(category)
+transfer_input_files    = length_star.py, file://$(data_dir)/amazon_reviews_us_$(category)_v1_00.tsv
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_output_files   = $(category)_lenstar.tar.gz
+
+log    = logs/lenstar_$(category).log
+output = logs/lenstar_$(category).out
+error  = logs/lenstar_$(category).err
+
+request_cpus   = 1
+request_memory = 6GB
+request_disk   = 4GB
+max_retries    = 1
+
+queue category from categories.txt
