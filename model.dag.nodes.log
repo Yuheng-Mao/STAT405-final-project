@@ -1,0 +1,2240 @@
+000 (26553.000.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.001.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.010.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.011.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.012.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.013.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.014.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.015.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.016.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.017.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.018.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.019.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.002.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.020.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.021.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.022.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.023.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.024.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.025.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.026.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.027.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.028.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.029.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.003.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.030.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.031.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.032.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.033.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.034.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.035.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.004.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.005.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.006.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.007.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.008.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+000 (26553.009.000) 2026-12-01 19:51:30 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "fit"; JobBatchName = "model.dag+26552" ]
+...
+001 (26553.013.000) 2026-12-01 19:51:54 Job executing on host: <128.105.69.237:9618?addrs=128.105.69.237-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-230c]-9618&alias=e2620.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_36@e2620.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_497398/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.010.000) 2026-12-01 19:51:54 Job executing on host: <128.105.69.235:9618?addrs=128.105.69.235-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-1eec]-9618&alias=e2618.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_128@e2618.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3680784/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.002.000) 2026-12-01 19:51:54 Job executing on host: <128.105.69.97:9618?addrs=128.105.69.97-9618+[2607-f388-2200-100-1270-fdff-fe56-6e54]-9618&alias=e4008.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_80@e4008.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_2639146/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.018.000) 2026-12-01 19:51:54 Job executing on host: <128.105.69.114:9618?addrs=128.105.69.114-9618+[2607-f388-2200-100-1270-fdff-fe56-470c]-9618&alias=e4063.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_28@e4063.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3526314/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.012.000) 2026-12-01 19:51:55 Job executing on host: <128.105.69.220:9618?addrs=128.105.69.220-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-1a2c]-9618&alias=e2603.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_11@e2603.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1363332/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.019.000) 2026-12-01 19:51:55 Job executing on host: <128.105.69.220:9618?addrs=128.105.69.220-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-1a2c]-9618&alias=e2603.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_104@e2603.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1363333/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.005.000) 2026-12-01 19:51:55 Job executing on host: <128.105.69.160:9618?addrs=128.105.69.160-9618+[2607-f388-2200-100-1270-fdff-fe56-c2cc]-9618&alias=e4093.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_62@e4093.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1971677/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.016.000) 2026-12-01 19:51:55 Job executing on host: <128.105.69.173:9618?addrs=128.105.69.173-9618+[2607-f388-2200-100-1270-fdff-fe56-6fbc]-9618&alias=e2556.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_80@e2556.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3191692/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.004.000) 2026-12-01 19:51:55 Job executing on host: <128.105.69.191:9618?addrs=128.105.69.191-9618+[2607-f388-2200-100-1270-fdff-fe56-3d4c]-9618&alias=e4044.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_126@e4044.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3429815/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.008.000) 2026-12-01 19:51:55 Job executing on host: <128.105.69.184:9618?addrs=128.105.69.184-9618+[2607-f388-2200-100-1270-fdff-fe56-bbfc]-9618&alias=e4036.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_2@e4036.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3210636/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.007.000) 2026-12-01 19:51:56 Job executing on host: <128.105.69.225:9618?addrs=128.105.69.225-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-112c]-9618&alias=e2608.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_80@e2608.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1175622/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26553.018.000) 2026-12-01 19:51:56 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	17277  -  Run Bytes Sent By Job
+	19794269  -  Run Bytes Received By Job
+	17277  -  Total Bytes Sent By Job
+	19794269  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        1         1 
+	   Disk (KB)            :    19412 14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :        0     4096      4096 
+	   TimeExecute (s)      :        1                    
+	   TimeSlotBusy (s)     :        4                    
+...
+001 (26553.024.000) 2026-12-01 19:51:56 Job executing on host: <128.105.69.184:9618?addrs=128.105.69.184-9618+[2607-f388-2200-100-1270-fdff-fe56-bbfc]-9618&alias=e4036.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_179@e4036.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3210689/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26553.013.000) 2026-12-01 19:51:56 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:01, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:01, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	14669  -  Run Bytes Sent By Job
+	17342313  -  Run Bytes Received By Job
+	14669  -  Total Bytes Sent By Job
+	17342313  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.52        1         1 
+	   Disk (KB)            : 16980    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :     0        4096      4096 
+	   TimeExecute (s)      :     2                       
+	   TimeSlotBusy (s)     :     5                       
+...
+001 (26553.027.000) 2026-12-01 19:51:57 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_36@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4153746/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.001.000) 2026-12-01 19:51:57 Job executing on host: <128.105.69.101:9618?addrs=128.105.69.101-9618+[2607-f388-2200-100-1270-fdff-fe56-bae4]-9618&alias=e4012.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_106@e4012.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_2592913/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.014.000) 2026-12-01 19:51:57 Job executing on host: <128.105.69.213:9618?addrs=128.105.69.213-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-894]-9618&alias=e2596.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_21@e2596.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3625515/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.022.000) 2026-12-01 19:51:57 Job executing on host: <128.105.69.114:9618?addrs=128.105.69.114-9618+[2607-f388-2200-100-1270-fdff-fe56-470c]-9618&alias=e4063.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_45@e4063.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3526515/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26553.010.000) 2026-12-01 19:51:58 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	16526  -  Run Bytes Sent By Job
+	17237887  -  Run Bytes Received By Job
+	16526  -  Total Bytes Sent By Job
+	17237887  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.65        1         1 
+	   Disk (KB)            : 16868    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :     0        4096      4096 
+	   TimeExecute (s)      :     3                       
+	   TimeSlotBusy (s)     :     6                       
+...
+001 (26553.020.000) 2026-12-01 19:51:58 Job executing on host: <128.105.69.235:9618?addrs=128.105.69.235-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-1eec]-9618&alias=e2618.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_129@e2618.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3680785/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.011.000) 2026-12-01 19:51:58 Job executing on host: <128.105.69.118:9618?addrs=128.105.69.118-9618+[2607-f388-2200-100-1270-fdff-fe56-ccac]-9618&alias=e4067.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_51@e4067.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3608604/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.000.000) 2026-12-01 19:51:58 Job executing on host: <128.105.69.107:9618?addrs=128.105.69.107-9618+[2607-f388-2200-100-1270-fdff-fe56-bfe4]-9618&alias=e4056.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_112@e4056.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1293864/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.009.000) 2026-12-01 19:51:58 Job executing on host: <128.105.69.166:9618?addrs=128.105.69.166-9618+[2607-f388-2200-100-1270-fdff-fe56-717c]-9618&alias=e2549.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_37@e2549.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_2516647/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26553.008.000) 2026-12-01 19:51:58 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15969  -  Run Bytes Sent By Job
+	13255651  -  Run Bytes Received By Job
+	15969  -  Total Bytes Sent By Job
+	13255651  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.82        1         1 
+	   Disk (KB)            : 13024    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :     0        4096      4096 
+	   TimeExecute (s)      :     3                       
+	   TimeSlotBusy (s)     :     6                       
+...
+001 (26553.025.000) 2026-12-01 19:51:59 Job executing on host: <128.105.69.114:9618?addrs=128.105.69.114-9618+[2607-f388-2200-100-1270-fdff-fe56-470c]-9618&alias=e4063.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_46@e4063.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3526527/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26553.016.000) 2026-12-01 19:51:59 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	17382  -  Run Bytes Sent By Job
+	15241656  -  Run Bytes Received By Job
+	17382  -  Total Bytes Sent By Job
+	15241656  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.64        1         1 
+	   Disk (KB)            : 14930    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :     0        4096      4096 
+	   TimeExecute (s)      :     3                       
+	   TimeSlotBusy (s)     :     7                       
+...
+001 (26553.021.000) 2026-12-01 19:51:59 Job executing on host: <128.105.69.237:9618?addrs=128.105.69.237-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-230c]-9618&alias=e2620.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_66@e2620.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_497399/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.017.000) 2026-12-01 19:51:59 Job executing on host: <128.105.69.219:9618?addrs=128.105.69.219-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-1d9c]-9618&alias=e2602.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_35@e2602.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1047257/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26553.024.000) 2026-12-01 19:51:59 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	18207  -  Run Bytes Sent By Job
+	13336449  -  Run Bytes Received By Job
+	18207  -  Total Bytes Sent By Job
+	13336449  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.88        1         1 
+	   Disk (KB)            : 13108    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :     0        4096      4096 
+	   TimeExecute (s)      :     2                       
+	   TimeSlotBusy (s)     :     5                       
+...
+001 (26553.029.000) 2026-12-01 19:51:59 Job executing on host: <128.105.69.184:9618?addrs=128.105.69.184-9618+[2607-f388-2200-100-1270-fdff-fe56-bbfc]-9618&alias=e4036.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_181@e4036.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3210834/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.003.000) 2026-12-01 19:51:59 Job executing on host: <128.105.69.160:9618?addrs=128.105.69.160-9618+[2607-f388-2200-100-1270-fdff-fe56-c2cc]-9618&alias=e4093.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_32@e4093.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1971674/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.033.000) 2026-12-01 19:52:00 Job executing on host: <128.105.69.237:9618?addrs=128.105.69.237-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-230c]-9618&alias=e2620.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_36@e2620.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_498415/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.034.000) 2026-12-01 19:52:01 Job executing on host: <128.105.69.235:9618?addrs=128.105.69.235-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-1eec]-9618&alias=e2618.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_128@e2618.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3682691/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.026.000) 2026-12-01 19:52:02 Job executing on host: <128.105.69.184:9618?addrs=128.105.69.184-9618+[2607-f388-2200-100-1270-fdff-fe56-bbfc]-9618&alias=e4036.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_180@e4036.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3210821/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.032.000) 2026-12-01 19:52:02 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_67@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4154068/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.006.000) 2026-12-01 19:52:02 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_18@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4153535/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.015.000) 2026-12-01 19:52:02 Job executing on host: <128.105.69.238:9618?addrs=128.105.69.238-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-1ef4]-9618&alias=e2621.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_23@e2621.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_2022790/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.028.000) 2026-12-01 19:52:04 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_46@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4153946/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.031.000) 2026-12-01 19:52:05 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_53@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4154055/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.030.000) 2026-12-01 19:52:05 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_48@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4153965/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26553.023.000) 2026-12-01 19:52:07 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_19@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4153610/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26553.019.000) 2026-12-01 19:52:11 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:15, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:15, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	18033  -  Run Bytes Sent By Job
+	136423519  -  Run Bytes Received By Job
+	18033  -  Total Bytes Sent By Job
+	136423519  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.96        1         1 
+	   Disk (KB)            : 182608    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :     95        4096      4096 
+	   TimeExecute (s)      :     15                       
+	   TimeSlotBusy (s)     :     20                       
+...
+005 (26553.033.000) 2026-12-01 19:52:12 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:11, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:11, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	14138  -  Run Bytes Sent By Job
+	42728840  -  Run Bytes Received By Job
+	14138  -  Total Bytes Sent By Job
+	42728840  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.92        1         1 
+	   Disk (KB)            : 57535    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :    35        4096      4096 
+	   TimeExecute (s)      :    12                       
+	   TimeSlotBusy (s)     :    16                       
+...
+005 (26553.012.000) 2026-12-01 19:52:14 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:18, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:18, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	16209  -  Run Bytes Sent By Job
+	111038969  -  Run Bytes Received By Job
+	16209  -  Total Bytes Sent By Job
+	111038969  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.93        1         1 
+	   Disk (KB)            : 143946    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :     75        4096      4096 
+	   TimeExecute (s)      :     19                       
+	   TimeSlotBusy (s)     :     23                       
+...
+005 (26553.007.000) 2026-12-01 19:52:16 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:18, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:18, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	17021  -  Run Bytes Sent By Job
+	192883837  -  Run Bytes Received By Job
+	17021  -  Total Bytes Sent By Job
+	192883837  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.96        1         1 
+	   Disk (KB)            : 285179    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :    158        4096      4096 
+	   TimeExecute (s)      :     19                       
+	   TimeSlotBusy (s)     :     25                       
+...
+001 (26553.035.000) 2026-12-01 19:52:18 Job executing on host: <128.105.69.184:9618?addrs=128.105.69.184-9618+[2607-f388-2200-100-1270-fdff-fe56-bbfc]-9618&alias=e4036.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_2@e4036.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3211367/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26553.034.000) 2026-12-01 19:52:22 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:19, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:19, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15790  -  Run Bytes Sent By Job
+	137168886  -  Run Bytes Received By Job
+	15790  -  Total Bytes Sent By Job
+	137168886  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.97        1         1 
+	   Disk (KB)            : 175018    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :     92        4096      4096 
+	   TimeExecute (s)      :     20                       
+	   TimeSlotBusy (s)     :     23                       
+...
+005 (26553.022.000) 2026-12-01 19:52:24 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:24, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:24, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	16100  -  Run Bytes Sent By Job
+	313872028  -  Run Bytes Received By Job
+	16100  -  Total Bytes Sent By Job
+	313872028  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.95        1         1 
+	   Disk (KB)            : 407372    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :    212        4096      4096 
+	   TimeExecute (s)      :     26                       
+	   TimeSlotBusy (s)     :     30                       
+...
+005 (26553.027.000) 2026-12-01 19:52:26 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:11, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:11, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	16016  -  Run Bytes Sent By Job
+	42958635  -  Run Bytes Received By Job
+	16016  -  Total Bytes Sent By Job
+	42958635  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.89        1         1 
+	   Disk (KB)            : 57124    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :    36        4096      4096 
+	   TimeExecute (s)      :    12                       
+	   TimeSlotBusy (s)     :    15                       
+...
+005 (26553.025.000) 2026-12-01 19:52:29 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:28, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:28, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	16780  -  Run Bytes Sent By Job
+	379148223  -  Run Bytes Received By Job
+	16780  -  Total Bytes Sent By Job
+	379148223  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      1.00        1         1 
+	   Disk (KB)            : 457912    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :    226        4096      4096 
+	   TimeExecute (s)      :     29                       
+	   TimeSlotBusy (s)     :     35                       
+...
+005 (26553.001.000) 2026-12-01 19:52:34 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:36, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:36, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	16424  -  Run Bytes Sent By Job
+	508454617  -  Run Bytes Received By Job
+	16424  -  Total Bytes Sent By Job
+	508454617  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      1.01        1         1 
+	   Disk (KB)            : 536100    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     37                       
+	   TimeSlotBusy (s)     :     46                       
+...
+005 (26553.014.000) 2026-12-01 19:52:35 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:36, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:36, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15907  -  Run Bytes Sent By Job
+	318992984  -  Run Bytes Received By Job
+	15907  -  Total Bytes Sent By Job
+	318992984  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.98        1         1 
+	   Disk (KB)            : 414208    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :    213        4096      4096 
+	   TimeExecute (s)      :     38                       
+	   TimeSlotBusy (s)     :     44                       
+...
+005 (26553.011.000) 2026-12-01 19:52:37 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:36, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:36, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	16679  -  Run Bytes Sent By Job
+	491126483  -  Run Bytes Received By Job
+	16679  -  Total Bytes Sent By Job
+	491126483  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      1.00        1         1 
+	   Disk (KB)            : 552840    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :    263        4096      4096 
+	   TimeExecute (s)      :     38                       
+	   TimeSlotBusy (s)     :     44                       
+...
+005 (26553.002.000) 2026-12-01 19:52:37 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:36, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:36, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15361  -  Run Bytes Sent By Job
+	230154920  -  Run Bytes Received By Job
+	15361  -  Total Bytes Sent By Job
+	230154920  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.89        1         1 
+	   Disk (KB)            : 251152    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     42                       
+	   TimeSlotBusy (s)     :     48                       
+...
+005 (26553.029.000) 2026-12-01 19:52:41 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:39, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:39, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15539  -  Run Bytes Sent By Job
+	244901296  -  Run Bytes Received By Job
+	15539  -  Total Bytes Sent By Job
+	244901296  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.98        1         1 
+	   Disk (KB)            : 287012    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :    138        4096      4096 
+	   TimeExecute (s)      :     41                       
+	   TimeSlotBusy (s)     :     46                       
+...
+005 (26553.005.000) 2026-12-01 19:52:42 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:44, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:44, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15706  -  Run Bytes Sent By Job
+	299018987  -  Run Bytes Received By Job
+	15706  -  Total Bytes Sent By Job
+	299018987  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.98        1         1 
+	   Disk (KB)            : 325096    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     46                       
+	   TimeSlotBusy (s)     :     52                       
+...
+005 (26553.021.000) 2026-12-01 19:52:48 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:46, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:46, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	17382  -  Run Bytes Sent By Job
+	426226386  -  Run Bytes Received By Job
+	17382  -  Total Bytes Sent By Job
+	426226386  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.99        1         1 
+	   Disk (KB)            : 516438    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     48                       
+	   TimeSlotBusy (s)     :     56                       
+...
+005 (26553.032.000) 2026-12-01 19:52:51 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:46, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:46, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	16646  -  Run Bytes Sent By Job
+	208836006  -  Run Bytes Received By Job
+	16646  -  Total Bytes Sent By Job
+	208836006  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.96        1         1 
+	   Disk (KB)            : 256676    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :    152        4096      4096 
+	   TimeExecute (s)      :     49                       
+	   TimeSlotBusy (s)     :     54                       
+...
+005 (26553.009.000) 2026-12-01 19:52:55 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:54, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:54, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	17187  -  Run Bytes Sent By Job
+	452849806  -  Run Bytes Received By Job
+	17187  -  Total Bytes Sent By Job
+	452849806  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.99        1         1 
+	   Disk (KB)            : 593708    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     57                       
+	   TimeSlotBusy (s)     :     64                       
+...
+005 (26553.000.000) 2026-12-01 19:53:05 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:02, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:02, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15932  -  Run Bytes Sent By Job
+	773279047  -  Run Bytes Received By Job
+	15932  -  Total Bytes Sent By Job
+	773279047  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.99        1         1 
+	   Disk (KB)            : 766336    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     66                       
+	   TimeSlotBusy (s)     :     76                       
+...
+005 (26553.026.000) 2026-12-01 19:53:20 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:59, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:59, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15501  -  Run Bytes Sent By Job
+	522269230  -  Run Bytes Received By Job
+	15501  -  Total Bytes Sent By Job
+	522269230  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.99        1         1 
+	   Disk (KB)            : 532120    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     61                       
+	   TimeSlotBusy (s)     :     69                       
+...
+005 (26553.017.000) 2026-12-01 19:53:44 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:37, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:37, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15309  -  Run Bytes Sent By Job
+	493770021  -  Run Bytes Received By Job
+	15309  -  Total Bytes Sent By Job
+	493770021  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.96        1         1 
+	   Disk (KB)            : 554790    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    104                       
+	   TimeSlotBusy (s)     :    112                       
+...
+005 (26553.030.000) 2026-12-01 19:53:44 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:33, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:33, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15406  -  Run Bytes Sent By Job
+	608332492  -  Run Bytes Received By Job
+	15406  -  Total Bytes Sent By Job
+	608332492  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.97        1         1 
+	   Disk (KB)            : 602588    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     98                       
+	   TimeSlotBusy (s)     :    107                       
+...
+005 (26553.028.000) 2026-12-01 19:53:46 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:34, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:34, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15785  -  Run Bytes Sent By Job
+	655066023  -  Run Bytes Received By Job
+	15785  -  Total Bytes Sent By Job
+	655066023  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.97        1         1 
+	   Disk (KB)            : 658632    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    100                       
+	   TimeSlotBusy (s)     :    109                       
+...
+005 (26553.006.000) 2026-12-01 19:53:57 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:45, Sys 0 00:00:05  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:45, Sys 0 00:00:05  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	12981  -  Run Bytes Sent By Job
+	694262000  -  Run Bytes Received By Job
+	12981  -  Total Bytes Sent By Job
+	694262000  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.96        1         1 
+	   Disk (KB)            : 692456    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    114                       
+	   TimeSlotBusy (s)     :    124                       
+...
+005 (26553.003.000) 2026-12-01 19:53:59 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:40, Sys 0 00:00:04  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:40, Sys 0 00:00:04  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15791  -  Run Bytes Sent By Job
+	734872766  -  Run Bytes Received By Job
+	15791  -  Total Bytes Sent By Job
+	734872766  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.98        1         1 
+	   Disk (KB)            : 717732    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    106                       
+	   TimeSlotBusy (s)     :    116                       
+...
+005 (26553.015.000) 2026-12-01 19:54:13 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:02:03, Sys 0 00:00:06  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:02:03, Sys 0 00:00:06  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	18664  -  Run Bytes Sent By Job
+	873836353  -  Run Bytes Received By Job
+	18664  -  Total Bytes Sent By Job
+	873836353  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.99        1         1 
+	   Disk (KB)            : 931140    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    130                       
+	   TimeSlotBusy (s)     :    141                       
+...
+005 (26553.020.000) 2026-12-01 19:54:20 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:02:16, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:02:16, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15399  -  Run Bytes Sent By Job
+	483747518  -  Run Bytes Received By Job
+	15399  -  Total Bytes Sent By Job
+	483747518  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.99        1         1 
+	   Disk (KB)            : 541048    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    141                       
+	   TimeSlotBusy (s)     :    148                       
+...
+005 (26553.023.000) 2026-12-01 19:54:28 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:02:13, Sys 0 00:00:05  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:02:13, Sys 0 00:00:05  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15068  -  Run Bytes Sent By Job
+	1096121265  -  Run Bytes Received By Job
+	15068  -  Total Bytes Sent By Job
+	1096121265  -  Total Bytes Received By Job
+	Partitionable Resources :      Usage  Request Allocated 
+	   Cpus                 :       0.99        1         1 
+	   Disk (KB)            : 1118920    14680064  14680064 
+	   GPUs                 :                             0 
+	   IoHeavy              :                             0 
+	   Memory (MB)          :       1        4096      4096 
+	   TimeExecute (s)      :     140                       
+	   TimeSlotBusy (s)     :     154                       
+...
+005 (26553.035.000) 2026-12-01 19:54:37 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:02:08, Sys 0 00:00:05  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:02:08, Sys 0 00:00:05  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	16095  -  Run Bytes Sent By Job
+	1650425763  -  Run Bytes Received By Job
+	16095  -  Total Bytes Sent By Job
+	1650425763  -  Total Bytes Received By Job
+	Partitionable Resources :      Usage  Request Allocated 
+	   Cpus                 :       0.97        1         1 
+	   Disk (KB)            : 1629900    14680064  14680064 
+	   GPUs                 :                             0 
+	   IoHeavy              :                             0 
+	   Memory (MB)          :       1        4096      4096 
+	   TimeExecute (s)      :     138                       
+	   TimeSlotBusy (s)     :     157                       
+...
+005 (26553.004.000) 2026-12-01 19:54:38 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:02:36, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:02:36, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	10343  -  Run Bytes Sent By Job
+	399633594  -  Run Bytes Received By Job
+	10343  -  Total Bytes Sent By Job
+	399633594  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.98        1         1 
+	   Disk (KB)            : 426252    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    163                       
+	   TimeSlotBusy (s)     :    170                       
+...
+005 (26553.031.000) 2026-12-01 19:54:48 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:02:33, Sys 0 00:00:05  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:02:33, Sys 0 00:00:05  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	16132  -  Run Bytes Sent By Job
+	589698478  -  Run Bytes Received By Job
+	16132  -  Total Bytes Sent By Job
+	589698478  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.98        1         1 
+	   Disk (KB)            : 606520    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    162                       
+	   TimeSlotBusy (s)     :    171                       
+...
+016 (26553.000.000) 2026-12-01 19:54:59 POST Script terminated.
+	(1) Normal termination (return value 0)
+    DAG Node: fit
+...
+000 (26554.000.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.001.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.010.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.011.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.012.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.013.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.014.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.015.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.016.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.017.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.018.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.019.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.002.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.020.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.021.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.022.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.023.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.024.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.025.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.026.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.027.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.028.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.029.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.003.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.030.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.031.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.032.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.033.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.034.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.035.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.004.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.005.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.006.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.007.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.008.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+000 (26554.009.000) 2026-12-01 19:55:05 Job submitted from host: <128.105.76.6:9618?addrs=128.105.76.6-9618+[2607-f388-2200-100-216-3eff-fe63-f8a5]-9618&alias=learn.chtc.wisc.edu&noUDP&sock=schedd>
+    [ DAGNodeName = "meat"; JobBatchName = "model.dag+26552" ]
+...
+001 (26554.016.000) 2026-12-01 19:56:13 Job executing on host: <128.105.69.175:9618?addrs=128.105.69.175-9618+[2607-f388-2200-100-1270-fdff-fe56-63d4]-9618&alias=e2558.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_96@e2558.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_881571/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.034.000) 2026-12-01 19:56:13 Job executing on host: <128.105.69.235:9618?addrs=128.105.69.235-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-1eec]-9618&alias=e2618.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_129@e2618.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3695344/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.024.000) 2026-12-01 19:56:13 Job executing on host: <128.105.69.184:9618?addrs=128.105.69.184-9618+[2607-f388-2200-100-1270-fdff-fe56-bbfc]-9618&alias=e4036.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_181@e4036.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3223931/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.033.000) 2026-12-01 19:56:13 Job executing on host: <128.105.69.219:9618?addrs=128.105.69.219-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-1d9c]-9618&alias=e2602.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_35@e2602.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1050210/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.005.000) 2026-12-01 19:56:13 Job executing on host: <128.105.69.218:9618?addrs=128.105.69.218-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-f94]-9618&alias=e2601.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_70@e2601.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1867862/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.014.000) 2026-12-01 19:56:13 Job executing on host: <128.105.69.213:9618?addrs=128.105.69.213-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-894]-9618&alias=e2596.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_22@e2596.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3633940/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.008.000) 2026-12-01 19:56:14 Job executing on host: <128.105.69.119:9618?addrs=128.105.69.119-9618+[2607-f388-2200-100-1270-fdff-fe56-ccdc]-9618&alias=e4068.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_122@e4068.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_2256320/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.010.000) 2026-12-01 19:56:14 Job executing on host: <128.105.69.125:9618?addrs=128.105.69.125-9618+[2607-f388-2200-100-1270-fdff-fe56-79f4]-9618&alias=e4074.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_1@e4074.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_474976/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.012.000) 2026-12-01 19:56:14 Job executing on host: <128.105.69.223:9618?addrs=128.105.69.223-9618+[2607-f388-2200-100-eaeb-d3ff-fe3f-fef4]-9618&alias=e2606.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_25@e2606.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_2122330/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.027.000) 2026-12-01 19:56:14 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_46@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4175963/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.013.000) 2026-12-01 19:56:14 Job executing on host: <128.105.69.96:9618?addrs=128.105.69.96-9618+[2607-f388-2200-100-1270-fdff-fe56-c75c]-9618&alias=e4007.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_21@e4007.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1899552/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.018.000) 2026-12-01 19:56:14 Job executing on host: <128.105.69.223:9618?addrs=128.105.69.223-9618+[2607-f388-2200-100-eaeb-d3ff-fe3f-fef4]-9618&alias=e2606.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_117@e2606.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_2122343/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.007.000) 2026-12-01 19:56:15 Job executing on host: <128.105.69.226:9618?addrs=128.105.69.226-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-10fc]-9618&alias=e2609.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_18@e2609.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3502145/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.032.000) 2026-12-01 19:56:15 Job executing on host: <128.105.69.213:9618?addrs=128.105.69.213-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-894]-9618&alias=e2596.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_21@e2596.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3633935/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.019.000) 2026-12-01 19:56:15 Job executing on host: <128.105.69.107:9618?addrs=128.105.69.107-9618+[2607-f388-2200-100-1270-fdff-fe56-bfe4]-9618&alias=e4056.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_112@e4056.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1324394/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26554.016.000) 2026-12-01 19:56:16 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	30529  -  Run Bytes Sent By Job
+	15263543  -  Run Bytes Received By Job
+	30529  -  Total Bytes Sent By Job
+	15263543  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.83        1         1 
+	   Disk (KB)            : 14965    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :     0        4096      4096 
+	   TimeExecute (s)      :     2                       
+	   TimeSlotBusy (s)     :     4                       
+...
+001 (26554.028.000) 2026-12-01 19:56:16 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_48@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4175995/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.030.000) 2026-12-01 19:56:16 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_67@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4176058/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26554.013.000) 2026-12-01 19:56:16 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:01, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:01, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	26102  -  Run Bytes Sent By Job
+	17364200  -  Run Bytes Received By Job
+	26102  -  Total Bytes Sent By Job
+	17364200  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.68        1         1 
+	   Disk (KB)            : 17052    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :     0        4096      4096 
+	   TimeExecute (s)      :     1                       
+	   TimeSlotBusy (s)     :     4                       
+...
+005 (26554.018.000) 2026-12-01 19:56:16 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:01, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:01, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	31172  -  Run Bytes Sent By Job
+	19816156  -  Run Bytes Received By Job
+	31172  -  Total Bytes Sent By Job
+	19816156  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.50        1         1 
+	   Disk (KB)            : 19401    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :     0        4096      4096 
+	   TimeExecute (s)      :     2                       
+	   TimeSlotBusy (s)     :     5                       
+...
+001 (26554.022.000) 2026-12-01 19:56:17 Job executing on host: <128.105.69.184:9618?addrs=128.105.69.184-9618+[2607-f388-2200-100-1270-fdff-fe56-bbfc]-9618&alias=e4036.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_2@e4036.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3223905/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26554.008.000) 2026-12-01 19:56:17 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	27922  -  Run Bytes Sent By Job
+	13277538  -  Run Bytes Received By Job
+	27922  -  Total Bytes Sent By Job
+	13277538  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.80        1         1 
+	   Disk (KB)            : 13060    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :     0        4096      4096 
+	   TimeExecute (s)      :     2                       
+	   TimeSlotBusy (s)     :     5                       
+...
+001 (26554.029.000) 2026-12-01 19:56:17 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_53@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4176025/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.025.000) 2026-12-01 19:56:18 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_18@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4175921/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.009.000) 2026-12-01 19:56:18 Job executing on host: <128.105.69.211:9618?addrs=128.105.69.211-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-8bc]-9618&alias=e2594.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_24@e2594.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_2466403/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.011.000) 2026-12-01 19:56:18 Job executing on host: <128.105.69.213:9618?addrs=128.105.69.213-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-894]-9618&alias=e2596.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_17@e2596.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3633934/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.017.000) 2026-12-01 19:56:18 Job executing on host: <128.105.69.211:9618?addrs=128.105.69.211-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-8bc]-9618&alias=e2594.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_25@e2594.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_2466404/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26554.024.000) 2026-12-01 19:56:18 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:02, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	32881  -  Run Bytes Sent By Job
+	13358336  -  Run Bytes Received By Job
+	32881  -  Total Bytes Sent By Job
+	13358336  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.65        1         1 
+	   Disk (KB)            : 13144    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :     0        4096      4096 
+	   TimeExecute (s)      :     4                       
+	   TimeSlotBusy (s)     :     6                       
+...
+005 (26554.010.000) 2026-12-01 19:56:19 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:04, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:04, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	28662  -  Run Bytes Sent By Job
+	17259774  -  Run Bytes Received By Job
+	28662  -  Total Bytes Sent By Job
+	17259774  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.87        1         1 
+	   Disk (KB)            : 16913    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :     0        4096      4096 
+	   TimeExecute (s)      :     4                       
+	   TimeSlotBusy (s)     :     7                       
+...
+001 (26554.004.000) 2026-12-01 19:56:19 Job executing on host: <128.105.69.126:9618?addrs=128.105.69.126-9618+[2607-f388-2200-100-1270-fdff-fe56-ca5c]-9618&alias=e4075.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_71@e4075.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3440094/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.026.000) 2026-12-01 19:56:19 Job executing on host: <128.105.69.188:9618?addrs=128.105.69.188-9618+[2607-f388-2200-100-1270-fdff-fe56-bf54]-9618&alias=e4040.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_19@e4040.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_4175933/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.031.000) 2026-12-01 19:56:19 Job executing on host: <128.105.69.191:9618?addrs=128.105.69.191-9618+[2607-f388-2200-100-1270-fdff-fe56-3d4c]-9618&alias=e4044.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_126@e4044.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3474203/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.006.000) 2026-12-01 19:56:20 Job executing on host: <128.105.69.175:9618?addrs=128.105.69.175-9618+[2607-f388-2200-100-1270-fdff-fe56-63d4]-9618&alias=e2558.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_20@e2558.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_881570/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.015.000) 2026-12-01 19:56:21 Job executing on host: <128.105.69.218:9618?addrs=128.105.69.218-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-f94]-9618&alias=e2601.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_78@e2601.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1868010/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.001.000) 2026-12-01 19:56:21 Job executing on host: <128.105.69.122:9618?addrs=128.105.69.122-9618+[2607-f388-2200-100-1270-fdff-fe56-c8bc]-9618&alias=e4071.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_34@e4071.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_2042670/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.000.000) 2026-12-01 19:56:22 Job executing on host: <128.105.69.203:9618?addrs=128.105.69.203-9618+[2607-f388-2200-100-1270-fdff-fe56-c37c]-9618&alias=e4034.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_89@e4034.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3493359/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.003.000) 2026-12-01 19:56:22 Job executing on host: <128.105.69.123:9618?addrs=128.105.69.123-9618+[2607-f388-2200-100-1270-fdff-fe56-7324]-9618&alias=e4072.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_62@e4072.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1878571/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.023.000) 2026-12-01 19:56:24 Job executing on host: <128.105.69.184:9618?addrs=128.105.69.184-9618+[2607-f388-2200-100-1270-fdff-fe56-bbfc]-9618&alias=e4036.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_180@e4036.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3223911/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.002.000) 2026-12-01 19:56:25 Job executing on host: <128.105.69.160:9618?addrs=128.105.69.160-9618+[2607-f388-2200-100-1270-fdff-fe56-c2cc]-9618&alias=e4093.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_189@e4093.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1993209/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.021.000) 2026-12-01 19:56:25 Job executing on host: <128.105.69.160:9618?addrs=128.105.69.160-9618+[2607-f388-2200-100-1270-fdff-fe56-c2cc]-9618&alias=e4093.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_62@e4093.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1993113/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.020.000) 2026-12-01 19:56:26 Job executing on host: <128.105.69.160:9618?addrs=128.105.69.160-9618+[2607-f388-2200-100-1270-fdff-fe56-c2cc]-9618&alias=e4093.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_32@e4093.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1993016/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+001 (26554.035.000) 2026-12-01 19:56:27 Job executing on host: <128.105.69.237:9618?addrs=128.105.69.237-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-230c]-9618&alias=e2620.chtc.wisc.edu&noUDP&sock=startd>
+	SlotName: slot1_66@e2620.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_510180/scratch"
+	Cpus = 1
+	Disk = 14680064
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+005 (26554.027.000) 2026-12-01 19:56:30 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:15, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:15, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	28234  -  Run Bytes Sent By Job
+	42980522  -  Run Bytes Received By Job
+	28234  -  Total Bytes Sent By Job
+	42980522  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.95        1         1 
+	   Disk (KB)            : 57148    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :    36        4096      4096 
+	   TimeExecute (s)      :    16                       
+	   TimeSlotBusy (s)     :    19                       
+...
+005 (26554.012.000) 2026-12-01 19:56:33 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:18, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:18, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	28652  -  Run Bytes Sent By Job
+	111060856  -  Run Bytes Received By Job
+	28652  -  Total Bytes Sent By Job
+	111060856  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.95        1         1 
+	   Disk (KB)            : 143968    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :     75        4096      4096 
+	   TimeExecute (s)      :     19                       
+	   TimeSlotBusy (s)     :     22                       
+...
+005 (26554.033.000) 2026-12-01 19:56:34 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:20, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:20, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	24848  -  Run Bytes Sent By Job
+	42750727  -  Run Bytes Received By Job
+	24848  -  Total Bytes Sent By Job
+	42750727  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.98        1         1 
+	   Disk (KB)            : 57556    14680064  14680064 
+	   GPUs                 :                           0 
+	   IoHeavy              :                           0 
+	   Memory (MB)          :    36        4096      4096 
+	   TimeExecute (s)      :    21                       
+	   TimeSlotBusy (s)     :    23                       
+...
+005 (26554.019.000) 2026-12-01 19:56:35 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:18, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:18, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	31378  -  Run Bytes Sent By Job
+	136445406  -  Run Bytes Received By Job
+	31378  -  Total Bytes Sent By Job
+	136445406  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.94        1         1 
+	   Disk (KB)            : 182676    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :     96        4096      4096 
+	   TimeExecute (s)      :     19                       
+	   TimeSlotBusy (s)     :     23                       
+...
+005 (26554.034.000) 2026-12-01 19:56:37 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:22, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:22, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	28124  -  Run Bytes Sent By Job
+	137190773  -  Run Bytes Received By Job
+	28124  -  Total Bytes Sent By Job
+	137190773  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.94        1         1 
+	   Disk (KB)            : 175039    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :     92        4096      4096 
+	   TimeExecute (s)      :     24                       
+	   TimeSlotBusy (s)     :     26                       
+...
+005 (26554.007.000) 2026-12-01 19:56:45 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:28, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:28, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	29412  -  Run Bytes Sent By Job
+	192905724  -  Run Bytes Received By Job
+	29412  -  Total Bytes Sent By Job
+	192905724  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.96        1         1 
+	   Disk (KB)            : 263147    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     30                       
+	   TimeSlotBusy (s)     :     35                       
+...
+005 (26554.005.000) 2026-12-01 19:56:48 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:33, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:33, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	27782  -  Run Bytes Sent By Job
+	299040874  -  Run Bytes Received By Job
+	27782  -  Total Bytes Sent By Job
+	299040874  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.98        1         1 
+	   Disk (KB)            : 367672    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :    164        4096      4096 
+	   TimeExecute (s)      :     34                       
+	   TimeSlotBusy (s)     :     37                       
+...
+005 (26554.032.000) 2026-12-01 19:56:55 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:39, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:39, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	29122  -  Run Bytes Sent By Job
+	208857893  -  Run Bytes Received By Job
+	29122  -  Total Bytes Sent By Job
+	208857893  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      1.00        1         1 
+	   Disk (KB)            : 287711    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :    166        4096      4096 
+	   TimeExecute (s)      :     40                       
+	   TimeSlotBusy (s)     :     44                       
+...
+005 (26554.014.000) 2026-12-01 19:56:57 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:42, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:42, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	28077  -  Run Bytes Sent By Job
+	319014871  -  Run Bytes Received By Job
+	28077  -  Total Bytes Sent By Job
+	319014871  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      1.00        1         1 
+	   Disk (KB)            : 405546    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     44                       
+	   TimeSlotBusy (s)     :     46                       
+...
+005 (26554.002.000) 2026-12-01 19:57:07 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:39, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:39, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	27231  -  Run Bytes Sent By Job
+	230176807  -  Run Bytes Received By Job
+	27231  -  Total Bytes Sent By Job
+	230176807  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.97        1         1 
+	   Disk (KB)            : 273160    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :    137        4096      4096 
+	   TimeExecute (s)      :     41                       
+	   TimeSlotBusy (s)     :     47                       
+...
+005 (26554.011.000) 2026-12-01 19:57:16 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:55, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:55, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	29105  -  Run Bytes Sent By Job
+	491148370  -  Run Bytes Received By Job
+	29105  -  Total Bytes Sent By Job
+	491148370  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      1.01        1         1 
+	   Disk (KB)            : 599435    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     57                       
+	   TimeSlotBusy (s)     :     65                       
+...
+005 (26554.022.000) 2026-12-01 19:57:18 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:57, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:57, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	28375  -  Run Bytes Sent By Job
+	313893915  -  Run Bytes Received By Job
+	28375  -  Total Bytes Sent By Job
+	313893915  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.96        1         1 
+	   Disk (KB)            : 349240    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     60                       
+	   TimeSlotBusy (s)     :     66                       
+...
+005 (26554.029.000) 2026-12-01 19:57:24 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:45, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:45, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	27539  -  Run Bytes Sent By Job
+	244923183  -  Run Bytes Received By Job
+	27539  -  Total Bytes Sent By Job
+	244923183  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.98        1         1 
+	   Disk (KB)            : 285992    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :    127        4096      4096 
+	   TimeExecute (s)      :     47                       
+	   TimeSlotBusy (s)     :     53                       
+...
+005 (26554.025.000) 2026-12-01 19:57:27 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:02, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:02, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	29415  -  Run Bytes Sent By Job
+	379170110  -  Run Bytes Received By Job
+	29415  -  Total Bytes Sent By Job
+	379170110  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.95        1         1 
+	   Disk (KB)            : 403708    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     67                       
+	   TimeSlotBusy (s)     :     74                       
+...
+005 (26554.001.000) 2026-12-01 19:57:29 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:03, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:03, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	28906  -  Run Bytes Sent By Job
+	508476504  -  Run Bytes Received By Job
+	28906  -  Total Bytes Sent By Job
+	508476504  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.97        1         1 
+	   Disk (KB)            : 528132    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     68                       
+	   TimeSlotBusy (s)     :     75                       
+...
+005 (26554.021.000) 2026-12-01 19:57:34 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:05, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:05, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	30294  -  Run Bytes Sent By Job
+	426248273  -  Run Bytes Received By Job
+	30294  -  Total Bytes Sent By Job
+	426248273  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.98        1         1 
+	   Disk (KB)            : 463316    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     68                       
+	   TimeSlotBusy (s)     :     74                       
+...
+005 (26554.009.000) 2026-12-01 19:57:36 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:15, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:15, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	29404  -  Run Bytes Sent By Job
+	452871693  -  Run Bytes Received By Job
+	29404  -  Total Bytes Sent By Job
+	452871693  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      1.01        1         1 
+	   Disk (KB)            : 526700    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     77                       
+	   TimeSlotBusy (s)     :     85                       
+...
+005 (26554.006.000) 2026-12-01 19:57:42 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:21, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:21, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	24720  -  Run Bytes Sent By Job
+	694283887  -  Run Bytes Received By Job
+	24720  -  Total Bytes Sent By Job
+	694283887  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      1.02        1         1 
+	   Disk (KB)            : 885370    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     81                       
+	   TimeSlotBusy (s)     :     91                       
+...
+005 (26554.000.000) 2026-12-01 19:57:47 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:21, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:21, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	28144  -  Run Bytes Sent By Job
+	773300934  -  Run Bytes Received By Job
+	28144  -  Total Bytes Sent By Job
+	773300934  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.99        1         1 
+	   Disk (KB)            : 755272    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :     84                       
+	   TimeSlotBusy (s)     :     95                       
+...
+005 (26554.026.000) 2026-12-01 19:58:06 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:40, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:40, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	27629  -  Run Bytes Sent By Job
+	522291117  -  Run Bytes Received By Job
+	27629  -  Total Bytes Sent By Job
+	522291117  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.97        1         1 
+	   Disk (KB)            : 530400    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    106                       
+	   TimeSlotBusy (s)     :    114                       
+...
+005 (26554.015.000) 2026-12-01 19:58:10 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:49, Sys 0 00:00:06  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:49, Sys 0 00:00:06  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	32171  -  Run Bytes Sent By Job
+	873858240  -  Run Bytes Received By Job
+	32171  -  Total Bytes Sent By Job
+	873858240  -  Total Bytes Received By Job
+	Partitionable Resources :      Usage  Request Allocated 
+	   Cpus                 :       1.06        1         1 
+	   Disk (KB)            : 1025588    14680064  14680064 
+	   GPUs                 :                             0 
+	   IoHeavy              :                             0 
+	   Memory (MB)          :       1        4096      4096 
+	   TimeExecute (s)      :     109                       
+	   TimeSlotBusy (s)     :     119                       
+...
+005 (26554.017.000) 2026-12-01 19:58:11 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:50, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:50, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	26544  -  Run Bytes Sent By Job
+	493791908  -  Run Bytes Received By Job
+	26544  -  Total Bytes Sent By Job
+	493791908  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      1.00        1         1 
+	   Disk (KB)            : 563409    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    113                       
+	   TimeSlotBusy (s)     :    120                       
+...
+005 (26554.003.000) 2026-12-01 19:58:14 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:47, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:47, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	27828  -  Run Bytes Sent By Job
+	734894653  -  Run Bytes Received By Job
+	27828  -  Total Bytes Sent By Job
+	734894653  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      1.00        1         1 
+	   Disk (KB)            : 717768    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    111                       
+	   TimeSlotBusy (s)     :    122                       
+...
+005 (26554.030.000) 2026-12-01 19:58:21 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:56, Sys 0 00:00:04  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:56, Sys 0 00:00:04  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	27274  -  Run Bytes Sent By Job
+	608354379  -  Run Bytes Received By Job
+	27274  -  Total Bytes Sent By Job
+	608354379  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.97        1         1 
+	   Disk (KB)            : 651480    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    124                       
+	   TimeSlotBusy (s)     :    128                       
+...
+005 (26554.028.000) 2026-12-01 19:58:28 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:02:06, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:02:06, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	27819  -  Run Bytes Sent By Job
+	655087910  -  Run Bytes Received By Job
+	27819  -  Total Bytes Sent By Job
+	655087910  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.98        1         1 
+	   Disk (KB)            : 693796    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    131                       
+	   TimeSlotBusy (s)     :    136                       
+...
+005 (26554.023.000) 2026-12-01 19:58:54 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:02:20, Sys 0 00:00:05  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:02:20, Sys 0 00:00:05  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	26586  -  Run Bytes Sent By Job
+	1096143152  -  Run Bytes Received By Job
+	26586  -  Total Bytes Sent By Job
+	1096143152  -  Total Bytes Received By Job
+	Partitionable Resources :      Usage  Request Allocated 
+	   Cpus                 :       0.97        1         1 
+	   Disk (KB)            : 1122836    14680064  14680064 
+	   GPUs                 :                             0 
+	   IoHeavy              :                             0 
+	   Memory (MB)          :       1        4096      4096 
+	   TimeExecute (s)      :     149                       
+	   TimeSlotBusy (s)     :     162                       
+...
+005 (26554.035.000) 2026-12-01 19:59:03 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:02:29, Sys 0 00:00:10  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:02:29, Sys 0 00:00:10  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	28338  -  Run Bytes Sent By Job
+	1650447650  -  Run Bytes Received By Job
+	28338  -  Total Bytes Sent By Job
+	1650447650  -  Total Bytes Received By Job
+	Partitionable Resources :      Usage  Request Allocated 
+	   Cpus                 :       1.02        1         1 
+	   Disk (KB)            : 1678379    14680064  14680064 
+	   GPUs                 :                             0 
+	   IoHeavy              :                             0 
+	   Memory (MB)          :       1        4096      4096 
+	   TimeExecute (s)      :     155                       
+	   TimeSlotBusy (s)     :     171                       
+...
+005 (26554.004.000) 2026-12-01 19:59:10 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:02:47, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:02:47, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	11976  -  Run Bytes Sent By Job
+	399655481  -  Run Bytes Received By Job
+	11976  -  Total Bytes Sent By Job
+	399655481  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      1.00        1         1 
+	   Disk (KB)            : 423928    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    170                       
+	   TimeSlotBusy (s)     :    178                       
+...
+005 (26554.031.000) 2026-12-01 19:59:41 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:03:11, Sys 0 00:00:05  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:03:11, Sys 0 00:00:05  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	28555  -  Run Bytes Sent By Job
+	589720365  -  Run Bytes Received By Job
+	28555  -  Total Bytes Sent By Job
+	589720365  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.98        1         1 
+	   Disk (KB)            : 592048    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    201                       
+	   TimeSlotBusy (s)     :    209                       
+...
+005 (26554.020.000) 2026-12-01 19:59:42 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:03:07, Sys 0 00:00:04  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:03:07, Sys 0 00:00:04  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	27113  -  Run Bytes Sent By Job
+	483769405  -  Run Bytes Received By Job
+	27113  -  Total Bytes Sent By Job
+	483769405  -  Total Bytes Received By Job
+	Partitionable Resources :     Usage  Request Allocated 
+	   Cpus                 :      0.98        1         1 
+	   Disk (KB)            : 504148    14680064  14680064 
+	   GPUs                 :                            0 
+	   IoHeavy              :                            0 
+	   Memory (MB)          :      1        4096      4096 
+	   TimeExecute (s)      :    195                       
+	   TimeSlotBusy (s)     :    203                       
+...
+016 (26554.000.000) 2026-12-01 20:00:15 POST Script terminated.
+	(1) Normal termination (return value 0)
+    DAG Node: meat
+...
