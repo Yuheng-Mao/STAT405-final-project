@@ -82,6 +82,39 @@ Each row is one review with at least 5 total votes; the model is fit separately 
 | `post2014_slope` | years since 2014-07-01 for reviews on or after that date, else 0 | **slope change**: how much faster or slower Y changes per year after July 2014 |
 | `log(product count)` | natural log of the number of reviews the product has in the category (all reviews, not only voted ones) | whether reviews of popular vs. niche products differ in Y |
 
+
+
+**1. `trend` (long-run change).**
+- *Definition:* years since 2010-01-01, from the review date (e.g. July 2012 ≈ 2.5, 2008 ≈ −2). The
+  choice of 2010 only moves the intercept; it does not change any coefficient.
+- *Why:* helpfulness drifts slowly over the years (YJ: the series is non-stationary mainly because of
+  trend and breaks).
+- *Alone it assumes:* one straight line from 1995 to 2015, with no jump and no bend.
+- *Result:* small everywhere: −0.006 to +0.005 per year in 8 categories; larger only in Digital Video
+  Download (+0.011) and Mobile Apps (+0.027).
+
+**2. `post2014` (level shift).**
+- *Definition:* 1 if the review date is on or after 2014-07-01, else 0.
+- *Why:* YJ found an abrupt change in late June 2014 (helpful share fell about 10 percentage points as
+  very short reviews flooded in) and called this break mandatory.
+- *What it adds:* the line may **jump** at July 2014. With only `trend` and `post2014`, the slope after
+  the jump would still be forced to equal the slope before.
+- *Result:* small once stars and length are controlled: −0.033 (Mobile Apps) to +0.015 (Digital Video
+  Download). Not significant in PC, Toys, Camera, Electronics and Video Games.
+
+**3. `post2014_slope` (slope change).**
+- *Definition:* years since 2014-07-01 for reviews on or after that date, else 0.
+- *Why:* the break may change not only the level but also the direction or speed of change afterwards
+  (YJ recommended a level + slope intervention).
+- *What it adds:* this term **relaxes** the model rather than restricting it: without it, the trend
+  after July 2014 would be forced to equal the trend before. After the break, Y changes by
+  `trend + post2014_slope` per year.
+- *Result:* positive and significant in 8 of 10 categories (+0.03 to +0.08 per year; largest in
+  Watches, +0.077): helpfulness rose faster after July 2014. Not significant in PC (−0.001) and Mobile
+  Apps (−0.012). Only about 1.2 years of data follow the break, and recent reviews have had less time to
+  collect votes, so part of this rise may reflect right-censoring.
+
+
 **Reading the three time terms together.** `trend`, `post2014` and `post2014_slope` form one straight
 line with a bend at July 2014:
 
