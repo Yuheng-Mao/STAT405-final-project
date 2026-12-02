@@ -63,6 +63,78 @@ credibility (Verified Purchase, Vine) and time relate to the **helpfulness ratio
    - without the right-censored 2015 tail;
    - with `post2014` interactions (`log10 length`, 1–2 stars, verified);
    - with year fixed effects (reference 2012, years ≤ 2004 pooled) in place of trend and break.
+  
+   - #### Variables in the main model
+
+Each row is one review with at least 5 total votes; the model is fit separately in each category.
+
+**Outcome.** `Y = helpful_votes / total_votes`, the share of voters who found the review helpful (0 to 1).
+
+| Variable | How it is computed | What its coefficient means |
+|---|---|---|
+| `star` | star rating 1–5, entered as a **categorical** variable with 5 stars as reference | four coefficients: how much higher/lower Y is for 1, 2, 3, 4 stars than for 5 stars |
+| `log10(length)` | log base 10 of review length in characters | change in Y when a review is 10× longer |
+| `log(total_votes)` | natural log of total votes | whether more-voted (more visible) reviews differ in Y; mainly a control |
+| `verified` | 1 if Verified Purchase, else 0 | difference in Y for verified vs. unverified reviews |
+| `vine` | 1 if Vine review, else 0 | difference in Y for Vine vs. other reviews |
+| `trend` | years since 2010-01-01, from the review date (e.g. July 2012 ≈ 2.5, 2008 ≈ −2) | long-run change in Y per year |
+| `post2014` | 1 if the review date is on or after 2014-07-01, else 0 | **level shift**: jump in Y at July 2014 |
+| `post2014_slope` | years since 2014-07-01 for reviews on or after that date, else 0 | **slope change**: how much faster or slower Y changes per year after July 2014 |
+| `log(product count)` | natural log of the number of reviews the product has in the category (all reviews, not only voted ones) | whether reviews of popular vs. niche products differ in Y |
+
+
+
+**1. `trend` (long-run change).**
+- *Definition:* years since 2010-01-01, from the review date (e.g. July 2012 ≈ 2.5, 2008 ≈ −2). The
+  choice of 2010 only moves the intercept; it does not change any coefficient.
+- *Why:* helpfulness drifts slowly over the years (YJ: the series is non-stationary mainly because of
+  trend and breaks).
+- *Alone it assumes:* one straight line from 1995 to 2015, with no jump and no bend.
+- *Result:* small everywhere: −0.006 to +0.005 per year in 8 categories; larger only in Digital Video
+  Download (+0.011) and Mobile Apps (+0.027).
+
+**2. `post2014` (level shift).**
+- *Definition:* 1 if the review date is on or after 2014-07-01, else 0.
+- *Why:* YJ found an abrupt change in late June 2014 (helpful share fell about 10 percentage points as
+  very short reviews flooded in) and called this break mandatory.
+- *What it adds:* the line may **jump** at July 2014. With only `trend` and `post2014`, the slope after
+  the jump would still be forced to equal the slope before.
+- *Result:* small once stars and length are controlled: −0.033 (Mobile Apps) to +0.015 (Digital Video
+  Download). Not significant in PC, Toys, Camera, Electronics and Video Games.
+
+**3. `post2014_slope` (slope change).**
+- *Definition:* years since 2014-07-01 for reviews on or after that date, else 0.
+- *Why:* the break may change not only the level but also the direction or speed of change afterwards
+  (YJ recommended a level + slope intervention).
+- *What it adds:* this term **relaxes** the model rather than restricting it: without it, the trend
+  after July 2014 would be forced to equal the trend before. After the break, Y changes by
+  `trend + post2014_slope` per year.
+- *Result:* positive and significant in 8 of 10 categories (+0.03 to +0.08 per year; largest in
+  Watches, +0.077): helpfulness rose faster after July 2014. Not significant in PC (−0.001) and Mobile
+  Apps (−0.012). Only about 1.2 years of data follow the break, and recent reviews have had less time to
+  collect votes, so part of this rise may reflect right-censoring.
+
+
+**Reading the three time terms together.** `trend`, `post2014` and `post2014_slope` form one straight
+line with a bend at July 2014:
+
+- before July 2014, Y changes by the `trend` coefficient per year;
+- at July 2014, Y jumps by the `post2014` coefficient;
+- after July 2014, Y changes by `trend + post2014_slope` per year.
+
+This follows the time-trend analysis (YJ), which found the mid-2014 break must be modeled.
+
+*Example (PC).* `trend` = −0.002, `post2014` = +0.009 (not significant), `post2014_slope` ≈ 0
+(not significant). Once stars, length and credibility are held fixed, time barely changes
+helpfulness in PC.
+
+**Reading any coefficient.** Each coefficient is the effect of that variable *holding the others fixed*.
+For example, in PC the `log10(length)` coefficient is 0.185. Two reviews with the same star rating,
+verification status, Vine status, date and product popularity, one 10× longer than the other, differ
+in Y by 0.185 on average.
+
+
+
 2. **Weighted binomial GLM (logit)** for helpful out of total votes, with weights `total_votes × w`.
    Its quasi-binomial SEs are *not* product-clustered.
 3. **Histogram gradient boosting** on the same predictors and weights, with permutation importance.
@@ -94,6 +166,33 @@ training).
 | log10(length), per 10× | +0.07 (Mobile Apps) to +0.24 (Video Games) | all p < 0.05 |
 | Verified purchase | +0.02 to +0.07 (largest: Mobile Apps) | Digital Video Download not significant |
 | Vine review | −0.04 to −0.15 (largest: Shoes) | none in Mobile Apps or Digital Video Download; Video Games not significant |
+
+
+
+**How Figure 1 is computed.** This figure is *descriptive*: it is not adjusted for length, time or any
+other variable. Within each category it uses the same sample as the models (reviews with ≥ 5 total
+votes). Each review *i* gets two numbers:
+
+- its helpfulness ratio `y_i = helpful_votes / total_votes`;
+- its credibility weight `w_i = (1.5 if verified else 0.5) × (0.5 if Vine else 1)`.
+
+Each bar is the weighted mean for one star rating: `Σ w_i·y_i / Σ w_i` over the reviews with that star
+rating. In `clean_fit.py` this is
+`(df.y * df.w).groupby(df.star).sum() / g.w.sum()`.
+
+*Example.* Three 1-star reviews:
+- 8/10 helpful, verified (w = 1.5);
+- 2/10, unverified (w = 0.5);
+- 5/10, verified Vine (w = 0.75).
+
+They give (1.5·0.8 + 0.5·0.2 + 0.75·0.5) / (1.5 + 0.5 + 0.75) ≈ 0.61. The unweighted mean would be 0.50.
+
+Two points to keep in mind:
+- Each review counts by its weight, not by its number of votes, so this is not
+  Σ helpful votes / Σ total votes.
+- For PC, the bars are 0.55 for 1 star (145,850 reviews) and 0.84 for 5 stars (197,703 reviews).
+  The effect of stars *after* controlling for length, credibility and time is the regression
+  coefficient in the WLS coefficient plot below (PC: 1 star is 0.25 below 5 stars).
 
 ### 4.2 Time
 
@@ -157,8 +256,84 @@ by at most 0.02 in any category (largest: Video Games 1-star, equal weights).
 
 ![Permutation importance](fig5_hgb_importance.png)
 
-## 5. Weaknesses
 
+
+### 4.5 Is review length related to star rating?
+
+Computed per review (unweighted) on **all 35.5 M reviews**, plus the ≥ 5-vote sample for comparison
+(10 parallel CHTC jobs, 5–39 s each, ≤ 1.4 GB memory).
+
+![Length by star](fig9_length_by_star_all.png)
+
+![R2 of length on star](fig10_length_star_r2.png)
+
+| Category | Pearson r (star, log10 length) | Spearman ρ | R² straight line | R² quadratic | R² star as 5 categories | Within-product r |
+|---|---|---|---|---|---|---|
+| PC | −0.17 | −0.19 | 0.028 | 0.037 | 0.037 | −0.16 |
+| Mobile Apps | −0.09 | −0.11 | 0.007 | 0.009 | 0.009 | −0.08 |
+| Toys | −0.17 | −0.20 | 0.030 | 0.039 | 0.040 | −0.15 |
+| Shoes | −0.13 | −0.14 | 0.017 | 0.020 | 0.020 | −0.12 |
+| Digital Video Download | −0.10 | −0.11 | 0.009 | 0.011 | 0.012 | −0.09 |
+| Electronics | −0.13 | −0.16 | 0.017 | 0.028 | 0.028 | −0.12 |
+| Pet Products | −0.10 | −0.11 | 0.010 | 0.014 | 0.014 | −0.08 |
+| Camera | −0.14 | −0.17 | 0.021 | 0.030 | 0.030 | −0.14 |
+| Video Games | −0.19 | −0.23 | 0.035 | 0.058 | 0.059 | −0.17 |
+| Watches | −0.13 | −0.15 | 0.017 | 0.024 | 0.024 | −0.15 |
+
+- **There is a relationship, but it is weak and not linear.** Higher-star reviews are shorter on average
+  (r = −0.09 to −0.19; all significant with millions of reviews), yet star explains only 1–6% of the
+  variation in length.
+- **The shape is an inverted U.** Two-star reviews are longest, five-star reviews shortest, and one-star
+  reviews in between. A quadratic curve explains 14–65% more than a straight line and almost reaches the
+  maximum any function of star can explain (star as 5 categories). The fitted peak is at 1.8–2.5 stars.
+- **It holds within the same product** (within-product r = −0.08 to −0.17), so it is not driven by
+  differences between products.
+- **The ≥ 5-vote sample reverses the sign.** There r is positive (+0.06 to +0.24) in 9 categories and
+  −0.02 in Mobile Apps: reviews that collect many votes tend to be long and detailed regardless of stars.
+  Conclusions about length and stars should therefore use all reviews. This is also why star is treated
+  as a categorical variable in every model.
+
+### 4.6 Adding category to a pooled model
+
+All 10 categories pooled into one model (2.94 M reviews, same variables and weights; 1 CHTC job,
+256 s, 6.1 GB memory, 4.5 GB disk). Models are compared on held-out products (20%).
+
+| Model | Parameters | Held-out weighted R² |
+|---|---|---|
+| WLS, no category (M0) | 13 | 0.249 |
+| WLS + category (M1) | 22 | 0.316 |
+| WLS + category + category × length + category × low star (M2) | 41 | 0.324 |
+| Gradient boosting, no category | – | 0.280 |
+| Gradient boosting + category | – | **0.379** |
+
+![Category R2](fig12_category_r2.png)
+
+![Category effects](fig11_category_effects.png)
+
+- **Category matters a lot.** Adding it raises held-out R² by 0.07 in WLS and by 0.10 in gradient
+  boosting. Its terms are highly significant (Wald χ² = 19,750, df = 9, p < 0.001 in M1).
+- **Category baselines** (M1, vs. PC, holding stars, length, credibility and time fixed):
+  - higher in Pet Products (+0.11), Mobile Apps (+0.11), Shoes (+0.09), Toys (+0.07), Watches (+0.06),
+    Electronics (+0.02) and Camera (+0.01);
+  - lower in Video Games (−0.12) and Digital Video Download (−0.14).
+- **Effects also differ by category.** Category × length is significant (χ² = 2,325, df = 9,
+  p < 0.001), matching the per-category models. The category × low-star test (df = 10) is only
+  indicative, because one of those terms overlaps with the star dummies.
+- **Ignoring category biases other coefficients.**
+  - Verified purchase drops from 0.059 (M0) to 0.032 (M1), so about half of the pooled "verified" effect
+    reflects which categories have more verified reviews.
+  - Length rises from 0.141 to 0.165, and Vine from −0.051 to −0.074.
+- **This supports fitting each category separately** (Sections 4.1–4.4), which lets every effect
+  differ by category.
+
+
+
+## 5.Conclusion and Weaknesses
+**Concusion**
+- Star rating has the greatest impact. When other conditions are held constant, the helpfulness ratio for 1-star reviews is 0.15–0.36 lower than that for 5-star reviews, and for 2-star   reviews it is 0.10–0.29 lower. Readers tend to favor positive reviews. Longer comments are more helpful. For every tenfold increase in length, the helpfulness ratio rises by 0.07–0.24. The effect is strongest in Video Games and Camera categories, and weakest in Mobile Apps. Credibility has an influence, but it is relatively small. Verified reviews show a 0.02–0.07 increase, while Vine reviews show a 0.04–0.15 decrease. Time itself plays a minor role. The decline in the helpfulness ratio after 2012 mainly stems from changes in the composition of reviews (an increase in short and low-star reviews). After mid-2014, length and verification status became more important. Model performance: Gradient boosting performed best in 9 out of 10 categories (R² = 0.26–0.43), indicating that the effects of length and star rating are not simply linear. Mobile Apps were difficult to predict across all models (R² ≤ 0.14) because reviews there are generally very short, making length unable to distinguish quality effectively.
+
+
+**Weakness**
 - **Selection.** Only reviews with ≥ 5 votes are modeled, and the share of reviews receiving any vote fell
   from 93% (2005) to 27% (2015; YJ). Results describe voted reviews, not all reviews.
 - **Uncertainty is understated in places.** GLM SEs are not product-clustered, and with ~0.5 M reviews

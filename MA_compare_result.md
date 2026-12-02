@@ -127,3 +127,21 @@ This matches CD's finding of an inverted U.
 - The ≥3/≥3 product sample covers 52–93% of reviews in most categories but only 13% in Shoes, where most products have few reviews.
 
 **Resources.** Each summary job read one 0.14–1.1 GB file and used 16–161 s and 0.75–5.1 GB peak memory, so the request was lowered from 10 GB to 7 GB after this run. The 50 bootstrap jobs each took under a minute. The whole DAG finished about 16 minutes after submission (21:39 to 21:55), including queueing.
+
+## Category and review length (CHTC run, 2026-12-01)
+
+Does review length depend on product category? Code and results are in [`MA_category_length/`](MA_category_length/) (`condor_submit_dag catlen.dag`). Ten jobs, one per category (3–26 s and ≤ 0.75 GB each), plus one aggregation job split the variance of log10(review length) over all 35.5 M reviews.
+
+| Explained by | η² (share of variance) |
+|---|---|
+| Category | 4.4% |
+| Star rating, within category | 2.7% |
+| Product (includes category) | 31.4%* |
+
+- Length does differ by category: the median runs from 113 (Digital Video Download) to 209 (Video Games), consistent with LS's Kruskal–Wallis test. But category explains only 4.4% of the variance; most of the variation is between individual reviews.
+- η² measures a share of variance, not whether an effect exists: star rating also explains only 2.7%, yet low-star reviews are consistently longer than high-star reviews of the same product (Results above).
+- *Products with one or two reviews explain their own length almost fully, so the product share is overstated (Shoes: 52.8%).
+
+![Variance explained](MA_category_length/results/fig_catlen_eta2.png)
+
+![Length by category](MA_category_length/results/fig_catlen_by_category.png)
