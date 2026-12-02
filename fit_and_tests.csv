@@ -1,0 +1,19 @@
+model,n_reviews,n_products,n_params,R2,adj_R2,rmse
+"Full, Cal weights (main)",11401481,2927941,193,0.31212,0.31211,0.2325
+"No interactions, Cal weights",11401481,2927941,48,0.29543,0.29543,0.2353
+"Full, unweighted",11401481,2927941,193,0.3117,0.31169,0.23216
+"No interactions, unweighted",11401481,2927941,48,0.29573,0.29573,0.23483
+
+weights,test,terms,df,statistic,p_value
+cal_weights,partial_F_full_vs_no_interactions,all interactions,145.0,1907.37,0.0
+cal_weights,adj_R2_gain,full minus no interactions,,0.016678,
+cal_weights,cluster_Wald,all interactions,145.0,46923.6,0.0
+cal_weights,cluster_Wald,star_x_category,140.0,37419.9,0.0
+cal_weights,cluster_Wald,star_x_length,4.0,6905.28,0.0
+cal_weights,cluster_Wald,length_x_post2014,1.0,771.689,7.719999999999999e-170
+none,partial_F_full_vs_no_interactions,all interactions,145.0,1824.86,0.0
+none,adj_R2_gain,full minus no interactions,,0.015965,
+none,cluster_Wald,all interactions,145.0,40632.4,0.0
+none,cluster_Wald,star_x_category,140.0,34380.9,0.0
+none,cluster_Wald,star_x_length,4.0,7101.35,0.0
+none,cluster_Wald,length_x_post2014,1.0,358.726,5.33e-80
