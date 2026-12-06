@@ -1,5 +1,5 @@
 ---
-title: "What Drives the Helpfulness Ratio of Amazon Reviews? Review Length and Rating Dynamics Across Categories"
+title: "What Drives the Helpfulness Ratio of Amazon Reviews?"
 subtitle: "STAT 405/605 Final Project Report (Group 05)"
 author: "Andy Chao, Calvin Draves, Liya Shi, Qianhui Ma, Yuheng Mao, Yuzhen Jiang"
 
@@ -27,32 +27,65 @@ We processed the 22 GB dataset (before data cleaning is about 55GB) on UW–Madi
 Star rating has the largest effect—1-star reviews score 0.297 lower than 5-star reviews in our Books baseline—though this penalty varies sharply by category. Added length helps critical 1- and 3-star reviews most, verified purchases gain +0.035, and free-product Vine reviews drop -0.077. Because votes reward agreement, buyers should read detailed critical reviews and reviewers should add detail when critical. Below, we detail our data, computation, results, weaknesses, and conclusions.
 
 ## Data, Variables, and Cleaning
-
-Using the Kaggle Amazon US Customer Reviews dataset mentioned before. Cleaning removed malformed records and restricted modeling to reviews with at least five total votes. Our outcome is the helpfulness ratio (helpful votes divided by total votes). Predictors span review: 
+Cleaning removed malformed records and restricted modeling to reviews with at least five total votes. Our outcome is the helpfulness ratio (helpful votes divided by total votes). Predictors span review: 
 
 - traits (star rating relative to 5 stars, log10 character length)
 - credibility (Verified Purchase, Amazon Vine)
 - product context (category, log10 review count)
-- time seires (trend since 2010, post-2014 indicator, and post-2014 slope). 
+- time series (trend since 2010, post-2014 indicator, and post-2014 slope). 
 
-Median review length declined from roughly 600 to 180 characters by early 2014; after June 29, 2014, Amazon removed its 20-character minimum and very short reviews (<= 20 characters) surged from 0% to ~20% (Figure 1), requiring explicit post-2014 controls.
+Median review length declined from roughly 600 to 180 characters by early 2014; after June 29, 2014, Amazon removed its 20-character minimum and very short reviews (<= 20 characters) surged from 0% to ~20%, requiring explicit post-2014 controls.
 
 ## Statistical Computation
 
 All code is reproducible via:
 git clone https://github.com/Yuheng-Mao/STAT405-final-project.git
 
-We ran an HTCondor DAG on CHTC consisting of 36 parallel category jobs—each copying only its own cleaned file from /staging and deleting it before returning so no large data passes through learn—followed by one combine-and-fit job (37 jobs total). Typical worker jobs required [X] minutes runtime, [X] GB memory, and [X] GB disk space. To prioritize organic buyers, we weighted verified purchases at 1.5 (unverified 0.5) and halved weights for free-product Vine reviews (0.75 and 0.25). On held-out products across 10 popular categories (Figure 2), weighted least squares (WLS) and weighted binomial GLM achieved nearly identical out-of-sample weighted R^2 (0.14–0.39, peaking in Digital Video Download at 0.39 and PC at 0.32), trailing gradient boosting by only 0.03–0.07 while remaining directly interpretable.
-
-![](https://github.com/Yuheng-Mao/STAT405-final-project/blob/main/AC_modeling/fig10_length_star_r2.png?raw=true)
 
 ## Results and Weaknesses
 
-Table 1 summarizes key WLS coefficients relative to an average-length 5-star Books review (results are robust to weighting). Star rating exerts the largest effect (-0.297 for 1-star vs. 5-star), though the penalty varies sharply by category (-0.423 in Music vs. -0.019, non-significant, in Software). Each 10x increase in length boosts helpfulness far more for 3-star (+0.219) and 1-star (+0.191) reviews than for 5-star (+0.121) reviews. Verified purchases add +0.035, while Vine reviews drop -0.077.
+```{r}
+#| label: tbl-top10-summary
+#| tbl-cap: "Top 10 Product Categories: Volume, Star Rating, Length, and Helpfulness Ratio"
+library(knitr)
+
+top10_df <- data.frame(
+  Category = c("Wireless", "PC", "Apparel", "Health & Personal Care", "Beauty",
+               "Digital_Ebook_Purchase", "Video DVD", "Mobile_Apps", "Toys", "Sports"),
+  Total_Reviews = c(9002021, 6908554, 5906333, 5331449, 5115666,
+                    5101693, 5069140, 5033376, 4864249, 4850360),
+  Avg_Star = c(3.89, 4.09, 4.11, 4.16, 4.19, 4.24, 4.30, 3.98, 4.21, 4.23),
+  Mean_Length = c(259.15, 345.68, 178.83, 266.50, 253.17, 472.28, 591.58, 153.19, 254.55, 254.84),
+  Median_Length = c(223, 300, 181, 213, 217, 308, 370, 141, 229, 224),
+  Weighted_Help_Ratio = c(0.769, 0.757, 0.836, 0.768, 0.790, 0.709, 0.650, 0.767, 0.790, 0.788)
+)
+
+kable(top10_df, format.args = list(big.mark = ","))
+```
+
+![](AC_modeling/fig4_model_comparison.png)
+
+Comparing alternative model constructions, we selected Weighted Least Squares as our main model because it achieves comparable out-of-sample predictive accuracy across all 10 categories while offering direct linear interpretability and product-clustered standard errors.
+
+![](YJ_timeseries/figures/q6.png)
+![](MA_category_length/results/fig_catlen_by_category.png)
+
+$$
+\begin{aligned}
+Y \sim \; & \text{star} + \log_{10}(\text{length}) + \log(\text{total\_votes}) + \text{verified} + \text{vine} \\
+& + \text{trend} + \text{post2014} + \text{post2014\_slope} + \log(\text{review\_count}) + \text{interactions}
+\end{aligned}
+$$
+This credibility-weighted least squares (WLS) model predicts the helpfulness ratio $Y$ from review traits, reviewer credibility, longitudinal time controls (including the mid-2014 break, due to the Amazon policy change), product review volume, and interactions across category, star rating, length, and time,which are all significant. To prioritize organic buyers, we weighted verified purchases at 1.5 (unverified 0.5) and halved weights for free-product Amazon Vine reviews (0.75 and 0.25) across all model fits and $R^2$ evaluations.
+
+![](AC_modeling/fig9_length_by_star_voted.png)
+
+Key WLS coefficients relative to an average-length 5-star Books review (results are robust to weighting). Star rating exerts the largest effect (-0.297 for 1-star vs. 5-star), though the penalty varies sharply by category (-0.423 in Music vs. -0.019, non-significant, in Software). Each 10x increase in length boosts helpfulness far more for 3-star (+0.219) and 1-star (+0.191) reviews than for 5-star (+0.121) reviews. Verified purchases add +0.035, while Vine reviews drop -0.077.
 
 Key weaknesses include observational confounding (associations, not causal effects), right-censoring of late-2015 reviews with less time to accumulate five votes, and using character length rather than semantic content to measure review quality.
 
 ## Conclusion and Application
+Helpfulness voting strongly rewards agreement, meaning "most helpful" reviews lean positive and warrant caution. Practically, buyers should read detailed 1–3 star reviews—which earn votes despite the star penalty—benchmark ratings against category averages, and favor verified purchases over Vine reviews. Conversely, critical reviewers gain the largest helpfulness payoff by adding concrete detail, especially in categories like Music and Books where the 1-star penalty is steepest. Future work should incorporate NLP readability and sentiment features while controlling for review display rank and vote-accumulation time.
 
 ## Contribution
 ```{r}
