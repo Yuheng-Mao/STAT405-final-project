@@ -1,0 +1,15 @@
+# MA within-product pipeline:  condor_submit_dag pipeline.dag
+#
+#   summarize (10 jobs, one per category, data from /staging)
+#        |  product-level sums  ->  products/<cat>_products.csv.gz
+#        V
+#   boot      (50 jobs = 10 categories x 5 shards x 200 product-level resamples)
+#        |  results/<cat>_boot_<shard>.csv
+#        V
+#   agg       (1 job: CIs, figures, results_summary.md -> final_results.tar.gz)
+JOB summarize summarize.sub
+JOB boot      bootstrap.sub
+JOB agg       aggregate.sub
+SCRIPT PRE summarize prepare.sh
+PARENT summarize CHILD boot
+PARENT boot      CHILD agg

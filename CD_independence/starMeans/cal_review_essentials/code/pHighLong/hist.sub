@@ -1,0 +1,21 @@
+# One job per TSV in fileList: lengthHist.sh -> <file>.hist
+
+log    =    log/hist_$(Cluster)_$(Process).log
+error  =  error/hist_$(Cluster)_$(Process).err
+output = output/hist_$(Cluster)_$(Process).out
+
+universe = vanilla
+requirements = (HasCHTCStaging == true)
+
+executable = ./lengthHist.sh
+arguments  = $(file)
+
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = $(file)
+
+request_cpus   = 1
+request_memory = 1GB
+request_disk   = 6GB
+
+queue file from fileList

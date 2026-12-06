@@ -1,0 +1,27 @@
+# final.dag -- the last batch of analyses for the buyers / reviewers / sellers slides.
+# Run with:  condor_submit_dag final.dag
+#
+#              pre.sh (each node; writes groupList, one line per category,
+#                      multilingual file excluded)
+#                 |                         |
+#                 V                         V
+#            final.sub                 burst.sub      one job per category each
+#      (final.sh -> <group>.final)  (burst.sh -> <group>.burst)
+#                 |                         |
+#                 V                         V
+#            finalPost.sh             burstPost.sh
+#      -> starHelp.csv, stability.csv,  -> burst*.csv
+#         snapshot.csv, launch.csv, ...
+#
+# The two nodes don't depend on each other; one failing doesn't stop the other.
+# burst.sh / burstPost.sh are the consumer job's scripts, unchanged; they are
+# rerun only so the burst numbers also leave out the multilingual file.
+
+job final final.sub
+job burst burst.sub
+
+script pre final pre.sh
+script pre burst pre.sh
+
+script post final finalPost.sh
+script post burst burstPost.sh

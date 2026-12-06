@@ -1,0 +1,30 @@
+# burst.sub -- (7) review bursts and later ratings
+# One job per category in groupList (written by pre.sh). Each line of groupList
+# is "<group> <file1>,<file2>,...": $(group) gets the name and $(files) gets
+# the rest of the line (all the TSVs of that category, comma separated).
+# Each job runs burst.sh and returns <group>.burst
+
+log    =    log/burst_$(Cluster)_$(Process).log
+error  =  error/burst_$(Cluster)_$(Process).err
+output = output/burst_$(Cluster)_$(Process).out
+
+universe = vanilla
+
+# Needed because groupList holds file:///staging/... paths (see pre.sh).
+requirements = (HasCHTCStaging == true)
+
+executable = ./burst.sh
+arguments  = $(group)
+
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = $(files)
+
+# First run: generous guesses. Afterward, replace with the usage at the
+# bottom of the log/burst_*.log files plus a little (like HW4 3(b)).
+# request_disk must hold all of a category's TSVs plus a sorted copy of a few columns.
+request_cpus   = 1
+request_memory = 2GB
+request_disk   = 12GB
+
+queue group, files from groupList

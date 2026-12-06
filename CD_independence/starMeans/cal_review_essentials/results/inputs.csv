@@ -1,0 +1,68 @@
+kind,file,category_or_reason,n_rows
+dropped,amazon_reviews_us_Apparel_v1_00.tsv,length,776
+dropped,amazon_reviews_us_Automotive_v1_00.tsv,length,511
+dropped,amazon_reviews_us_Baby_v1_00.tsv,length,147
+dropped,amazon_reviews_us_Beauty_v1_00.tsv,length,362
+dropped,amazon_reviews_us_Camera_v1_00.tsv,length,67
+dropped,amazon_reviews_us_Digital_Music_Purchase_v1_00.tsv,length,46
+dropped,amazon_reviews_us_Digital_Video_Download_v1_00.tsv,length,78
+dropped,amazon_reviews_us_Digital_Video_Games_v1_00.tsv,length,2
+dropped,amazon_reviews_us_Electronics_v1_00.tsv,length,86
+dropped,amazon_reviews_us_Furniture_v1_00.tsv,length,103
+dropped,amazon_reviews_us_Gift_Card_v1_00.tsv,length,1
+dropped,amazon_reviews_us_Grocery_v1_00.tsv,length,65
+dropped,amazon_reviews_us_Health_Personal_Care_v1_00.tsv,length,163
+dropped,amazon_reviews_us_Major_Appliances_v1_00.tsv,length,7
+dropped,amazon_reviews_us_Mobile_Apps_v1_00.tsv,length,67
+dropped,amazon_reviews_us_Mobile_Electronics_v1_00.tsv,length,1
+dropped,amazon_reviews_us_Music_v1_00.tsv,length,29
+dropped,amazon_reviews_us_Musical_Instruments_v1_00.tsv,length,53
+dropped,amazon_reviews_us_Office_Products_v1_00.tsv,length,80
+dropped,amazon_reviews_us_Outdoors_v1_00.tsv,length,129
+dropped,amazon_reviews_us_PC_v1_00.tsv,length,190
+dropped,amazon_reviews_us_Pet_Products_v1_00.tsv,length,216
+dropped,amazon_reviews_us_Shoes_v1_00.tsv,length,433
+dropped,amazon_reviews_us_Software_v1_00.tsv,length,1
+dropped,amazon_reviews_us_Sports_v1_00.tsv,length,322
+dropped,amazon_reviews_us_Tools_v1_00.tsv,length,47
+dropped,amazon_reviews_us_Toys_v1_00.tsv,length,371
+dropped,amazon_reviews_us_Video_DVD_v1_00.tsv,length,26
+dropped,amazon_reviews_us_Video_Games_v1_00.tsv,length,51
+dropped,amazon_reviews_us_Watches_v1_00.tsv,length,148
+dropped,amazon_reviews_us_Wireless_v1_00.tsv,length,531
+kept,amazon_reviews_us_Apparel_v1_00.tsv,Apparel,5905557
+kept,amazon_reviews_us_Automotive_v1_00.tsv,Automotive,3514431
+kept,amazon_reviews_us_Baby_v1_00.tsv,Baby,1752785
+kept,amazon_reviews_us_Beauty_v1_00.tsv,Beauty,5115304
+kept,amazon_reviews_us_Books_v1_02.tsv,Books,3105520
+kept,amazon_reviews_us_Camera_v1_00.tsv,Camera,1801907
+kept,amazon_reviews_us_Digital_Ebook_Purchase_v1_01.tsv,Digital_Ebook_Purchase,5101693
+kept,amazon_reviews_us_Digital_Music_Purchase_v1_00.tsv,Digital_Music_Purchase,1688838
+kept,amazon_reviews_us_Digital_Software_v1_00.tsv,Digital_Software,102084
+kept,amazon_reviews_us_Digital_Video_Download_v1_00.tsv,Digital_Video_Download,4057069
+kept,amazon_reviews_us_Digital_Video_Games_v1_00.tsv,Digital_Video_Games,145429
+kept,amazon_reviews_us_Electronics_v1_00.tsv,Electronics,3093783
+kept,amazon_reviews_us_Furniture_v1_00.tsv,Furniture,792010
+kept,amazon_reviews_us_Gift_Card_v1_00.tsv,Gift Card,149085
+kept,amazon_reviews_us_Grocery_v1_00.tsv,Grocery,2402393
+kept,amazon_reviews_us_Health_Personal_Care_v1_00.tsv,Health & Personal Care,5331286
+kept,amazon_reviews_us_Major_Appliances_v1_00.tsv,Major Appliances,96894
+kept,amazon_reviews_us_Mobile_Apps_v1_00.tsv,Mobile_Apps,5033309
+kept,amazon_reviews_us_Mobile_Electronics_v1_00.tsv,Mobile_Electronics,104974
+kept,amazon_reviews_us_Music_v1_00.tsv,Music,4751548
+kept,amazon_reviews_us_Musical_Instruments_v1_00.tsv,Musical Instruments,904712
+kept,amazon_reviews_us_Office_Products_v1_00.tsv,Office Products,2642354
+kept,amazon_reviews_us_Outdoors_v1_00.tsv,Outdoors,2302272
+kept,amazon_reviews_us_PC_v1_00.tsv,PC,6908364
+kept,amazon_reviews_us_Personal_Care_Appliances_v1_00.tsv,Personal_Care_Appliances,85981
+kept,amazon_reviews_us_Pet_Products_v1_00.tsv,Pet Products,2643403
+kept,amazon_reviews_us_Shoes_v1_00.tsv,Shoes,4366483
+kept,amazon_reviews_us_Software_v1_00.tsv,Software,341930
+kept,amazon_reviews_us_Sports_v1_00.tsv,Sports,4850038
+kept,amazon_reviews_us_Tools_v1_00.tsv,Tools,1741053
+kept,amazon_reviews_us_Toys_v1_00.tsv,Toys,4863878
+kept,amazon_reviews_us_Video_DVD_v1_00.tsv,Video DVD,5069114
+kept,amazon_reviews_us_Video_Games_v1_00.tsv,Video Games,1785946
+kept,amazon_reviews_us_Video_v1_00.tsv,Video,380604
+kept,amazon_reviews_us_Watches_v1_00.tsv,Watches,960724
+kept,amazon_reviews_us_Wireless_v1_00.tsv,Wireless,9001490

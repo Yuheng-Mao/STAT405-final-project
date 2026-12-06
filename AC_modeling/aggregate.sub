@@ -1,0 +1,19 @@
+# 1 job after all fits finish: combine tables, draw figures
+universe        = container
+container_image = docker://quay.io/jupyter/scipy-notebook:python-3.11
+
+executable      = aggregate.sh
+transfer_input_files    = aggregate.py, categories.txt, PC_results.tar.gz, Mobile_Apps_results.tar.gz, Toys_results.tar.gz, Shoes_results.tar.gz, Digital_Video_Download_results.tar.gz, Electronics_results.tar.gz, Pet_Products_results.tar.gz, Camera_results.tar.gz, Video_Games_results.tar.gz, Watches_results.tar.gz
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_output_files   = final_results.tar.gz
+
+log    = logs/aggregate.log
+output = logs/aggregate.out
+error  = logs/aggregate.err
+
+request_cpus   = 1
+request_memory = 4GB
+request_disk   = 2GB
+
+queue

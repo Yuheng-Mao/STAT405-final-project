@@ -1,0 +1,28 @@
+# Stage 1: 10 parallel jobs, one per category in categories.txt.
+# Each job gets the group's cleaned TSV straight from /staging (file://, never via learn),
+# writes product-level sums + fixed-effects fits, and returns two small files.
+universe        = container
+container_image = docker://quay.io/jupyter/scipy-notebook:python-3.11
+requirements    = (Target.HasCHTCStaging == true)
+
+data_dir        = /staging/groups/stat605_group05/cleaned_dataset
+executable      = run_summarize.sh
+arguments       = $(category)
+transfer_input_files    = summarize_products.py, file://$(data_dir)/amazon_reviews_us_$(category)_v1_00.tsv
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_output_files   = out_$(category).tar.gz, $(category)_products.csv.gz
+transfer_output_remaps  = "out_$(category).tar.gz = results/out_$(category).tar.gz; $(category)_products.csv.gz = products/$(category)_products.csv.gz"
+
+log    = logs/summarize_$(category).log
+output = logs/summarize_$(category).out
+error  = logs/summarize_$(category).err
+
+# keeps every review (not only voted ones), so more memory than AC's fits;
+# first run: peak 0.75-5.1 GB (PC largest), 16-161 s per category
+request_cpus   = 1
+request_memory = 7GB
+request_disk   = 5GB
+
+max_retries = 1
+queue category from categories.txt

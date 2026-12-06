@@ -1,0 +1,194 @@
+term,estimate,clustered_SE,CI_low,CI_high,p_value,unweighted_estimate
+"Intercept (Books, 5★, mean length, unverified, non-Vine, Jan 1995, pre-2014, 1 vote, 1 review)",0.786,0.0012,0.7836,0.7884,<1e-300,0.8112
+"1★ vs 5★ (Books, mean length)",-0.297,0.0028,-0.3025,-0.2915,<1e-300,-0.2915
+"2★ vs 5★ (Books, mean length)",-0.2389,0.0015,-0.2419,-0.2358,<1e-300,-0.2325
+"3★ vs 5★ (Books, mean length)",-0.1841,0.0011,-0.1863,-0.182,<1e-300,-0.1787
+"4★ vs 5★ (Books, mean length)",-0.0387,0.0006,-0.0399,-0.0374,<1e-300,-0.0392
+"log10(length): per 10× longer (5★ review, before July 2014)",0.1212,0.0011,0.1191,0.1233,<1e-300,0.1381
+Verified purchase,0.0352,0.0005,0.0342,0.0362,<1e-300,0.0378
+Vine reviewer,-0.0766,0.002,-0.0805,-0.0727,<1e-300,-0.0768
+Trend per year (before July 2014),-0.0029,0.0001,-0.0031,-0.0027,4.45e-248,-0.0033
+Jump at July 2014,0.0103,0.0008,0.0086,0.0119,1.12e-33,0.0125
+Change in yearly trend after July 2014,0.0258,0.0011,0.0237,0.028,1.3e-118,0.0204
+log(product review count),-0.0164,0.0005,-0.0174,-0.0154,2.35e-246,-0.0178
+log(total votes) (control only: part of y),0.0243,0.0003,0.0237,0.0249,<1e-300,0.0195
+Length × post-2014: extra payoff per 10× longer after July 2014,0.0274,0.001,0.0255,0.0293,7.72e-170,0.0178
+1★ × length: extra payoff per 10× longer vs 5★,0.0698,0.0013,0.0672,0.0725,<1e-300,0.0478
+2★ × length: extra payoff per 10× longer vs 5★,0.0815,0.0014,0.0788,0.0843,<1e-300,0.0596
+3★ × length: extra payoff per 10× longer vs 5★,0.0977,0.0012,0.0953,0.1,<1e-300,0.0826
+4★ × length: extra payoff per 10× longer vs 5★,0.0184,0.0008,0.0168,0.0199,3.45e-116,0.0168
+"Category: Apparel vs Books (5★ reviews, mean length)",0.1138,0.0013,0.1113,0.1162,<1e-300,0.1176
+"Category: Automotive vs Books (5★ reviews, mean length)",0.1057,0.0016,0.1025,0.1088,<1e-300,0.109
+"Category: Baby vs Books (5★ reviews, mean length)",0.0641,0.002,0.0601,0.068,3.75e-225,0.0777
+"Category: Beauty vs Books (5★ reviews, mean length)",0.0885,0.0018,0.0851,0.0919,<1e-300,0.0939
+"Category: Camera vs Books (5★ reviews, mean length)",0.059,0.002,0.055,0.063,3.17e-187,0.0642
+"Category: Digital Ebook Purchase vs Books (5★ reviews, mean length)",0.0189,0.0082,0.0029,0.0349,0.0204,0.0269
+"Category: Digital Music Purchase vs Books (5★ reviews, mean length)",0.0463,0.003,0.0405,0.0521,4.4e-55,0.0535
+"Category: Digital Software vs Books (5★ reviews, mean length)",-0.0952,0.07,-0.2323,0.0419,0.174,-0.1058
+"Category: Digital Video Download vs Books (5★ reviews, mean length)",-0.0226,0.0038,-0.0301,-0.0151,3.03e-09,-0.0093
+"Category: Digital Video Games vs Books (5★ reviews, mean length)",-0.1022,0.0246,-0.1504,-0.054,3.22e-05,-0.0892
+"Category: Electronics vs Books (5★ reviews, mean length)",0.0661,0.0023,0.0616,0.0707,2.37e-179,0.0638
+"Category: Furniture vs Books (5★ reviews, mean length)",0.1279,0.0018,0.1243,0.1315,<1e-300,0.1321
+"Category: Gift Card vs Books (5★ reviews, mean length)",0.0706,0.0136,0.0439,0.0972,2.11e-07,0.0739
+"Category: Grocery vs Books (5★ reviews, mean length)",0.1209,0.0018,0.1175,0.1244,<1e-300,0.1254
+"Category: Health & Personal Care vs Books (5★ reviews, mean length)",0.0701,0.0018,0.0666,0.0737,<1e-300,0.076
+"Category: Major Appliances vs Books (5★ reviews, mean length)",0.0519,0.0047,0.0427,0.0611,2.32e-28,0.0598
+"Category: Mobile Apps vs Books (5★ reviews, mean length)",0.1011,0.0032,0.0948,0.1073,1.19e-221,0.1124
+"Category: Mobile Electronics vs Books (5★ reviews, mean length)",0.0551,0.006,0.0434,0.0669,4.58e-20,0.0563
+"Category: Music vs Books (5★ reviews, mean length)",0.0268,0.0012,0.0245,0.0291,7.23e-111,0.0279
+"Category: Musical Instruments vs Books (5★ reviews, mean length)",0.077,0.0016,0.0738,0.0802,<1e-300,0.0802
+"Category: Office Products vs Books (5★ reviews, mean length)",0.1261,0.0017,0.1227,0.1295,<1e-300,0.1267
+"Category: Outdoors vs Books (5★ reviews, mean length)",0.0875,0.0015,0.0845,0.0905,<1e-300,0.0926
+"Category: PC vs Books (5★ reviews, mean length)",0.0726,0.0025,0.0678,0.0774,4.73e-190,0.073
+"Category: Personal Care Appliances vs Books (5★ reviews, mean length)",0.0845,0.0035,0.0777,0.0913,4.74e-131,0.0875
+"Category: Pet Products vs Books (5★ reviews, mean length)",0.1361,0.0018,0.1325,0.1396,<1e-300,0.141
+"Category: Shoes vs Books (5★ reviews, mean length)",0.1029,0.0013,0.1004,0.1053,<1e-300,0.1071
+"Category: Software vs Books (5★ reviews, mean length)",-0.0258,0.0132,-0.0516,0.0,0.0503,-0.0148
+"Category: Sports vs Books (5★ reviews, mean length)",0.0832,0.0015,0.0803,0.086,<1e-300,0.0866
+"Category: Tools vs Books (5★ reviews, mean length)",0.0912,0.0017,0.088,0.0945,<1e-300,0.0955
+"Category: Toys vs Books (5★ reviews, mean length)",0.1012,0.0015,0.0982,0.1041,<1e-300,0.105
+"Category: Video vs Books (5★ reviews, mean length)",-0.0021,0.0017,-0.0055,0.0012,0.215,-0.0062
+"Category: Video DVD vs Books (5★ reviews, mean length)",-0.026,0.002,-0.0298,-0.0221,1.51e-39,-0.0301
+"Category: Video Games vs Books (5★ reviews, mean length)",-0.0957,0.0055,-0.1066,-0.0849,9.88e-67,-0.0919
+"Category: Watches vs Books (5★ reviews, mean length)",0.0995,0.0019,0.0957,0.1032,<1e-300,0.0974
+"Category: Wireless vs Books (5★ reviews, mean length)",0.09,0.0019,0.0863,0.0937,<1e-300,0.0903
+"1★ × Music (interaction, vs Books)",-0.126,,,,,
+"2★ × Music (interaction, vs Books)",-0.157,,,,,
+"3★ × Music (interaction, vs Books)",-0.12,,,,,
+"4★ × Music (interaction, vs Books)",-0.029,,,,,
+"1★ × Digital Music Purchase (interaction, vs Books)",-0.094,,,,,
+"2★ × Digital Music Purchase (interaction, vs Books)",-0.141,,,,,
+"3★ × Digital Music Purchase (interaction, vs Books)",-0.124,,,,,
+"4★ × Digital Music Purchase (interaction, vs Books)",-0.04,,,,,
+"1★ × Video (interaction, vs Books)",-0.085,,,,,
+"2★ × Video (interaction, vs Books)",-0.109,,,,,
+"3★ × Video (interaction, vs Books)",-0.04,,,,,
+"4★ × Video (interaction, vs Books)",-0.001,,,,,
+"1★ × Digital Video Download (interaction, vs Books)",-0.031,,,,,
+"2★ × Digital Video Download (interaction, vs Books)",-0.031,,,,,
+"3★ × Digital Video Download (interaction, vs Books)",-0.002,,,,,
+"4★ × Digital Video Download (interaction, vs Books)",0.023,,,,,
+"1★ × Video DVD (interaction, vs Books)",-0.025,,,,,
+"2★ × Video DVD (interaction, vs Books)",-0.039,,,,,
+"3★ × Video DVD (interaction, vs Books)",-0.014,,,,,
+"4★ × Video DVD (interaction, vs Books)",0.005,,,,,
+"1★ × Musical Instruments (interaction, vs Books)",-0.007,,,,,
+"2★ × Musical Instruments (interaction, vs Books)",-0.033,,,,,
+"3★ × Musical Instruments (interaction, vs Books)",-0.021,,,,,
+"4★ × Musical Instruments (interaction, vs Books)",0.002,,,,,
+"1★ × PC (interaction, vs Books)",0.034,,,,,
+"2★ × PC (interaction, vs Books)",-0.034,,,,,
+"3★ × PC (interaction, vs Books)",-0.049,,,,,
+"4★ × PC (interaction, vs Books)",-0.017,,,,,
+"1★ × Grocery (interaction, vs Books)",0.042,,,,,
+"2★ × Grocery (interaction, vs Books)",0.019,,,,,
+"3★ × Grocery (interaction, vs Books)",0.012,,,,,
+"4★ × Grocery (interaction, vs Books)",-0.008,,,,,
+"1★ × Watches (interaction, vs Books)",0.061,,,,,
+"2★ × Watches (interaction, vs Books)",0.02,,,,,
+"3★ × Watches (interaction, vs Books)",0.019,,,,,
+"4★ × Watches (interaction, vs Books)",0.002,,,,,
+"1★ × Outdoors (interaction, vs Books)",0.065,,,,,
+"2★ × Outdoors (interaction, vs Books)",0.035,,,,,
+"3★ × Outdoors (interaction, vs Books)",0.022,,,,,
+"4★ × Outdoors (interaction, vs Books)",0.006,,,,,
+"1★ × Camera (interaction, vs Books)",0.073,,,,,
+"2★ × Camera (interaction, vs Books)",0.02,,,,,
+"3★ × Camera (interaction, vs Books)",0.002,,,,,
+"4★ × Camera (interaction, vs Books)",0.003,,,,,
+"1★ × Digital Video Games (interaction, vs Books)",0.075,,,,,
+"2★ × Digital Video Games (interaction, vs Books)",0.066,,,,,
+"3★ × Digital Video Games (interaction, vs Books)",0.08,,,,,
+"4★ × Digital Video Games (interaction, vs Books)",0.046,,,,,
+"1★ × Sports (interaction, vs Books)",0.075,,,,,
+"2★ × Sports (interaction, vs Books)",0.045,,,,,
+"3★ × Sports (interaction, vs Books)",0.04,,,,,
+"4★ × Sports (interaction, vs Books)",0.007,,,,,
+"1★ × Digital Ebook Purchase (interaction, vs Books)",0.08,,,,,
+"2★ × Digital Ebook Purchase (interaction, vs Books)",0.059,,,,,
+"3★ × Digital Ebook Purchase (interaction, vs Books)",0.052,,,,,
+"4★ × Digital Ebook Purchase (interaction, vs Books)",0.025,,,,,
+"1★ × Electronics (interaction, vs Books)",0.082,,,,,
+"2★ × Electronics (interaction, vs Books)",0.027,,,,,
+"3★ × Electronics (interaction, vs Books)",0.012,,,,,
+"4★ × Electronics (interaction, vs Books)",0.009,,,,,
+"1★ × Tools (interaction, vs Books)",0.087,,,,,
+"2★ × Tools (interaction, vs Books)",0.045,,,,,
+"3★ × Tools (interaction, vs Books)",0.03,,,,,
+"4★ × Tools (interaction, vs Books)",0.0,,,,,
+"1★ × Automotive (interaction, vs Books)",0.088,,,,,
+"2★ × Automotive (interaction, vs Books)",0.059,,,,,
+"3★ × Automotive (interaction, vs Books)",0.037,,,,,
+"4★ × Automotive (interaction, vs Books)",0.002,,,,,
+"1★ × Toys (interaction, vs Books)",0.089,,,,,
+"2★ × Toys (interaction, vs Books)",0.068,,,,,
+"3★ × Toys (interaction, vs Books)",0.052,,,,,
+"4★ × Toys (interaction, vs Books)",0.009,,,,,
+"1★ × Health & Personal Care (interaction, vs Books)",0.094,,,,,
+"2★ × Health & Personal Care (interaction, vs Books)",0.044,,,,,
+"3★ × Health & Personal Care (interaction, vs Books)",0.026,,,,,
+"4★ × Health & Personal Care (interaction, vs Books)",-0.004,,,,,
+"1★ × Shoes (interaction, vs Books)",0.099,,,,,
+"2★ × Shoes (interaction, vs Books)",0.112,,,,,
+"3★ × Shoes (interaction, vs Books)",0.101,,,,,
+"4★ × Shoes (interaction, vs Books)",0.016,,,,,
+"1★ × Personal Care Appliances (interaction, vs Books)",0.109,,,,,
+"2★ × Personal Care Appliances (interaction, vs Books)",0.073,,,,,
+"3★ × Personal Care Appliances (interaction, vs Books)",0.07,,,,,
+"4★ × Personal Care Appliances (interaction, vs Books)",0.016,,,,,
+"1★ × Pet Products (interaction, vs Books)",0.11,,,,,
+"2★ × Pet Products (interaction, vs Books)",0.082,,,,,
+"3★ × Pet Products (interaction, vs Books)",0.07,,,,,
+"4★ × Pet Products (interaction, vs Books)",0.01,,,,,
+"1★ × Video Games (interaction, vs Books)",0.11,,,,,
+"2★ × Video Games (interaction, vs Books)",0.062,,,,,
+"3★ × Video Games (interaction, vs Books)",0.04,,,,,
+"4★ × Video Games (interaction, vs Books)",0.029,,,,,
+"1★ × Wireless (interaction, vs Books)",0.111,,,,,
+"2★ × Wireless (interaction, vs Books)",0.048,,,,,
+"3★ × Wireless (interaction, vs Books)",0.041,,,,,
+"4★ × Wireless (interaction, vs Books)",0.004,,,,,
+"1★ × Baby (interaction, vs Books)",0.112,,,,,
+"2★ × Baby (interaction, vs Books)",0.084,,,,,
+"3★ × Baby (interaction, vs Books)",0.065,,,,,
+"4★ × Baby (interaction, vs Books)",0.004,,,,,
+"1★ × Mobile Electronics (interaction, vs Books)",0.117,,,,,
+"2★ × Mobile Electronics (interaction, vs Books)",0.072,,,,,
+"3★ × Mobile Electronics (interaction, vs Books)",0.078,,,,,
+"4★ × Mobile Electronics (interaction, vs Books)",0.031,,,,,
+"1★ × Office Products (interaction, vs Books)",0.118,,,,,
+"2★ × Office Products (interaction, vs Books)",0.087,,,,,
+"3★ × Office Products (interaction, vs Books)",0.062,,,,,
+"4★ × Office Products (interaction, vs Books)",0.01,,,,,
+"1★ × Beauty (interaction, vs Books)",0.131,,,,,
+"2★ × Beauty (interaction, vs Books)",0.078,,,,,
+"3★ × Beauty (interaction, vs Books)",0.062,,,,,
+"4★ × Beauty (interaction, vs Books)",0.003,,,,,
+"1★ × Furniture (interaction, vs Books)",0.153,,,,,
+"2★ × Furniture (interaction, vs Books)",0.125,,,,,
+"3★ × Furniture (interaction, vs Books)",0.101,,,,,
+"4★ × Furniture (interaction, vs Books)",0.015,,,,,
+"1★ × Mobile Apps (interaction, vs Books)",0.168,,,,,
+"2★ × Mobile Apps (interaction, vs Books)",0.148,,,,,
+"3★ × Mobile Apps (interaction, vs Books)",0.148,,,,,
+"4★ × Mobile Apps (interaction, vs Books)",0.031,,,,,
+"1★ × Apparel (interaction, vs Books)",0.174,,,,,
+"2★ × Apparel (interaction, vs Books)",0.165,,,,,
+"3★ × Apparel (interaction, vs Books)",0.135,,,,,
+"4★ × Apparel (interaction, vs Books)",0.025,,,,,
+"1★ × Major Appliances (interaction, vs Books)",0.208,,,,,
+"2★ × Major Appliances (interaction, vs Books)",0.138,,,,,
+"3★ × Major Appliances (interaction, vs Books)",0.092,,,,,
+"4★ × Major Appliances (interaction, vs Books)",0.024,,,,,
+"1★ × Gift Card (interaction, vs Books)",0.221,,,,,
+"2★ × Gift Card (interaction, vs Books)",0.209,,,,,
+"3★ × Gift Card (interaction, vs Books)",0.124,,,,,
+"4★ × Gift Card (interaction, vs Books)",0.048,,,,,
+"1★ × Software (interaction, vs Books)",0.278,,,,,
+"2★ × Software (interaction, vs Books)",0.219,,,,,
+"3★ × Software (interaction, vs Books)",0.156,,,,,
+"4★ × Software (interaction, vs Books)",0.056,,,,,
+"1★ × Digital Software (interaction, vs Books)",0.415,,,,,
+"2★ × Digital Software (interaction, vs Books)",0.345,,,,,
+"3★ × Digital Software (interaction, vs Books)",0.257,,,,,
+"4★ × Digital Software (interaction, vs Books)",0.111,,,,,

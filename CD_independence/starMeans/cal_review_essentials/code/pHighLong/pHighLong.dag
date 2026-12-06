@@ -1,0 +1,31 @@
+# pHighLong.dag -- P(high star | long review) per category, with a
+# product_parent cluster bootstrap. Run with:  condor_submit_dag pHighLong.dag
+#
+# (pre hist)   pre.sh         lists the cleaned TSVs in "fileList"
+#                 V
+# (job hist)   hist.sub       one lengthHist.sh per TSV -> <file>.hist
+#                             lines "category,review_length,count"
+#                 V
+# (post hist)  medians.sh     adds the histograms, finds each category's
+#                             median length -> "medians" (category,median)
+#                 V
+# (job boot)   boot.sub       one bootCounts.sh per TSV -> <file>.boot
+#                             counts of high/total for long and short reviews,
+#                             for the data (rep 0) and B Poisson bootstrap reps
+#                 V
+# (post boot)  post.sh        adds counts across files, computes P(high|long),
+#                             P(high|short), risk ratio and 95% percentile CIs
+#                             -> pHighLong.csv
+#
+# Definitions (change in bootCounts.sh / medians.sh if the group prefers others):
+#   high  = star_rating 4 or 5   (3 counts as not high)
+#   long  = review_length > the category's median word count (ties go to short)
+
+job hist hist.sub
+script pre  hist pre.sh
+script post hist medians.sh
+
+job boot boot.sub
+script post boot post.sh
+
+parent hist child boot

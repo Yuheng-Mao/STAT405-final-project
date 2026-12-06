@@ -1,0 +1,11 @@
+category,input,raw,valid,dedup,kept,n_train,n_test,n_products,input_gb,sec_download,sec_clean,sec_total,peak_mem_gb,min_votes,w_verified,w_vine
+PC,amazon_reviews_us_PC_v1_00.tsv,6908554,511761,511761,511761,401320,110441,94628,1.096,0,43,81,1.32,5,"1.5,0.5","0.5,1.0"
+Mobile_Apps,amazon_reviews_us_Mobile_Apps_v1_00.tsv,5033376,504841,504841,504841,404757,100084,39909,0.494,0,18,49,1.23,5,"1.5,0.5","0.5,1.0"
+Toys,amazon_reviews_us_Toys_v1_00.tsv,4864249,405943,405943,405943,325490,80453,120261,0.608,0,35,73,1.14,5,"1.5,0.5","0.5,1.0"
+Shoes,amazon_reviews_us_Shoes_v1_00.tsv,4366916,204223,204223,204223,163259,40964,155923,0.522,0,30,47,0.77,5,"1.5,0.5","0.5,1.0"
+Digital_Video_Download,amazon_reviews_us_Digital_Video_Download_v1_00.tsv,4057147,193683,193683,193683,155108,38575,46364,0.453,0,18,38,0.59,5,"1.5,0.5","0.5,1.0"
+Electronics,amazon_reviews_us_Electronics_v1_00.tsv,3093869,291276,291276,291276,233224,58052,52391,0.491,0,15,35,0.87,5,"1.5,0.5","0.5,1.0"
+Pet_Products,amazon_reviews_us_Pet_Products_v1_00.tsv,2643619,203255,203255,203255,163063,40192,52400,0.379,0,12,24,0.69,5,"1.5,0.5","0.5,1.0"
+Camera,amazon_reviews_us_Camera_v1_00.tsv,1801974,250725,250725,250725,201047,49678,44372,0.299,0,13,37,0.75,5,"1.5,0.5","0.5,1.0"
+Video_Games,amazon_reviews_us_Video_Games_v1_00.tsv,1785997,306343,306343,306343,244929,61414,31664,0.209,0,11,43,0.82,5,"1.5,0.5","0.5,1.0"
+Watches,amazon_reviews_us_Watches_v1_00.tsv,960872,72787,72787,72787,57974,14813,24343,0.137,0,6,12,0.37,5,"1.5,0.5","0.5,1.0"
