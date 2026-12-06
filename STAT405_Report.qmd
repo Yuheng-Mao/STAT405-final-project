@@ -1,5 +1,5 @@
 ---
-title: "Are Dissatisfied Customers More Verbose? Review Length Dynamics Across Amazon Product Categories"
+title: "What Drives the Helpfulness Ratio of Amazon Reviews? Review Length and Rating Dynamics Across Categories"
 subtitle: "STAT 405/605 Final Project Report (Group 05)"
 author: "Andy Chao, Calvin Draves, Liya Shi, Qianhui Ma, Yuheng Mao, Yuzhen Jiang"
 
@@ -74,8 +74,6 @@ Longitudinal decomposition of $109,830,520$ reviews across 42 categories (1995â€
 - **Modeling Implication:** Omitting this structural break conflates the post-2014 wave of brief mobile ratings with genuine cross-rating verbosity differences; therefore, all downstream models include a mandatory `post_2014_07` regime indicator (alongside a sensitivity check excluding the incomplete tail of 2015).
 
 ![Longitudinal Coverage, Trend Overview, and Residual Diagnostics](YJ_timeseries/figures/q2_trend_overview.png){#fig-yj-trends width="100%"}
-
----
 
 ## Statistical Modeling & Inference Framework
 
@@ -197,3 +195,19 @@ Processing the 22 GB dataset ($109.8$ million records across 42 categories) was 
 ### Limitations & Future Extensions
 
 Right-Censoring of Recent Votes: Reviews posted in mid-to-late 2015 had less time to accumulate helpfulness votes (share with votes declined from $93\%$ in 2005 to $27\%$ in 2015); sensitivity checks trimming the final 3â€“6 months are recommended.Unexplained External Platform Events: While the June/July 2014 structural break in very-short reviews ($\le 20$ chars) is statistically unambiguous ($p < 10^{-16}$), Amazon's internal UI changes (e.g., one-tap mobile rating prompts) are not directly recorded in the metadata.Textual Semantic Content: Review character count measures verbosity rather than informational density; future work could pair length metrics with topic modeling or sentiment polarity scores.
+
+### Contribution
+```{r}
+#| label: tbl-contributions
+#| tbl-cap: "Group 05 Member Contributions"
+library(knitr)
+
+contrib_df <- data.frame(
+  Member = c("Andy Chao", "Calvin Draves", "Liya Shi", "Qianhui Ma", "Yuheng Mao", "Yuzhen Jiang"),
+  Proposal = c(1, 1, 1, 1, 1, 1),
+  Coding = c(1, 1, 1, 1, 1, 1),
+  Presentation = c(1, 1, 1, 1, 1, 1),
+  Report = c(1, 1, 1, 1, 1, 1)
+)
+kable(contrib_df)
+```
