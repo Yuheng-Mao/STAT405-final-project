@@ -22,9 +22,9 @@ execute:
 ## 1 Overview
 Online shoppers rely heavily on "most helpful" reviews, yet helpfulness votes reflect more than objective quality. Using approximately 103 million Kaggle Amazon US customer reviews (1995–2015) across 36 product categories, we investigate what drives a review's helpfulness ratio (helpful votes divided by total votes). 
 
-We processed the 22 GB dataset (before data cleaning is about 55GB) on UW–Madison's CHTC via an HTCondor DAG of 36 parallel category jobs and one combine-and-fit job, then fit credibility-weighted least squares (WLS) models with category, length, and time interactions. 
+22 GB dataset processed (before data cleaning is about 55GB) on UW–Madison's CHTC via an HTCondor DAG of 36 parallel category jobs and one combine-and-fit job, then fit credibility-weighted least squares (WLS) models with category, length, and time interactions. 
 
-Star rating has the largest effect—1-star reviews score 0.297 lower than 5-star reviews in our Books baseline—though this penalty varies sharply by category. Added length helps critical 1- and 3-star reviews most, verified purchases gain +0.035, and free-product Vine reviews drop -0.077. Because votes reward agreement, buyers should read detailed critical reviews and reviewers should add detail when critical. Below, we detail our data, computation, results, weaknesses, and conclusions.
+Star rating has the largest effect—1-star reviews score 0.297 lower than 5-star reviews in our Books baseline—though this penalty varies sharply by category. Added length helps critical 1- and 3-star reviews most, verified purchases gain +0.035, and free-product Vine reviews drop -0.077. Because votes reward agreement, buyers should read detailed critical reviews and reviewers should add detail when critical.
 
 ## 2 Data, Variables, and Cleaning
 Cleaning removed malformed records and restricted modeling to reviews with at least five total votes. Our outcome is the helpfulness ratio (helpful votes divided by total votes). Predictors span review: 
@@ -41,12 +41,12 @@ Median review length declined from roughly 600 to 180 characters by early 2014; 
 All code is reproducible via:
 git clone https://github.com/Yuheng-Mao/STAT405-final-project.git
 
-All pipelines run on CHTC with HTCondor and DAGMan. Each job downloads or receives only the file it needs from `/staging`, and only small result files return to `learn.chtc.wisc.edu`.
+All pipelines run on CHTC with HTCondor and DAGMan.
 
 | Pipeline | Jobs | Typical job time | Memory | Disk |
-|---|---|---|---|---|
-| Helpfulness modeling | 11: 10 category fits and 1 aggregation | 12–81 s per fit | $\le 1.32$ GB (request 4 GB) | $\le 1.1$ GB (request 4 GB) |
-| Within-product comparison | 61: 10 `summarize`, 50 `boot` (10 categories $\times$ 5 shards $\times$ 200 resamples), 1 `agg` | summarize 16–161 s; boot under 1 min each; whole DAG about 16 min including queueing | summarize 0.75–5.1 GB (request lowered from 10 to 7 GB) | not recorded |
+| :--- | :--- | :--- | :--- | :--- |
+| Helpfulness modeling | 11 (10 category fits, 1 agg) | 12–81 s per fit | $\le$ 1.32 GB (req 4 GB) | $\le$ 1.1 GB (req 4 GB) |
+| Within-product comparison | 61 (10 summarize, 50 boot, 1 agg) | summarize 16–161 s; boot < 1 min; DAG ~16 min | summarize 0.75–5.1 GB (req 7 GB); boot 2 GB; agg 4 GB | req: summarize 5 GB; boot 1 GB; agg 2 GB |
 
 
 ## 4 Results and Weaknesses
