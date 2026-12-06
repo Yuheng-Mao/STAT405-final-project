@@ -19,14 +19,14 @@ execute:
   echo: false
 ---
 
-## Overview
+## 1 Overview
 Online shoppers rely heavily on "most helpful" reviews, yet helpfulness votes reflect more than objective quality. Using approximately 103 million Kaggle Amazon US customer reviews (1995–2015) across 36 product categories, we investigate what drives a review's helpfulness ratio (helpful votes divided by total votes). 
 
 We processed the 22 GB dataset (before data cleaning is about 55GB) on UW–Madison's CHTC via an HTCondor DAG of 36 parallel category jobs and one combine-and-fit job, then fit credibility-weighted least squares (WLS) models with category, length, and time interactions. 
 
 Star rating has the largest effect—1-star reviews score 0.297 lower than 5-star reviews in our Books baseline—though this penalty varies sharply by category. Added length helps critical 1- and 3-star reviews most, verified purchases gain +0.035, and free-product Vine reviews drop -0.077. Because votes reward agreement, buyers should read detailed critical reviews and reviewers should add detail when critical. Below, we detail our data, computation, results, weaknesses, and conclusions.
 
-## Data, Variables, and Cleaning
+## 2 Data, Variables, and Cleaning
 Cleaning removed malformed records and restricted modeling to reviews with at least five total votes. Our outcome is the helpfulness ratio (helpful votes divided by total votes). Predictors span review: 
 
 - traits (star rating relative to 5 stars, log10 character length)
@@ -36,13 +36,20 @@ Cleaning removed malformed records and restricted modeling to reviews with at le
 
 Median review length declined from roughly 600 to 180 characters by early 2014; after June 29, 2014, Amazon removed its 20-character minimum and very short reviews (<= 20 characters) surged from 0% to ~20%, requiring explicit post-2014 controls.
 
-## Statistical Computation
+## 3 Statistical Computation
 
 All code is reproducible via:
 git clone https://github.com/Yuheng-Mao/STAT405-final-project.git
 
+All pipelines run on CHTC with HTCondor and DAGMan. Each job downloads or receives only the file it needs from `/staging`, and only small result files return to `learn.chtc.wisc.edu`.
 
-## Results and Weaknesses
+| Pipeline | Jobs | Typical job time | Memory | Disk |
+|---|---|---|---|---|
+| Helpfulness modeling | 11: 10 category fits and 1 aggregation | 12–81 s per fit | $\le 1.32$ GB (request 4 GB) | $\le 1.1$ GB (request 4 GB) |
+| Within-product comparison | 61: 10 `summarize`, 50 `boot` (10 categories $\times$ 5 shards $\times$ 200 resamples), 1 `agg` | summarize 16–161 s; boot under 1 min each; whole DAG about 16 min including queueing | summarize 0.75–5.1 GB (request lowered from 10 to 7 GB) | not recorded |
+
+
+## 4 Results and Weaknesses
 
 ```{r}
 #| label: tbl-top10-summary
@@ -84,10 +91,10 @@ Key WLS coefficients relative to an average-length 5-star Books review (results 
 
 Key weaknesses include observational confounding (associations, not causal effects), right-censoring of late-2015 reviews with less time to accumulate five votes, and using character length rather than semantic content to measure review quality.
 
-## Conclusion and Application
+## 5 Conclusion and Application
 Helpfulness voting strongly rewards agreement, meaning "most helpful" reviews lean positive and warrant caution. Practically, buyers should read detailed 1–3 star reviews—which earn votes despite the star penalty—benchmark ratings against category averages, and favor verified purchases over Vine reviews. Conversely, critical reviewers gain the largest helpfulness payoff by adding concrete detail, especially in categories like Music and Books where the 1-star penalty is steepest. Future work should incorporate NLP readability and sentiment features while controlling for review display rank and vote-accumulation time.
 
-## Contribution
+## 6 Contribution
 ```{r}
 #| label: tbl-contributions
 #| tbl-cap: "Group 05 Member Contributions"
