@@ -20,11 +20,11 @@ execute:
 ---
 
 ## 1 Overview
-Online shoppers rely heavily on "most helpful" reviews, yet helpfulness votes reflect more than objective quality. Using approximately 103 million Kaggle Amazon US customer reviews (1995–2015) across 36 product categories, we investigate what drives a review's helpfulness ratio (helpful votes divided by total votes). 
+Online shoppers highly rely on the "most useful" reviews, but the usefulness score reflects much more than the objective quality. We utilized approximately 103 million Amazon US customer reviews on Kaggle (from 1995 to 2015), covering 36 product categories, to study the factors influencing the "usefulness ratio" of reviews (the number of useful votes divided by the total number of votes). 
 
-22 GB dataset processed (before data cleaning is about 55GB) on UW–Madison's CHTC via an HTCondor DAG of 36 parallel category jobs and one combine-and-fit job, then fit credibility-weighted least squares (WLS) models with category, length, and time interactions. 
+The data was processed through the CHTC of the University of Wisconsin-Madison in the HTCondor DAG, with 36 parallel category tasks and a combined fitting task, handling a 22GB dataset (before data cleaning, it was approximately 55GB), and then fitting a model based on the weighted least squares method with credibility (WLS) using interaction terms of category, length, and time. 
 
-Star rating has the largest effect—1-star reviews score 0.297 lower than 5-star reviews in our Books baseline—though this penalty varies sharply by category. Added length helps critical 1- and 3-star reviews most, verified purchases gain +0.035, and free-product Vine reviews drop -0.077. Because votes reward agreement, buyers should read detailed critical reviews and reviewers should add detail when critical.
+The influence of star ratings was the greatest - in our book benchmark data, a 1-star review was 0.297 points lower than a 5-star review, but this penalty varied by category. Increasing the length of the review was most helpful for key 1-star and 3-star reviews, bringing a +0.035 improvement in real purchasing behavior, while Vine reviews for free products decreased by -0.077. Due to the consistency of voting rewards, buyers should carefully read detailed negative reviews, and reviewers should also provide more details when writing criticism.
 
 ## 2 Data, Variables, and Cleaning
 Cleaning removed malformed records and restricted modeling to reviews with at least five total votes. Our outcome is the helpfulness ratio (helpful votes divided by total votes). Predictors span review: 
@@ -72,7 +72,7 @@ kable(top10_df, format.args = list(big.mark = ","))
 
 ![](AC_modeling/fig4_model_comparison.png)
 
-Comparing alternative model constructions, we selected Weighted Least Squares as our main model because it achieves comparable out-of-sample predictive accuracy across all 10 categories while offering direct linear interpretability and product-clustered standard errors.
+After comparing different model construction methods, we chose the weighted least squares method as the main model because this model achieved comparable out-of-sample prediction accuracy in all 10 categories, while having direct linear interpretability and standard errors based on product clustering.
 
 ![](YJ_timeseries/figures/q6.png)
 ![](MA_category_length/results/fig_catlen_by_category.png)
